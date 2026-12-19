@@ -1,0 +1,6 @@
+# Tested on Windows with Python 3.13
+pytest==9.1.1
+fonttools==4.61.1
+pefile==2024.8.26
+capstone==5.0.9
+pylocres==0.2

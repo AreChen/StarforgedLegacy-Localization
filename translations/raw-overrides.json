@@ -1,0 +1,32 @@
+[
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_ShipAINotifications.uexp",
+    "offset": 2153,
+    "target": "红胡子的护航队正在遭到攻击，突击舰正在逼近。跟上他的编队。"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_ShipAINotifications.uexp",
+    "offset": 10963,
+    "target": "先锋正在遭到猛烈攻击，突击舰正在逼近。介入其中。"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_ShipAINotifications.uexp",
+    "offset": 11265,
+    "target": "西格玛前哨站正在呼叫。突击舰突破了他们的防线。我们有火力。"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_ShipAINotifications.uexp",
+    "offset": 11564,
+    "target": "商人正在运输真正的货物并遭到攻击。突击舰要摧毁它。掩护它。"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_ShipAINotifications.uexp",
+    "offset": 23025,
+    "target": "突击舰遍布西格玛前哨站。掩护它。"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_ShipAINotifications.uexp",
+    "offset": 33759,
+    "target": "民用运输船需要护航前往曲速闸门。跟随其编队，阻止突击舰靠近。"
+  }
+]

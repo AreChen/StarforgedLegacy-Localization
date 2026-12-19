@@ -1,0 +1,10 @@
+[
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Upgrade_Select/WBP_UI_Upgrade_Select.uexp",
+    "offset": 7467,
+    "source": "升级",
+    "target": "UPGRADE",
+    "basis": "v20-candidate",
+    "reason": "Restore FText history 11 lookup key; ST_UI already translates UPGRADE to 舰船升级."
+  }
+]

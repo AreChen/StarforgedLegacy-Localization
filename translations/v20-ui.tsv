@@ -1,0 +1,189 @@
+Armor	装甲
+Cost: {cost}	费用：{cost}
+Credits could not be created.	无法生成信用点。
+Deployable	部署物
+HULL	船体
+Missile Weapon	导弹武器
+No augment could be granted.	无法发放增强件。
+No experience could be created.	无法生成经验值。
+No power-up could be created.	无法生成强化道具。
+No ship upgrade could be granted.	无法发放舰船升级。
+Officer	军官
+Pickup unavailable	拾取物不可用
+Projectile Weapon	弹丸武器
+ALL	全部
+Accept Mission	接受任务
+Active:	当前生效：
+Add Weapon	添加武器
+All Fields	所有力场
+All Missiles	所有导弹
+All Projectiles	所有弹丸
+Anomaly Crystal	异常晶体
+Applied Augments	已应用增强件
+Applied Enhancements	已应用强化
+Apply Augment	应用增强件
+Apply Enhancement	应用强化
+Apply failed. The live component was not changed.	应用失败，当前组件未发生更改。
+Attack	攻击
+Augment Beacon	增强件信标
+Augment Name	增强件名称
+BACK	返回
+Backwards	后退
+Beacon	信标
+Black Box	黑匣子
+Boss	首领
+Breacher	突破者
+Buy	购买
+Buy Augment	购买增强件
+Buy Repair Drone	购买维修无人机
+Buy Upgrade	购买升级
+Buy Weapon	购买武器
+CLOSE	关闭
+COPY	复制
+Category	类别
+Chaos Field	混沌力场
+Close	关闭
+Component Level	组件等级
+Contaminated Station	受污染的空间站
+Cost: 0	费用：0
+Crate	货箱
+DEALT	造成伤害
+DMG	伤害
+Description	描述
+Destroy Object!	摧毁目标！
+Difficulty Rating	难度评级
+Difficulty Tier	难度级别
+Disable recycling	禁用回收
+Distance	距离
+Drive Key	驱动按键
+Enemy	敌人
+Enemy Name	敌人名称
+Engage	交战
+Evasive	闪避
+Event Category	事件类别
+Event Name	事件名称
+Event Type	事件类型
+Exact stat preview unavailable	无法显示精确属性预览
+Follow	跟随
+Forward	前进
+Generic	通用
+Group	组别
+Groups	组别
+Hard Unlock Text	解锁条件
+Hull already full	船体值已满
+KILL	击杀
+Left	左
+Level:	等级：
+Live Components	当前组件
+Load	加载
+Loadout Name	配装名称
+Low	低
+MAX	最大
+Map Index	地图序号
+Melee	近战
+Menus	菜单
+Merchant Convoy Attack	商队遇袭
+Mission Description	任务说明
+Mission Name	任务名称
+Name	名称
+Name:	名称：
+No augments applied	尚未应用增强件
+No augments found	未找到增强件
+No compatible enhancements were found for this component.	未找到与此组件兼容的强化。
+No enemies found	未找到敌人
+No enhancements applied	尚未应用强化
+No live ship components were found.	未找到当前舰船组件。
+No matching enhancements	无匹配的强化
+No weapons equipped	未装备武器
+No weapons found	未找到武器
+Off	关闭
+Open	打开
+Orbit	环绕
+OutOfBounds	区域外
+Patrol	巡逻
+Percentage	百分比
+Purchase unavailable. Credits refunded.	无法购买，信用点已退还。
+Quantity	数量
+RESET	重置
+Relic	遗物
+Repair Beacon	维修信标
+Repair drone capacity reached	维修无人机已达数量上限
+Reset Progression	重置进度
+Resoultion	分辨率
+Retreat	撤退
+Reward unavailable	奖励不可用
+Right	右
+SAVES	存档
+SELECT	选择
+SFX	音效
+Safe Zone	安全区
+Save	保存
+Search augments...	搜索增强件…
+Search enemies...	搜索敌人…
+Search enhancements...	搜索强化…
+Search weapons...	搜索武器…
+Sector Name	扇区名称
+Select a live component and enhancement.	请选择当前组件与强化。
+Select an enhancement to see its current-to-new effects.	选择一项强化，查看应用前后的效果变化。
+Shield 01	护盾 01
+Shield 02	护盾 02
+Ship Destruction Field	舰船毁灭力场
+Shop unavailable	商店不可用
+Singles	单体
+Spawn	生成
+Static	静止
+Station	空间站
+Station Dropoff Point	空间站交付点
+Strafe	横移
+Survivor	幸存者
+TAKEN	承受伤害
+Tactial Zone	战术区域
+That tier is not authored for this enhancement.	此强化尚未配置该品阶。
+The player ability system is not available.	玩家能力系统不可用。
+The selected drone bay has no live drone manager.	所选无人机舱没有运行中的无人机管理器。
+The selected live component or enhancement is no longer valid. Select it again.	所选当前组件或强化已失效，请重新选择。
+The selected weapon has no live weapon ability system. Enter gameplay and select the spawned weapon instance.	所选武器没有运行中的武器能力系统，请进入战斗并选择已生成的武器实例。
+This enhancement is not compatible with the selected component.	此强化与所选组件不兼容。
+Tier	品阶
+Title	标题
+Title Text	标题文本
+Trade	交易
+Triggered	已触发
+Turret	炮塔
+Unable to deploy repair drone	无法部署维修无人机
+Unable to deploy repair drone. Credits refunded.	无法部署维修无人机，信用点已退还。
+Unable to dispense pickup	无法发放拾取物
+Unavailable: {Reason}	不可用：{Reason}
+Upgrade Beacon	升级信标
+Value	数值
+Warp Portal	跃迁传送门
+Weapon Beacon	武器信标
+Weapon Name	武器名称
+Weapons: 0/2	武器：0/2
+{Tier} | Roll {Magnitude}	{Tier} | 随机幅度 {Magnitude}
+Stats: {Stats}\nTier rolls: {Ranges}	属性：{Stats}\n品阶随机范围：{Ranges}
+Stats: {Stats}\nTier rolls: {Ranges}\nUnavailable: {Reason}	属性：{Stats}\n品阶随机范围：{Ranges}\n不可用：{Reason}
+Adds two trailing cutting beams, but reduces maximum ammo.	增加两束尾随切割光束，但降低最大弹药量。
+Ammo	弹药
+Arc Cutter Stats	弧光切割器属性
+Backlash Arc Cutter	回击弧光切割器
+Beams	光束
+Breach Convergence Gravity Missile	破甲汇聚引力导弹
+Carom Flak Cannon	弹射防空炮
+Contraction arranges affected enemies into a Stunned firing line in front of the ship.	收缩将受影响的敌人排列在舰船前方的射击线上，并使其眩晕。
+Detonation damage increases for each Armor-Breached enemy inside the Gravity Well. Damaged survivors receive Armor Breach.	引力井内每有一个被破甲的敌人，爆炸伤害便会提高。受到伤害的幸存者将被施加破甲。
+Drone Bay Stats	无人机舱属性
+Every blade reverses after its forward sweep, creating a second hit opportunity at reduced damage.	每道刃束向前扫过后都会折返，以较低伤害获得第二次命中机会。
+Implosion Compression Field	内爆压缩力场
+Increases field damage and compresses enemies into a dangerously tight ring around the ship.	提高力场伤害，并将敌人压缩至舰船周围危险的狭窄环带中。
+Level	等级
+Longshot Flak Cannon	远射防空炮
+Luck	幸运
+Pulls enemies into the well, then launches and Stuns pulled survivors damaged by the detonation.	将敌人拉入引力井，随后击飞并眩晕被吸入且受到爆炸伤害的幸存者。
+Rate	速率
+Razor Array Arc Cutter	利刃阵列弧光切割器
+Shop	商店
+Slingshot Gravity Missile	弹弓引力导弹
+The first successful Pierce redirects each projectile toward another nearby enemy at reduced damage.	每枚弹丸首次成功贯穿后，会以较低伤害转向附近的另一个敌人。
+Tightens the pellet spread and extends range, but fires one fewer projectile.	缩小弹丸散布并延长射程，但每次少发射一枚弹丸。
+Vector Compression Field	矢量压缩力场

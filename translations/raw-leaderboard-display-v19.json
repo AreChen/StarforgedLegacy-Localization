@@ -1,0 +1,9 @@
+[
+  {"asset":"Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Leaderboard/WBP_Top_Leaderboard.uexp","offset":90,"source":"Resets in {0}","target":"将在 {0} 后重置"},
+  {"asset":"Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Leaderboard/WBP_Top_Leaderboard.uexp","offset":729,"source":"Loading","target":"加载中"},
+  {"asset":"Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Leaderboard/WBP_Top_Leaderboard.uexp","offset":821,"source":"Leaderboards are disabled in the public beta build.","target":"公测版本中已禁用排行榜。"},
+  {"asset":"Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Leaderboard/WBP_Top_Leaderboard.uexp","offset":956,"source":"Highscore Leaderboard","target":"最高分排行榜"},
+  {"asset":"Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Leaderboard/WBP_Top_Leaderboard.uexp","offset":2411,"source":"Standard","target":"标准"},
+  {"asset":"Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Leaderboard/WBP_Top_Leaderboard.uexp","offset":2449,"source":"Endless","target":"无尽"},
+  {"asset":"Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Leaderboard/WBP_Top_Leaderboard.uexp","offset":2523,"source":"Combat Circuit","target":"战斗回路"}
+]

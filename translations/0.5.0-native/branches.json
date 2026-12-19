@@ -1,0 +1,1045 @@
+[
+  {
+    "namespace": "LoadoutDetailView",
+    "key": "ShipAffiliationFormat",
+    "source": "For: {0}",
+    "target": "适用舰船：{0}",
+    "origin": "0x1456cc897"
+  },
+  {
+    "namespace": "MissionSummary",
+    "key": "RunGainFormat",
+    "source": "+{0} this run",
+    "target": "本局 +{0}",
+    "origin": "0x1456f6bf7"
+  },
+  {
+    "namespace": "NarrativeRoll",
+    "key": "RollingStatusText",
+    "source": "Rolling...",
+    "target": "掷骰中…",
+    "origin": "0x1456f7f9b"
+  },
+  {
+    "namespace": "NarrativeEvents",
+    "key": "PickerLevel",
+    "source": "Level {0}",
+    "target": "等级 {0}",
+    "origin": "0x1456fa02b"
+  },
+  {
+    "namespace": "ShipIdentityCard",
+    "key": "LoadoutHeaderFormat",
+    "source": "LOADOUT: {0}",
+    "target": "配装：{0}",
+    "origin": "0x145738b67"
+  },
+  {
+    "namespace": "SkillTree",
+    "key": "UnlockFirst",
+    "source": "Unlock {0} first.",
+    "target": "请先解锁{0}。",
+    "origin": "0x14573ac0b"
+  },
+  {
+    "namespace": "SelectedFields",
+    "key": "Charges",
+    "source": "charges",
+    "target": "充能次数",
+    "origin": "0x1458280c9"
+  },
+  {
+    "namespace": "RearmStrike",
+    "key": "MeterWaiting",
+    "source": "Waiting for drone rearm",
+    "target": "等待无人机整备",
+    "origin": "0x145866c0f"
+  },
+  {
+    "namespace": "StationarySurge",
+    "key": "MeterCharging",
+    "source": "Hold still to charge the surge",
+    "target": "保持静止，为脉冲充能",
+    "origin": "0x145866f0d"
+  },
+  {
+    "namespace": "DroneBayFitting",
+    "key": "WeaponSlotsFull",
+    "source": "No available weapon slots",
+    "target": "没有可用的武器槽位",
+    "origin": "0x14599e2d4"
+  },
+  {
+    "namespace": "DroneBayFitting",
+    "key": "BundleBays",
+    "source": "This reward exceeds the ship's drone bay limit.",
+    "target": "领取此奖励将超出本舰的无人机舱上限。",
+    "origin": "0x14599e4c4"
+  },
+  {
+    "namespace": "BuffTooltip",
+    "key": "FireRateInactive",
+    "source": "no active Fire Rate change",
+    "target": "当前射速无变化",
+    "origin": "0x1459d8527"
+  },
+  {
+    "namespace": "MissionBoard",
+    "key": "RewardCategoryWeapon",
+    "source": "Weapon",
+    "target": "武器",
+    "origin": "0x145a068dc"
+  },
+  {
+    "namespace": "MissionBoard",
+    "key": "RewardCategoryComponent",
+    "source": "Component",
+    "target": "组件",
+    "origin": "0x145a06937"
+  },
+  {
+    "namespace": "MissionBoard",
+    "key": "RewardCategoryShip",
+    "source": "Ship",
+    "target": "舰船",
+    "origin": "0x145a06950"
+  },
+  {
+    "namespace": "DroneBuffHUD",
+    "key": "MixedDuration",
+    "source": "Remaining: {0}s; some ongoing",
+    "target": "剩余 {0} 秒，部分效果仍在持续",
+    "origin": "0x145a4c453"
+  },
+  {
+    "namespace": "DroneBayActivity",
+    "key": "ReloadTimer",
+    "source": "Reload: {0}s",
+    "target": "装填：{0} 秒",
+    "origin": "0x145a54b0d"
+  },
+  {
+    "namespace": "FireRatePresentation",
+    "key": "Increased",
+    "source": "{0} more Fire Rate",
+    "target": "射速提高 {0}",
+    "origin": "0x145acd897"
+  },
+  {
+    "namespace": "MapModifierManager",
+    "key": "SectorHazardBonusRewardFormat",
+    "source": "Bonus Reward: {0}",
+    "target": "额外奖励：{0}",
+    "origin": "0x145afd625"
+  },
+  {
+    "namespace": "NarrativeEvents",
+    "key": "PersistentLabel",
+    "source": "(Persistent)",
+    "target": "（持续生效）",
+    "origin": "0x145bf9de1"
+  },
+  {
+    "namespace": "NarrativeEvents",
+    "key": "EntryRefunded",
+    "source": "(entry cost refunded)",
+    "target": "（已退还入场费）",
+    "origin": "0x145c0774e"
+  },
+  {
+    "namespace": "NarrativeEvents",
+    "key": "PunishmentUnavailable",
+    "source": "The threat could not appear. Your gamble result is unchanged.",
+    "target": "威胁未能出现，本次赌局结果不变。",
+    "origin": "0x145c1892f"
+  },
+  {
+    "namespace": "NarrativeEvents",
+    "key": "PurchaseDeliveryFailedRefund",
+    "source": "The purchase could not complete. Your payment was returned.",
+    "target": "购买未完成，款项已退还。",
+    "origin": "0x145c19b71"
+  },
+  {
+    "namespace": "ShipWideAugments",
+    "key": "ShipApplied",
+    "source": "Applied to your ship",
+    "target": "已应用于本舰",
+    "origin": "0x145c3450e"
+  },
+  {
+    "namespace": "NarrativeEvents",
+    "key": "PurchaseAugmentDisclosureWithPrice",
+    "source": "Weapons full. Open for free. Choose an augment for {0} Credits. Back cancels free.",
+    "target": "武器槽已满。可免费查看，选取增强件需支付 {0} 信用点。返回可免费取消。",
+    "origin": "0x145c3dccd"
+  },
+  {
+    "namespace": "NarrativeEvents",
+    "key": "OpportunitySetupFailure",
+    "source": "Opportunity could not be created",
+    "target": "无法生成遭遇事件",
+    "origin": "0x145c52229"
+  },
+  {
+    "namespace": "NarrativeEvents",
+    "key": "OpportunityFailureUnpaid",
+    "source": "No payment was taken.",
+    "target": "未扣款。",
+    "origin": "0x145c522a1"
+  },
+  {
+    "namespace": "ArenaRewards",
+    "key": "PrimaryMissionSource",
+    "source": "PRIMARY MISSION",
+    "target": "主要任务",
+    "origin": "0x145cad0d2"
+  },
+  {
+    "namespace": "ArenaRewards",
+    "key": "OptionalContractSource",
+    "source": "OPTIONAL CONTRACT",
+    "target": "可选委托",
+    "origin": "0x145cad0ff"
+  },
+  {
+    "namespace": "ArenaRewards",
+    "key": "ChallengeBonusSource",
+    "source": "CHALLENGE BONUS",
+    "target": "挑战奖励",
+    "origin": "0x145cad12c"
+  },
+  {
+    "namespace": "ArenaRewards",
+    "key": "NarrativeAllySource",
+    "source": "ALLY CONTRACT",
+    "target": "友军委托",
+    "origin": "0x145cad159"
+  },
+  {
+    "namespace": "ArenaRewards",
+    "key": "NarrativeEnhancementSource",
+    "source": "OBSERVER REWARD",
+    "target": "观察者奖励",
+    "origin": "0x145cad183"
+  },
+  {
+    "namespace": "ArenaRewards",
+    "key": "NarrativeOpportunitySource",
+    "source": "SECTOR OPPORTUNITY",
+    "target": "扇区机遇",
+    "origin": "0x145cad1ad"
+  },
+  {
+    "namespace": "RunSummary",
+    "key": "SectorTierIII",
+    "source": "Sector Tier III",
+    "target": "扇区等级 III",
+    "origin": "0x145d344d3"
+  },
+  {
+    "namespace": "RunSummary",
+    "key": "SectorTierII",
+    "source": "Sector Tier II",
+    "target": "扇区等级 II",
+    "origin": "0x145d34519"
+  },
+  {
+    "namespace": "Codex",
+    "key": "ToggleEnabledInPool",
+    "source": "Enabled in drop pool",
+    "target": "已加入掉落池",
+    "origin": "0x145f2ff65"
+  },
+  {
+    "namespace": "Codex",
+    "key": "ToggleDisableAction",
+    "source": "Disable",
+    "target": "禁用",
+    "origin": "0x145f30021"
+  },
+  {
+    "namespace": "AugmentRequirements",
+    "key": "AttributeMore",
+    "source": "Requires {0} above {1}.",
+    "target": "要求{0}高于 {1}。",
+    "origin": "0x145f328ff"
+  },
+  {
+    "namespace": "AugmentRequirements",
+    "key": "AttributeAtLeast",
+    "source": "Requires {0} at or above {1}.",
+    "target": "要求{0}不低于 {1}。",
+    "origin": "0x145f3293d"
+  },
+  {
+    "namespace": "AugmentRequirements",
+    "key": "AttributeEqual",
+    "source": "Requires {0} equal to {1}.",
+    "target": "要求{0}等于 {1}。",
+    "origin": "0x145f3297e"
+  },
+  {
+    "namespace": "AugmentRequirements",
+    "key": "AttributeDifferent",
+    "source": "Requires {0} different from {1}.",
+    "target": "要求{0}不等于 {1}。",
+    "origin": "0x145f329bf"
+  },
+  {
+    "namespace": "AugmentRequirements",
+    "key": "AtMost",
+    "source": "At most {0}.",
+    "target": "不超过 {0}。",
+    "origin": "0x145f32b04"
+  },
+  {
+    "namespace": "AugmentRequirements",
+    "key": "More",
+    "source": "More than {0}.",
+    "target": "大于 {0}。",
+    "origin": "0x145f32b28"
+  },
+  {
+    "namespace": "AugmentRequirements",
+    "key": "AtLeast",
+    "source": "At least {0}.",
+    "target": "至少 {0}。",
+    "origin": "0x145f32b4f"
+  },
+  {
+    "namespace": "AugmentRequirements",
+    "key": "Equal",
+    "source": "Exactly {0}.",
+    "target": "正好 {0}。",
+    "origin": "0x145f32b76"
+  },
+  {
+    "namespace": "AugmentRequirements",
+    "key": "Different",
+    "source": "A value other than {0}.",
+    "target": "不等于 {0}。",
+    "origin": "0x145f32b9d"
+  },
+  {
+    "namespace": "AugmentRequirements",
+    "key": "Outside",
+    "source": "Outside {0} through {1}.",
+    "target": "不在 {0} 至 {1} 范围内。",
+    "origin": "0x145f32c58"
+  },
+  {
+    "namespace": "DroneAugments",
+    "key": "SharedReloadWeapons",
+    "source": "Weapons and drones with normal reload",
+    "target": "使用常规装填的武器和无人机",
+    "origin": "0x145f3c1a5"
+  },
+  {
+    "namespace": "DevCombatLog",
+    "key": "Resume",
+    "source": "RESUME",
+    "target": "继续",
+    "origin": "0x145fa4965"
+  },
+  {
+    "namespace": "SharedEnhancement",
+    "key": "Fighter",
+    "source": "Fighter",
+    "target": "战机",
+    "origin": "0x145fb5c8d"
+  },
+  {
+    "namespace": "SharedEnhancement",
+    "key": "Bomber",
+    "source": "Bomber",
+    "target": "轰炸机",
+    "origin": "0x145fb5cce"
+  },
+  {
+    "namespace": "SharedEnhancement",
+    "key": "Sentry",
+    "source": "Sentry",
+    "target": "哨戒机",
+    "origin": "0x145fb5d0f"
+  },
+  {
+    "namespace": "SharedEnhancement",
+    "key": "Drone",
+    "source": "Drone",
+    "target": "无人机",
+    "origin": "0x145fb5d50"
+  },
+  {
+    "namespace": "SharedEnhancement",
+    "key": "Missile",
+    "source": "Missile",
+    "target": "导弹",
+    "origin": "0x145fb5d91"
+  },
+  {
+    "namespace": "SharedEnhancement",
+    "key": "Projectile",
+    "source": "Projectile",
+    "target": "投射物",
+    "origin": "0x145fb5dd2"
+  },
+  {
+    "namespace": "SharedEnhancement",
+    "key": "Beam",
+    "source": "Beam",
+    "target": "光束",
+    "origin": "0x145fb5e13"
+  },
+  {
+    "namespace": "SharedEnhancement",
+    "key": "Field",
+    "source": "Field",
+    "target": "场域",
+    "origin": "0x145fb5e51"
+  },
+  {
+    "namespace": "EnhancementChoice",
+    "key": "IntervalUnit",
+    "source": "s between attacks",
+    "target": "秒攻击间隔",
+    "origin": "0x145fb9e66"
+  },
+  {
+    "namespace": "EnhancementChoice",
+    "key": "RotationUnit",
+    "source": " deg/s",
+    "target": " 度/秒",
+    "origin": "0x145fb9e86"
+  },
+  {
+    "namespace": "ProfileRecovery",
+    "key": "RestoredTitle",
+    "source": "Save restored",
+    "target": "存档已恢复",
+    "origin": "0x145fc910c"
+  },
+  {
+    "namespace": "ProfileRecovery",
+    "key": "DemoImportedTitle",
+    "source": "Demo progress carried over",
+    "target": "试玩版进度已继承",
+    "origin": "0x145fc911c"
+  },
+  {
+    "namespace": "ProfileRecovery",
+    "key": "ResumeRunEndedTitle",
+    "source": "Unfinished run ended",
+    "target": "未完成的对局已结束",
+    "origin": "0x145fc912c"
+  },
+  {
+    "namespace": "ProfileRecovery",
+    "key": "MissingAugmentBody",
+    "source": "An augment from your unfinished run couldn't be loaded. The run ended and its earned currency was added to your account.\n\nWe kept a copy of the original save. For help, contact support@secondshiftgames.com.",
+    "target": "未完成对局中的一件增强件无法加载。该局已结束，获得的货币已存入账户。\n\n原存档已保留副本。如需帮助，请联系 support@secondshiftgames.com。",
+    "origin": "0x145fc9ee3"
+  },
+  {
+    "namespace": "ProfileRecovery",
+    "key": "ResumeRunEndedBody",
+    "source": "Your unfinished run was saved by a different version of the game and can't be continued here, so it has been ended. Your profile and account progress are unchanged.\n\nA copy of the save with that run was kept in your save folder.",
+    "target": "未完成的对局来自其他游戏版本，无法在当前版本继续，因此该局已结束。个人档案和账户进度未变。\n\n包含该局的存档副本已保留在存档文件夹中。",
+    "origin": "0x145fc9ef3"
+  },
+  {
+    "namespace": "ProfileLoad",
+    "key": "FilesAction",
+    "source": "FILES",
+    "target": "文件",
+    "origin": "0x145fdb785"
+  },
+  {
+    "namespace": "ProfileLoad",
+    "key": "StartNewProfileAction",
+    "source": "START NEW PROFILE",
+    "target": "新建档案",
+    "origin": "0x145fdbad7"
+  },
+  {
+    "namespace": "ProfileLoad",
+    "key": "SkipNewerDemoBody",
+    "source": "The transfer failed again. Select BACK, then QUIT and update the full game in Steam to transfer your progress.\n\nSTART NEW keeps your demo save but stops automatic transfer.",
+    "target": "进度迁移再次失败。若要迁移进度，请选择“返回”，然后选择“退出”，在 Steam 中更新正式版。\n\n选择“重新开始”会保留试玩版存档，但不再自动迁移。",
+    "origin": "0x145fdbb05"
+  },
+  {
+    "namespace": "ProfileLoad",
+    "key": "DemoNewerBody",
+    "source": "Your demo save needs a newer version of the full game. Quit and update the game in Steam to keep your progress.\n\nNo full-game profile was created. If RETRY fails, you can start fresh.\n\nStill stuck? Contact support@secondshiftgames.com.",
+    "target": "试玩版存档需要更新版本的正式版。要保留进度，请退出游戏并在 Steam 中更新。\n\n尚未创建正式版档案。如果“重试”仍然失败，可以重新开始。\n\n仍有问题？请联系 support@secondshiftgames.com。",
+    "origin": "0x145fdbbb7"
+  },
+  {
+    "namespace": "DefenseTracker",
+    "key": "Failed",
+    "source": "Defense failed",
+    "target": "防守失败",
+    "origin": "0x145fe28d8"
+  },
+  {
+    "namespace": "PlayerReport",
+    "key": "Disabled",
+    "source": "FEEDBACK UNAVAILABLE",
+    "target": "无法发送反馈",
+    "origin": "0x145feeed6"
+  },
+  {
+    "namespace": "PlayerReport",
+    "key": "BackgroundThanks",
+    "source": "Your feedback helps us improve the game.",
+    "target": "你的反馈能帮助我们改进游戏。",
+    "origin": "0x145feefb3"
+  },
+  {
+    "namespace": "PlayerReport",
+    "key": "WriteFailed",
+    "source": "Couldn't save this report. Check free space or copy your text.",
+    "target": "无法保存报告。请检查剩余磁盘空间，或复制反馈内容。",
+    "origin": "0x145fef145"
+  },
+  {
+    "namespace": "MissionSummary",
+    "key": "KindMilestone",
+    "source": "Milestone",
+    "target": "里程碑",
+    "origin": "0x145ff6df3"
+  },
+  {
+    "namespace": "MissionSummary",
+    "key": "KindInstability",
+    "source": "Instability",
+    "target": "不稳定度",
+    "origin": "0x145ff6e03"
+  },
+  {
+    "namespace": "MissionSummary",
+    "key": "KindSectorTier",
+    "source": "Sector Tier",
+    "target": "扇区等级",
+    "origin": "0x145ff6e13"
+  },
+  {
+    "namespace": "ObjectiveTracker",
+    "key": "Intact",
+    "source": "{0}/{1} intact",
+    "target": "完好 {0}/{1}",
+    "origin": "0x146007e10"
+  },
+  {
+    "namespace": "ObjectiveTracker",
+    "key": "TimerIncoming",
+    "source": "Incoming",
+    "target": "即将到来",
+    "origin": "0x14600887f"
+  },
+  {
+    "namespace": "ObjectiveTracker",
+    "key": "CompletePlain",
+    "source": "Complete",
+    "target": "完成",
+    "origin": "0x146009514"
+  },
+  {
+    "namespace": "MissionSummary",
+    "key": "StatusReadyToPurchase",
+    "source": "READY TO PURCHASE",
+    "target": "可购买",
+    "origin": "0x146014f85"
+  },
+  {
+    "namespace": "SectorPanels",
+    "key": "Tier3",
+    "source": "Tier III",
+    "target": "等级 III",
+    "origin": "0x1460188df"
+  },
+  {
+    "namespace": "SectorPanels",
+    "key": "Tier2",
+    "source": "Tier II",
+    "target": "等级 II",
+    "origin": "0x1460188ef"
+  },
+  {
+    "namespace": "ShipHangar",
+    "key": "Included",
+    "source": "Included with ship",
+    "target": "舰船自带",
+    "origin": "0x146027797"
+  },
+  {
+    "namespace": "ShipHangar",
+    "key": "Owned",
+    "source": "Owned",
+    "target": "已拥有",
+    "origin": "0x146027810"
+  },
+  {
+    "namespace": "ShipHangar",
+    "key": "Buy",
+    "source": "BUY",
+    "target": "购买",
+    "origin": "0x146028b50"
+  },
+  {
+    "namespace": "ShipHangarEquipment",
+    "key": "Afterburners",
+    "source": "Press for a brief speed boost.",
+    "target": "按下可短暂加速。",
+    "origin": "0x1460298bd"
+  },
+  {
+    "namespace": "ShipHangarEquipment",
+    "key": "BurstDrive",
+    "source": "Hold to prepare. Release to dash where you're moving.",
+    "target": "按住蓄力，松开后朝移动方向冲刺。",
+    "origin": "0x1460298e3"
+  },
+  {
+    "namespace": "ShipHangar",
+    "key": "Stick",
+    "source": "RS  Scroll",
+    "target": "右摇杆  滚动",
+    "origin": "0x14602a251"
+  },
+  {
+    "namespace": "ShipHangarEquipment",
+    "key": "Thruster",
+    "source": "Thruster",
+    "target": "推进器",
+    "origin": "0x14602c67f"
+  },
+  {
+    "namespace": "ShipHangarEquipment",
+    "key": "Shield",
+    "source": "Shield",
+    "target": "护盾",
+    "origin": "0x14602c698"
+  },
+  {
+    "namespace": "ShipHangarEquipment",
+    "key": "Armor",
+    "source": "Armor",
+    "target": "装甲",
+    "origin": "0x14602c6b1"
+  },
+  {
+    "namespace": "ShipHangar",
+    "key": "KitCount",
+    "source": "{0} {0}|plural(one=LOADOUT,other=LOADOUTS) TO BUY",
+    "target": "{0} {0}|plural(one=套配装待购,other=套配装待购)",
+    "origin": "0x14603d42c"
+  },
+  {
+    "namespace": "ShipHangar",
+    "key": "OwnedCount",
+    "source": "{0} / {1} loadouts",
+    "target": "{0} / {1} 套配装",
+    "origin": "0x14603d4b8"
+  },
+  {
+    "namespace": "ShipHangar",
+    "key": "Cost",
+    "source": "Price",
+    "target": "价格",
+    "origin": "0x14603eb92"
+  },
+  {
+    "namespace": "ShipHangar",
+    "key": "Ship",
+    "source": "Ship details",
+    "target": "舰船详情",
+    "origin": "0x14603f1e5"
+  },
+  {
+    "namespace": "DroneWeaponTooltip",
+    "key": "DuplicateBay",
+    "source": "Another Drone Bay",
+    "target": "另一个无人机舱",
+    "origin": "0x146046041"
+  },
+  {
+    "namespace": "DroneWeaponTooltip",
+    "key": "ComparisonBayLevel",
+    "source": "Drone Bay · Lv {0}",
+    "target": "无人机舱 · 等级 {0}",
+    "origin": "0x146046356"
+  },
+  {
+    "namespace": "RunUnlock",
+    "key": "HeadlineMilestone",
+    "source": "MILESTONE REACHED",
+    "target": "达成里程碑",
+    "origin": "0x146049572"
+  },
+  {
+    "namespace": "RunUnlock",
+    "key": "HeadlineInstability",
+    "source": "NEW INSTABILITY UNLOCKED",
+    "target": "已解锁新的不稳定度",
+    "origin": "0x146049582"
+  },
+  {
+    "namespace": "RunUnlock",
+    "key": "HeadlineSectorTier",
+    "source": "NEW SECTOR TIER UNLOCKED",
+    "target": "已解锁新扇区等级",
+    "origin": "0x146049592"
+  },
+  {
+    "namespace": "RunUnlock",
+    "key": "AlsoUnlockedInstabilitySingular",
+    "source": "Also unlocked Instability: {0}",
+    "target": "同时解锁不稳定度：{0}",
+    "origin": "0x146049aa6"
+  },
+  {
+    "namespace": "RunUnlock",
+    "key": "AlsoUnlockedInstabilitiesPlural",
+    "source": "Also unlocked Instabilities: {0}",
+    "target": "同时解锁不稳定度：{0}",
+    "origin": "0x146049abf"
+  },
+  {
+    "namespace": "RunUnlock",
+    "key": "AlsoUnlockedSectorTierSingular",
+    "source": "Also unlocked Sector Tier: {0}",
+    "target": "同时解锁扇区等级：{0}",
+    "origin": "0x146049b71"
+  },
+  {
+    "namespace": "RunUnlock",
+    "key": "AlsoUnlockedSectorTiersPlural",
+    "source": "Also unlocked Sector Tiers: {0}",
+    "target": "同时解锁扇区等级：{0}",
+    "origin": "0x146049b8a"
+  },
+  {
+    "namespace": "RunUnlock",
+    "key": "AlsoUnlockedSystemSingular",
+    "source": "Also unlocked System: {0}",
+    "target": "同时解锁星系：{0}",
+    "origin": "0x146049c3b"
+  },
+  {
+    "namespace": "RunUnlock",
+    "key": "AlsoUnlockedSystemsPlural",
+    "source": "Also unlocked Systems: {0}",
+    "target": "同时解锁星系：{0}",
+    "origin": "0x146049c54"
+  },
+  {
+    "namespace": "RunUnlock",
+    "key": "AlsoUnlocked",
+    "source": "Also unlocked: {0}",
+    "target": "同时解锁：{0}",
+    "origin": "0x146049ce8"
+  },
+  {
+    "namespace": "ShipStats",
+    "key": "DroneDockReloadTip",
+    "source": "Time spent reloading at your ship. Excludes return travel.",
+    "target": "在本舰装填所需的时间，不包括返航时间。",
+    "origin": "0x146055d61"
+  },
+  {
+    "namespace": "ShipSelectList",
+    "key": "FrigateClassHeaderFallback",
+    "source": "FRIGATES",
+    "target": "护卫舰",
+    "origin": "0x14607094f"
+  },
+  {
+    "namespace": "ShipSelectList",
+    "key": "CruiserClassHeaderFallback",
+    "source": "CRUISERS",
+    "target": "巡洋舰",
+    "origin": "0x14607098d"
+  },
+  {
+    "namespace": "SkillTree",
+    "key": "RequiresAny",
+    "source": "REQUIRES ANY ONE",
+    "target": "需满足任一条件",
+    "origin": "0x146072288"
+  },
+  {
+    "namespace": "SkillTree",
+    "key": "Requires",
+    "source": "REQUIRES",
+    "target": "前置技能",
+    "origin": "0x1460722ca"
+  },
+  {
+    "namespace": "SkillTree",
+    "key": "AppRestriction",
+    "source": "SKILL TREE UNAVAILABLE IN THIS VERSION",
+    "target": "当前版本未开放技能树",
+    "origin": "0x1460723b3"
+  },
+  {
+    "namespace": "SkillTree",
+    "key": "DemoRestriction",
+    "source": "AVAILABLE IN EARLY ACCESS",
+    "target": "抢先体验版开放",
+    "origin": "0x1460723c6"
+  },
+  {
+    "namespace": "SkillTree",
+    "key": "MissingData",
+    "source": "SKILL DATA UNAVAILABLE",
+    "target": "技能数据不可用",
+    "origin": "0x1460723d9"
+  },
+  {
+    "namespace": "SkillTree",
+    "key": "MissingProvider",
+    "source": "PURCHASE UNAVAILABLE",
+    "target": "暂时无法购买",
+    "origin": "0x1460723ec"
+  },
+  {
+    "namespace": "SkillTree",
+    "key": "Insufficient",
+    "source": "INSUFFICIENT CURRENCY",
+    "target": "资源不足",
+    "origin": "0x1460723ff"
+  },
+  {
+    "namespace": "SkillTree",
+    "key": "Science",
+    "source": "Science",
+    "target": "科研点",
+    "origin": "0x146072923"
+  },
+  {
+    "namespace": "SkillTree",
+    "key": "Materials",
+    "source": "Materials",
+    "target": "材料",
+    "origin": "0x146072953"
+  },
+  {
+    "namespace": "SpireMapUIScene",
+    "key": "WarpButtonFormat",
+    "source": "WARP TO {Destination}",
+    "target": "跃迁至{Destination}",
+    "origin": "0x14608393f"
+  },
+  {
+    "namespace": "SpireMapHexSummary",
+    "key": "ChallengeSubtitle",
+    "source": "Challenge",
+    "target": "挑战",
+    "origin": "0x1460a69b4"
+  },
+  {
+    "namespace": "ShipStats",
+    "key": "DroneDPSTip",
+    "source": "Estimated damage per second from this weapon on one drone against one target, including extra projectiles. Excludes reloads and critical hits.",
+    "target": "单架无人机使用此武器对单个目标的预估秒伤，计入额外投射物，不计装填和暴击。",
+    "origin": "0x1460aa86f"
+  },
+  {
+    "namespace": "SpacePrivacyReports",
+    "key": "Heading",
+    "source": "Bug reports this session",
+    "target": "本次游戏的问题报告",
+    "origin": "0x1460ab809"
+  },
+  {
+    "namespace": "SpacePrivacyReports",
+    "key": "FeedbackKeys",
+    "source": "{0} or {1}",
+    "target": "{0} 或 {1}",
+    "origin": "0x1460ab941"
+  },
+  {
+    "namespace": "SpacePrivacyReports",
+    "key": "FeedbackNoKeys",
+    "source": "Set a Send Feedback shortcut in Settings > Input.",
+    "target": "在“设置 > 输入”中设置发送反馈的快捷键。",
+    "origin": "0x1460aba6f"
+  },
+  {
+    "namespace": "SpacePrivacyReports",
+    "key": "FeedbackInFlight",
+    "source": "In flight, press {0} to open Send Feedback.",
+    "target": "飞行中按 {0} 即可打开发送反馈界面。",
+    "origin": "0x1460abaa5"
+  },
+  {
+    "namespace": "SpacePrivacyReports",
+    "key": "FeedbackOffline",
+    "source": "{0} Sign in to Steam to see reports you send this session.",
+    "target": "{0} 登录 Steam 后可查看本次游戏提交的报告。",
+    "origin": "0x1460abbca"
+  },
+  {
+    "namespace": "SpacePrivacyReports",
+    "key": "FeedbackEmpty",
+    "source": "No reports yet this session. {0}",
+    "target": "本次游戏尚未提交报告。{0}",
+    "origin": "0x1460abc07"
+  },
+  {
+    "namespace": "SpacePrivacyReports",
+    "key": "Local",
+    "source": "Saved on this device",
+    "target": "已保存在本机",
+    "origin": "0x1460abda1"
+  },
+  {
+    "namespace": "SpacePrivacyReports",
+    "key": "Sent",
+    "source": "Sent",
+    "target": "已发送",
+    "origin": "0x1460abdb1"
+  },
+  {
+    "namespace": "SpacePrivacyReports",
+    "key": "Rejected",
+    "source": "Not accepted",
+    "target": "未受理",
+    "origin": "0x1460abdc1"
+  },
+  {
+    "namespace": "SpacePrivacyReports",
+    "key": "Queued",
+    "source": "Queued",
+    "target": "排队中",
+    "origin": "0x1460abdd1"
+  },
+  {
+    "namespace": "SpacePrivacyReports",
+    "key": "Page",
+    "source": "Bug reports this session   {0} of {1}   •   {2}",
+    "target": "本次游戏的问题报告   第 {0} / {1} 页   •   {2}",
+    "origin": "0x1460abe92"
+  },
+  {
+    "namespace": "SpacePrivacyReports",
+    "key": "Photo",
+    "source": "Screenshot only",
+    "target": "仅截图",
+    "origin": "0x1460abf23"
+  },
+  {
+    "namespace": "SpacePrivacyReports",
+    "key": "SessionOnly",
+    "source": "This list clears when you quit or sign out of Steam.",
+    "target": "退出游戏或注销 Steam 后，此列表将清空。",
+    "origin": "0x1460ac0e4"
+  },
+  {
+    "namespace": "SpacePrivacyReports",
+    "key": "Previous",
+    "source": "Previous",
+    "target": "上一页",
+    "origin": "0x1460ac110"
+  },
+  {
+    "namespace": "SpacePrivacyReports",
+    "key": "Next",
+    "source": "Next",
+    "target": "下一页",
+    "origin": "0x1460ac151"
+  },
+  {
+    "namespace": "InputSettings",
+    "key": "CaptureFeedbackPad",
+    "source": "Send Feedback in flight: press View or a D-pad direction\n\nB to cancel  |  Delete to clear",
+    "target": "飞行中发送反馈：按视图键（View）或任意方向键\n\n按 B 取消  |  按 Delete 清除",
+    "origin": "0x1460b072e"
+  },
+  {
+    "namespace": "WeaponComparison",
+    "key": "Bounces",
+    "source": "Chain Bounces",
+    "target": "连锁弹跳次数",
+    "origin": "0x1460b9c53"
+  },
+  {
+    "namespace": "WeaponComparison",
+    "key": "Beams",
+    "source": "Beams",
+    "target": "光束数量",
+    "origin": "0x1460b9c69"
+  },
+  {
+    "namespace": "WeaponComparison",
+    "key": "DamageRadius",
+    "source": "Damage Radius",
+    "target": "伤害半径",
+    "origin": "0x1460b9c7f"
+  },
+  {
+    "namespace": "WeaponComparison",
+    "key": "ResonanceBasis",
+    "source": "One hit per pulse against one target; {0} damage every {1} s.",
+    "target": "每次脉冲对单个目标命中一次，每 {1} 秒造成 {0} 点伤害。",
+    "origin": "0x1460bc36d"
+  },
+  {
+    "namespace": "TravelFeedback",
+    "key": "Controller",
+    "source": "to open the pause menu, then choose Send Feedback.",
+    "target": "打开暂停菜单，再选择“发送反馈”。",
+    "origin": "0x1460d78bd"
+  },
+  {
+    "namespace": "DroneWeapons",
+    "key": "PrimaryUpgrade",
+    "source": "Primary: {0}",
+    "target": "主武器：{0}",
+    "origin": "0x146103fa4"
+  },
+  {
+    "namespace": "FireRate",
+    "key": "Reduced",
+    "source": "Reduced",
+    "target": "降低",
+    "origin": "0x146117cbf"
+  },
+  {
+    "namespace": "ObjectiveTracker",
+    "key": "Hull",
+    "source": "Hull",
+    "target": "船体",
+    "origin": "0x14600805d"
+  },
+  {
+    "namespace": "ObjectiveTracker",
+    "key": "Progress",
+    "source": "Progress",
+    "target": "进度",
+    "origin": "0x14600806f"
+  },
+  {
+    "namespace": "WeaponComparison",
+    "key": "Crit",
+    "source": "Crit",
+    "target": "暴击",
+    "origin": "0x1460b9ab7"
+  },
+  {
+    "namespace": "WeaponComparison",
+    "key": "Pierce",
+    "source": "Pierce",
+    "target": "穿透",
+    "origin": "0x1460b9aa4"
+  },
+  {
+    "namespace": "SelectedFields",
+    "key": "Charge",
+    "source": "Charge",
+    "target": "充能",
+    "origin": "0x1458280d9"
+  }
+]

@@ -1,0 +1,24 @@
+flowchart LR
+  subgraph source[只读游戏输入]
+    game[Starforged Legacy]
+    paks[主 IoStore + global ScriptObjects]
+    font[中文字体回退待运行时确认]
+    game --> paks
+  end
+
+  subgraph workspace[StarBornZH 工作区]
+    extract[retoc to-legacy UE5_7]
+    inventory[StringTable 清单 / 二进制候选扫描]
+    mapping[人工审核翻译映射]
+    patch[结构化或精确偏移写回]
+    build[retoc to-zen overlay]
+    verify[retoc verify + 路径/字节校验]
+    extract --> inventory --> mapping --> patch --> build --> verify
+  end
+
+  paks --> extract
+  verify --> runtime{用户启动游戏确认}
+  font -.影响显示.-> runtime
+  runtime -- 通过 --> release[候选汉化包]
+  runtime -- 失败 --> diagnose[检查挂载优先级 / 字体 / 仍未覆盖的资产]
+  diagnose -.回到映射或补充入口.-> mapping

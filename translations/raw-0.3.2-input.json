@@ -1,0 +1,14 @@
+[
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Input/Actions/IA_Space_Interact.uexp",
+    "offset": 17,
+    "source": "Interact",
+    "target": "交互"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Input/Actions/IA_Space_Interact.uexp",
+    "offset": 79,
+    "source": "Gameplay",
+    "target": "游戏操作"
+  }
+]

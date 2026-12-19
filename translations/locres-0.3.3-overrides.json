@@ -1,0 +1,596 @@
+[
+  {
+    "namespace": "",
+    "key": "05B43A1E4B933DCDDC6497AF691085B8",
+    "source": "Kinetic Field with Battering Ram. Initial hits deal increased damage, knock enemies back, and Stun them.",
+    "target": "装备攻城锤的动能场。首次命中造成更高伤害、击退敌人并使其眩晕。"
+  },
+  {
+    "namespace": "",
+    "key": "688405E6408741179DEE75A7CD9F7D76",
+    "source": "Drive through the formation. Battering Ram strikes on contact while Armored Charge protects the advance.",
+    "target": "冲入敌阵。攻城锤会在接触时撞击敌人，装甲冲锋则为推进提供保护。"
+  },
+  {
+    "namespace": "",
+    "key": "DFA78E48411ACE348E933AA1978FF321",
+    "source": "EMP locks down the landing zone. Plasma Arc hits can detonate Stunned enemies through Reactor Hit.",
+    "target": "EMP 封锁着陆区。等离子弧命中后，可通过反应堆冲击引爆眩晕中的敌人。"
+  },
+  {
+    "namespace": "",
+    "key": "FBC965554B7E49EE4BC7688ADF499EF1",
+    "source": "Start and win a run with exactly one Railgun. Never equip an additional weapon.",
+    "target": "仅携带一门轨道炮开始并赢得一局，期间不得装备其他武器。"
+  },
+  {
+    "namespace": "",
+    "key": "012B98934791D7CC925991B6B1A0FC9D",
+    "source": "ACTIVE EFFECTS",
+    "target": "生效中的效果"
+  },
+  {
+    "namespace": "",
+    "key": "1D264C434295BADC028AC1B834D0F2DD",
+    "source": "Reactor Hit Plasma Arc",
+    "target": "反应堆冲击等离子弧"
+  },
+  {
+    "namespace": "",
+    "key": "341F5D4047BAEA45BD50569E7A4E8ED2",
+    "source": " (MAX)",
+    "target": "（最大）"
+  },
+  {
+    "namespace": "",
+    "key": "3AE405F34D4F23D25EAAC2B0E8EA1DF1",
+    "source": "Plasma Arc with Reactor Hit. Direct hits can detonate Stunned enemies.",
+    "target": "装备反应堆冲击的等离子弧。直接命中可引爆眩晕中的敌人。"
+  },
+  {
+    "namespace": "",
+    "key": "4277CFBB47F8D8BCDCB99692D448DF41",
+    "source": "OPTIONAL OBJECTIVES",
+    "target": "可选目标"
+  },
+  {
+    "namespace": "",
+    "key": "460DB59D4BE4F88C70C0DFB86F942CD6",
+    "source": "Active Effect",
+    "target": "生效中的效果"
+  },
+  {
+    "namespace": "",
+    "key": "54B50DDF490A820C0B771B96C50B9088",
+    "source": "Mining Stats",
+    "target": "采矿属性"
+  },
+  {
+    "namespace": "",
+    "key": "7FC29FEC477615AA6035A39C55D9EF12",
+    "source": "Maximum:",
+    "target": "最大值："
+  },
+  {
+    "namespace": "",
+    "key": "02C71D2446E6504B6420E0801E0D916A",
+    "source": "Plasma Arc with Stasis Pulse — slow on hit, EMP on warp.",
+    "target": "装备停滞脉冲的等离子弧——命中施加减速，曲速释放 EMP。"
+  },
+  {
+    "namespace": "",
+    "key": "03F96C4E48C554CCBB799FA9BD5DD9EF",
+    "source": "Phase Drive with Reactive Recharge — phase to refill the magazine.",
+    "target": "装备反应式充能的相位驱动——进入相位状态即可补充弹匣。"
+  },
+  {
+    "namespace": "",
+    "key": "089EF1604FAE4886A369F3BF58181635",
+    "source": "Rail Gun with Fragment Rounds — mass casualties in seconds.",
+    "target": "装备碎裂弹药的轨道炮——顷刻间重创成群敌人。"
+  },
+  {
+    "namespace": "",
+    "key": "17AF985143348BB4541EF3AC402A408C",
+    "source": "Plasma Arc with Escalating Arc — bouncing plasma that ramps.",
+    "target": "装备递增电弧的等离子弧——不断弹射并增强的等离子攻击。"
+  },
+  {
+    "namespace": "",
+    "key": "1BE098DF4328858FB6CDADBAF63BAC59",
+    "source": "Phase Beam with Radiation Wake — every beam leaves a poisoned trail.",
+    "target": "装备辐射尾迹的相位光束——每道光束都会留下一条剧毒轨迹。"
+  },
+  {
+    "namespace": "",
+    "key": "1C83A77C4B342FDAC41EF386C0E9D74E",
+    "source": "Burst Drive with Gravitational Tether — pull enemies into your wake.",
+    "target": "装备引力牵引的爆发驱动——将敌人拖入航迹之中。"
+  },
+  {
+    "namespace": "",
+    "key": "1F2AE7A345182652BC11FD88769B80AC",
+    "source": "Cruiser Shield with Adaptive Shielding — recharges harder under pressure.",
+    "target": "装备自适应护盾的巡洋舰护盾——压力越大，充能越强。"
+  },
+  {
+    "namespace": "",
+    "key": "2279EC514EA2CD6D7291238F3AE1B282",
+    "source": "Cruiser Shield with Shattered Shields — break to blast.",
+    "target": "装备破碎护盾的巡洋舰护盾——破裂时释放爆炸。"
+  },
+  {
+    "namespace": "",
+    "key": "37ECAAA045682662A21A1D841530C285",
+    "source": "Phase Beam loaded with Overcharge — full charges obliterate.",
+    "target": "装载过载的相位光束——完全充能后可摧毁一切。"
+  },
+  {
+    "namespace": "",
+    "key": "423F1DC74EE97978DA9F5C8D09750943",
+    "source": "Afterburner enhanced with Sakashima Sundrive — burn anything you graze past.",
+    "target": "由坂岛日冕驱动强化的加力推进器——擦身而过也能灼烧敌人。"
+  },
+  {
+    "namespace": "",
+    "key": "510953D2450162D3963E57BAFFEDDD0E",
+    "source": "Cruise Missile with Worldbreaker Payload + Berzerker Energy — lunar-scale ordnance.",
+    "target": "装备破界载荷与狂战能量的巡航导弹——月球级毁灭性军械。"
+  },
+  {
+    "namespace": "",
+    "key": "535FB6424E2C43759326A8A3825CDFC8",
+    "source": "Phase Drive tuned for Evasive Fire — dodge to fire faster.",
+    "target": "为闪避火力调校的相位驱动——闪避后加快射击。"
+  },
+  {
+    "namespace": "",
+    "key": "6C79EFB74AFA118D112217BF592E94B7",
+    "source": "Swarm Missile with Rapid Swarm — relentless ramping fire rate.",
+    "target": "装备迅捷蜂群的蜂群导弹——持续提升射速，攻势永不停歇。"
+  },
+  {
+    "namespace": "",
+    "key": "87DB552C4D189054A84EC9B0E957B70C",
+    "source": "Warp Drive with Reload Rush — every warp slams another mag in the chamber.",
+    "target": "装备装填突进的曲速驱动——每次曲速都会将新弹匣推入膛室。"
+  },
+  {
+    "namespace": "",
+    "key": "9F994C2D44F8387A3D0D34827AD8A496",
+    "source": "Machine Gun with Thermal Feedback Loop — every hit charges the next reload.",
+    "target": "装备热反馈回路的机枪——每次命中都会为下一次装填蓄能。"
+  },
+  {
+    "namespace": "",
+    "key": "A7B32E7A4D4EE4284DAB729FA5CF13D2",
+    "source": "Phase Drive with Radiation Release — phase out, bleed radiation.",
+    "target": "装备辐射释放的相位驱动——脱离相位时释放辐射。"
+  },
+  {
+    "namespace": "",
+    "key": "A835606944AF09793E6D818D4FFDA54A",
+    "source": "Nuclear Field with Hungry Field — every kill heals the hull.",
+    "target": "装备贪噬场域的核能场——每次击杀都会修复船体。"
+  },
+  {
+    "namespace": "",
+    "key": "B46462C14768FAF00361DD806C08797A",
+    "source": "Nova Core signature paired with Offensive Evasion — dodging fuels offense.",
+    "target": "新星核心特性搭配进攻性闪避——以闪避强化攻势。"
+  },
+  {
+    "namespace": "",
+    "key": "BE8FFD0242E8CA05A96A3F8CF8675D38",
+    "source": "Nuclear Field with Fallout Zone — irradiates the battlefield.",
+    "target": "装备辐射区域的核能场——让整个战场笼罩在辐射之中。"
+  },
+  {
+    "namespace": "",
+    "key": "CA96FB31495CBEED21B347B668044A63",
+    "source": "Tactical command. Phase Drive supercharges your Ion Field — area denial weaponized by movement.",
+    "target": "战术指挥。相位驱动会强化离子场——将机动转化为区域封锁火力。"
+  },
+  {
+    "namespace": "",
+    "key": "D3D716EF4176E68755C007917E067514",
+    "source": "Burst Drive with Glancing Blows — dodging knocks foes into your line.",
+    "target": "装备擦身而过的爆发驱动——闪避时将敌人撞入你的火线。"
+  },
+  {
+    "namespace": "",
+    "key": "D5B0ECF44CE781FFD30EF3BDFF1936B7",
+    "source": "Kinetic Field with Kinetic Blast — concussive shockwaves on contact.",
+    "target": "装备动能爆破的动能场——接触时释放震荡冲击波。"
+  },
+  {
+    "namespace": "",
+    "key": "D96ECF9447A7CA236A9603B95EC952A6",
+    "source": "Standard Missile with Stasis Warheads — freeze them in place.",
+    "target": "装备停滞弹头的标准导弹——将敌人冻结在原地。"
+  },
+  {
+    "namespace": "",
+    "key": "D9A117DE4A10B79ECC92219F1F6FB305",
+    "source": "Plasma Arc enhanced with Arc Amplification — each chained hit lands harder.",
+    "target": "由电弧增幅强化的等离子弧——每次连锁命中都更加猛烈。"
+  },
+  {
+    "namespace": "",
+    "key": "DA3044064CA2C1431E483C8AB74C4895",
+    "source": "Frigate Hull with Electro Reactive Armor — counter-discharge on impact.",
+    "target": "装备电反应装甲的护卫舰船体——受击时释放反制电流。"
+  },
+  {
+    "namespace": "",
+    "key": "FACF2556491F9B2EC6C1DBA0587717EE",
+    "source": "Autocannon with Defense Protocol — extra projectiles per shot, harder to break.",
+    "target": "装备防御协议的自动炮——每次射击发射额外投射物，更难被突破。"
+  },
+  {
+    "namespace": "",
+    "key": "FF188DA841708481AE13299B88E33971",
+    "source": "Riftwake breaks the line. EMP Release stuns survivors for Grand Sweep’s 180-degree follow-up.",
+    "target": "裂隙尾迹撕开阵线。EMP 释放眩晕幸存者，再以大范围横扫完成 180 度追击。"
+  },
+  {
+    "namespace": "",
+    "key": "0186EE3F424EC649FA210481950E2570",
+    "source": "Score",
+    "target": "分数"
+  },
+  {
+    "namespace": "",
+    "key": "2D8F1F424830D9D64FB20B8ED2A5ED90",
+    "source": "Score",
+    "target": "分数"
+  },
+  {
+    "namespace": "",
+    "key": "BA6E97AC4414C8409736968BE35B4866",
+    "source": "Score",
+    "target": "分数"
+  },
+  {
+    "namespace": "",
+    "key": "FDB2CEFA4AFDD2B28A3BCAA8948D359A",
+    "source": "Score",
+    "target": "分数"
+  },
+  {
+    "namespace": "",
+    "key": "034A087046E56FDE66CABA969B4EE1D4",
+    "source": "BUTTON TEXT",
+    "target": "按钮文本"
+  },
+  {
+    "namespace": "",
+    "key": "06760619487BFCF1A68AD193A58AB3DA",
+    "source": "High",
+    "target": "高"
+  },
+  {
+    "namespace": "",
+    "key": "0EA996464C840C83DBB757B672A90884",
+    "source": "COST:",
+    "target": "费用："
+  },
+  {
+    "namespace": "",
+    "key": "1526D24B4EE02AC8FEDE59AEC1C9A512",
+    "source": "Audio",
+    "target": "音频"
+  },
+  {
+    "namespace": "",
+    "key": "1779660C4DBD83599A30C4AC8EC142F4",
+    "source": "SHIP",
+    "target": "舰船"
+  },
+  {
+    "namespace": "",
+    "key": "1BEF6E76459071F12A15718E10309577",
+    "source": "Example Combo Box Text",
+    "target": "示例下拉框文本"
+  },
+  {
+    "namespace": "",
+    "key": "1E9035E74B23A8A1B6DCD98DC297788B",
+    "source": "APPLY",
+    "target": "应用"
+  },
+  {
+    "namespace": "",
+    "key": "24B8C1124533A3B50E18108FB44F51AA",
+    "source": "Test 3",
+    "target": "测试 3"
+  },
+  {
+    "namespace": "",
+    "key": "28F2AA924BAF877DB7154295C5FAC0B2",
+    "source": "Type · Lvl 1",
+    "target": "类型 · 等级 1"
+  },
+  {
+    "namespace": "",
+    "key": "29DC8D99472F0DDC15AE279E47C98F2B",
+    "source": "Trigger Event",
+    "target": "触发事件"
+  },
+  {
+    "namespace": "",
+    "key": "3A6F95D1401DFE65A81909941A99F8FE",
+    "source": "Narrative Debug UI",
+    "target": "叙事调试界面"
+  },
+  {
+    "namespace": "",
+    "key": "3D14605D44876448D7FC12915ED4A0EF",
+    "source": "Test",
+    "target": "测试"
+  },
+  {
+    "namespace": "",
+    "key": "475BFAA54C0A371116A35DA1E3A4793A",
+    "source": "Example Text",
+    "target": "示例文本"
+  },
+  {
+    "namespace": "",
+    "key": "49270F52498C7A2E35FA78B26FEAA79F",
+    "source": "Example Selector Text",
+    "target": "示例选择器文本"
+  },
+  {
+    "namespace": "",
+    "key": "59815C1E419FDCAD079E7E9A2E357908",
+    "source": "LEVEL",
+    "target": "等级"
+  },
+  {
+    "namespace": "",
+    "key": "5C323FF14B0B1B6322AB7FB9F953C7CC",
+    "source": "Button Text",
+    "target": "按钮文本"
+  },
+  {
+    "namespace": "",
+    "key": "66DBBAD84D71A8865DA2B4A6B7AC04EA",
+    "source": "SCORE",
+    "target": "分数"
+  },
+  {
+    "namespace": "",
+    "key": "698439DA4BF3A858DDC377B4BBBD1FB3",
+    "source": "Example Slider Text ",
+    "target": "示例滑块文本"
+  },
+  {
+    "namespace": "",
+    "key": "72144DD14B53E852EA5D5D85E3A556BB",
+    "source": "Some text here",
+    "target": "文本内容"
+  },
+  {
+    "namespace": "",
+    "key": "72C7752A4B2433B36A2FB6A29C4E8BA6",
+    "source": "Button Text",
+    "target": "按钮文本"
+  },
+  {
+    "namespace": "",
+    "key": "793ABFF748A094AFA0777DB416751C0C",
+    "source": "BUT:",
+    "target": "但是："
+  },
+  {
+    "namespace": "",
+    "key": "7BDAE6964C74668F2BC2C4A2D887CB65",
+    "source": "Example Checkbox Text",
+    "target": "示例复选框文本"
+  },
+  {
+    "namespace": "",
+    "key": "7D7181D84B33612F89E980A0C9101315",
+    "source": "PLAY",
+    "target": "开始游戏"
+  },
+  {
+    "namespace": "",
+    "key": "920E5BBC4D8F6BF6D5F9BBA459365D89",
+    "source": "Button Text",
+    "target": "按钮文本"
+  },
+  {
+    "namespace": "",
+    "key": "94422B12451790EEC645CE9F87A5592D",
+    "source": "PAN",
+    "target": "平移"
+  },
+  {
+    "namespace": "",
+    "key": "949E231E4E3AA6839B5FB0B10BAA2F67",
+    "source": "KILLS",
+    "target": "击杀数"
+  },
+  {
+    "namespace": "",
+    "key": "95CEB6AB41C6D04EDB67B2A1DCDD48A9",
+    "source": "Row placeholder",
+    "target": "行占位文本"
+  },
+  {
+    "namespace": "",
+    "key": "9E26BB844EF9D97364481B9883E6403F",
+    "source": "QUIT",
+    "target": "退出"
+  },
+  {
+    "namespace": "",
+    "key": "AA6B065046A7B8B73762339593B8DD9E",
+    "source": "Auto",
+    "target": "自动"
+  },
+  {
+    "namespace": "",
+    "key": "AD717A9E4B4BFFE8D8A9669CD7222184",
+    "source": "Example Skill Name",
+    "target": "示例技能名称"
+  },
+  {
+    "namespace": "",
+    "key": "AE19778240A3451B44A2598E63139A36",
+    "source": "Music",
+    "target": "音乐"
+  },
+  {
+    "namespace": "",
+    "key": "C13BE7384AAF268D132F3D8BFF70F476",
+    "source": "SHIP",
+    "target": "舰船"
+  },
+  {
+    "namespace": "",
+    "key": "C37C75B84EA18D37C321C28251B8018F",
+    "source": "Quit",
+    "target": "退出"
+  },
+  {
+    "namespace": "",
+    "key": "C4249D34463E00BF80CDD5A545B27E00",
+    "source": "Exit",
+    "target": "退出"
+  },
+  {
+    "namespace": "",
+    "key": "C5B0979A407C65610CFD628EACEDEB19",
+    "source": "SCORE",
+    "target": "分数"
+  },
+  {
+    "namespace": "",
+    "key": "D4A80B4B43C82D8C2D936CB6337C629A",
+    "source": "CODEX",
+    "target": "图鉴"
+  },
+  {
+    "namespace": "",
+    "key": "D653BCA74BDAC477F28D1290E06E5559",
+    "source": "PAN",
+    "target": "平移"
+  },
+  {
+    "namespace": "",
+    "key": "E617328D45A2C15D3ECA5E86E7D73C3D",
+    "source": "DEV: SKIP REWARDS",
+    "target": "开发：跳过奖励"
+  },
+  {
+    "namespace": "",
+    "key": "ED5F07274EFF98DBCDAFD18B70E177C9",
+    "source": "Audio",
+    "target": "音频"
+  },
+  {
+    "namespace": "",
+    "key": "EEAD9D5546F8F573D407DD82427EA531",
+    "source": "[DEV] WARP ANYWHERE",
+    "target": "[开发] 任意位置曲速"
+  },
+  {
+    "namespace": "",
+    "key": "F7B6E57949F6F3AAB474829CA6F1285C",
+    "source": "DRAG",
+    "target": "拖动"
+  },
+  {
+    "namespace": "",
+    "key": "FB3B934141F3A08DA20FA39AFB18D93D",
+    "source": "ALI",
+    "target": "艾莉"
+  },
+  {
+    "namespace": "",
+    "key": "FD03B1CC4C5FBABC5762BA9DEF6E3616",
+    "source": "STATS",
+    "target": "统计"
+  },
+  {
+    "namespace": "",
+    "key": "0344DFE24B7DBDAE7A60C28031F4C65D",
+    "source": "Next Ship",
+    "target": "下一艘舰船"
+  },
+  {
+    "namespace": "",
+    "key": "5CC427BA489A20AA1BD20E99003EC4EC",
+    "source": "Next Ship",
+    "target": "下一艘舰船"
+  },
+  {
+    "namespace": "",
+    "key": "119363554E5485941FC89C99C15B1C04",
+    "source": "Back",
+    "target": "返回"
+  },
+  {
+    "namespace": "",
+    "key": "727B77DD4BCE1FF413D8C6800BC7634A",
+    "source": "Back",
+    "target": "返回"
+  },
+  {
+    "namespace": "",
+    "key": "C20082E74475C2150B4A1AACD5F59453",
+    "source": "Previous Ship",
+    "target": "上一艘舰船"
+  },
+  {
+    "namespace": "",
+    "key": "C8A9CEDA4C9A2459076921AFD5A9734F",
+    "source": "Previous Ship",
+    "target": "上一艘舰船"
+  },
+  {
+    "namespace": "",
+    "key": "0EF1902344F3D880D495BBA27A705140",
+    "source": "AI Part",
+    "target": "AI 零件"
+  },
+  {
+    "namespace": "",
+    "key": "510F0D6247885D372338A3986A69F612",
+    "source": "AI Part",
+    "target": "AI 零件"
+  },
+  {
+    "namespace": "",
+    "key": "5EF6AAC049F4C2A15E6560AD65D10309",
+    "source": "Target Alien Data",
+    "target": "目标异星数据"
+  },
+  {
+    "namespace": "",
+    "key": "EBD387124F45D5B1E859539669985ED4",
+    "source": "Target CWM Data",
+    "target": "目标 CWM 数据"
+  },
+  {
+    "namespace": "",
+    "key": "C9752FD3439F5779F1EBE58F4354EC25",
+    "source": "Data ",
+    "target": "数据"
+  },
+  {
+    "namespace": "",
+    "key": "7BCEA26643E156A8BEE16B957E6B084A",
+    "source": "Arena: trigger warp extraction",
+    "target": "竞技场：触发曲速撤离"
+  },
+  {
+    "namespace": "",
+    "key": "E911353D4C515EDD3546419DC00EC7EA",
+    "source": "Shield Verification",
+    "target": "护盾验证"
+  }
+]

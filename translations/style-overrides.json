@@ -1,0 +1,102 @@
+[
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_Notfications.uexp",
+    "key": "Notification.Mission.StationDefense.Description",
+    "target": "保卫空间站，抵御来袭的突击舰。"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_MapModifiers.uexp",
+    "key": "DistressCall.Description",
+    "target": "求救信号发出救援请求。并非所有求救都是真的；有些是陷阱。"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_MapModifiers.uexp",
+    "key": "Category.Difficulty.Description",
+    "target": "会出现更强的敌人。会掉落更高品质的战利品。"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_EffectInfo.uexp",
+    "key": "Narrative.Debuff.ArmorDestroyed.Name",
+    "target": "装甲损毁 -50%"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_MapModifiers.uexp",
+    "key": "FortifiedSpace.Guidance",
+    "target": "由敌方炮塔防守"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_MissionInfo.uexp",
+    "key": "Mission.Primary.Shop.Description",
+    "target": "使用空间站设施进行维修、升级并获取装备。"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_MissionInfo.uexp",
+    "key": "Mission.ZoneControl.Secondary.CombatContainer.Description",
+    "target": "一个上锁的军用级装备箱正在发出武器信号。保持接近以绕过安全协议。"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_MissionInfo.uexp",
+    "key": "Mission.Collect.MilitiaSupport.MissionDescription",
+    "target": "舰长，一支与外星势力作战的民兵部队遗失了一批导弹。帮他们找回导弹，他们或许会给我们奖励。"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_MissionInfo.uexp",
+    "key": "Mission.ZoneControl.MilitiaDefense.MissionDescription",
+    "target": "舰长，当地民兵部队正同时与 CWM 和外星势力作战。他们的导弹防御站失去了电力。保持接近，为这些防御站重新供电，帮助民兵守住防线！"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_MissionInfo.uexp",
+    "key": "Mission.ZoneControl.CWMStation.CompletedDescription",
+    "target": "这些空间站已在我们的控制之下。回收的战利品正在转移！"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_NarrativeEvents.uexp",
+    "key": "NE_DeadFrequency_C2_Failure",
+    "target": "这个频段并没有死寂。那是诱饵。一支增援的袭击者打击群在你周围脱离曲速，武器已经就绪。"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_NarrativeEvents.uexp",
+    "key": "NE_SilentBeacon_Description",
+    "target": "一座空间站发出紧急求救信号，随后对所有呼叫保持沉默。ALI 调出读数：生命维持系统正在失效，武器储藏库仍处于激活状态，船员撤离得十分仓促。'沉默的空间站保持沉默，总有原因。'她显然不喜欢这个情况。"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_NarrativeEvents.uexp",
+    "key": "NE_RadiationStormWarning_Description",
+    "target": "远程传感器捕捉到一场正在逼近你的巨大辐射风暴。只剩几分钟应对，而且读数与任何记录都不匹配。ALI 找到了一片足够近、可以躲避的小行星带。'求你了，'她恳求道。'就去那里避一避。'"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_NarrativeEvents.uexp",
+    "key": "NE_SurroundingSignals_C1_Success",
+    "target": "信号将你引向一艘伤痕累累的商船。他们的运输队已经四散，护航舰也已阵亡。他们需要护航穿过这个扇区。"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_NarrativeEvents.uexp",
+    "key": "NE_TheLastTransmission_C1_Success",
+    "target": "日志顺利解密：进行到一半的勘测工作，以及一组被标记的坐标。ALI 安静地将它们归档。某件事正在发生。舰船核心诊断系统在离开途中调校了你的各项系统。"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_NarrativeEvents.uexp",
+    "key": "NE_TollBridge_Cond_Success",
+    "target": "加力燃烧室点火，你在截击舰转向封锁前冲上侧翼。它们始终无法完成射击解算，而你带着他们的全部通行费冲了过去。"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_NarrativeEvents.uexp",
+    "key": "NE_PirateAuction_Cond_Success",
+    "target": "爆发引擎把你送入会场，又在竞拍者拔枪前带你离开。你带走了整笔竞拍资金，无需谈判。"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_NarrativeEvents.uexp",
+    "key": "NE_ProtectionRacket_C2_Success",
+    "target": "威胁还没说完，你就开火了。小艇解体，编队瓦解，而他们保护的货物突然归你所有。"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_NarrativeEvents.uexp",
+    "key": "NE_BurnoutDrifter_C1_Failure",
+    "target": "地图是真的，但漂泊者最后一次修补并不可靠。一条他们说没问题的冷却管线向你的推进器歧管泄漏。"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_NarrativeEvents.uexp",
+    "key": "NE_FeedbackBloom_C1_Success",
+    "target": "你清空所有缓冲区，烧毁受影响的阵列。回声干净地死去，被清除的信号缓存里竟然有一笔可回收的信用点收入。"
+  }
+]

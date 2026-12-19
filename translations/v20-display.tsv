@@ -1,0 +1,296 @@
+Auto Cannon	自动炮
+AutoCannon	自动炮
+RailGun	轨道炮
+Standard Missile	标准导弹
+Afterburners	加力推进器
+Ironclad Core	铁甲核心
+Standard Hull	标准船体
+Medium Shield Generator	中型护盾发生器
+Range	射程
+RELENTLESS	势不可挡
+GAUNTLET	钢铁重拳
+BULWARK	坚壁
+WASTELAND	废土
+CLASSIFIED	机密
+Start Run	开始战斗
+Salvage	打捞物
+ANOMALY	异常现象
+Anomaly	异常现象
+LVL {0} - {1}	等级 {0} - {1}
+<img id="WeaponDamageScalar"/> Field Damage increased by {1}, but Tick Interval is {2} longer.	<img id="WeaponDamageScalar"/> 力场伤害提高 {1}，但伤害间隔延长 {2}。
+A dedicated Machine Gun mounted only on Emergency Protocol's temporary Repair Drone.	仅安装在紧急协议临时维修无人机上的专用机枪。
+A dedicated close-range Machine Gun package used only by DREADWING's Reprisal Fighters.	仅供恐惧之翼的反击战斗机使用的专用近距离机枪。
+A straightforward missile system with balanced fire rate, damage, and area of effect. It excels at hitting clustered enemies but requires precision targeting.	结构简单的导弹系统，射速、伤害与爆炸范围均衡。擅长打击密集敌群，但需要精确瞄准。
+A twelve-Fighter signature wing controlled by DREADWING's shield-band deployment system.	由恐惧之翼的护盾区间部署系统控制的专属编队，包含十二架战斗机。
+Adaptive Cruiser Shield	自适应巡洋舰护盾
+Aftershock Missile	余震导弹
+Arc Cutter blades converge on the firing line. Shattered Shields punish incoming hits, Phase Drive restores Shields, and Shield Breaks empower Aegis.	弧光切割器的刃束汇聚于射击线上。破碎护盾反击来袭攻击，相位驱动恢复护盾，护盾破裂则强化神盾。
+Armored Battleship Shield	装甲战列舰护盾
+Armored Cruiser Shield	装甲巡洋舰护盾
+Armored Frigate Shield	装甲护卫舰护盾
+Armored Plasma Thruster	装甲等离子推进器
+AutoCannon Equipped with Chain Reaction	装备连锁反应的自动炮
+AutoCannon Equipped with Combat Catalyst	装备战斗催化剂的自动炮
+AutoCannon equipped with Burstfire Chamber	装备连发弹膛的自动炮
+BATTERING RAM	攻城锤
+BREAKER CIRCUIT	断路回环
+BREAKWATER	防波堤
+Balanced armor offering moderate protection without sacrificing speed.	均衡装甲，在不牺牲速度的情况下提供适度防护。
+Balanced in all aspects, this gun delivers steady fire with moderate damage and a reliable clip size. Ideal for versatile combat situations.	各方面均衡的武器，火力稳定、伤害适中，弹匣容量可靠，适合多种战斗场景。
+Basic Machine Gun	基础机枪
+Basic Pulse Laser	基础脉冲激光
+Battering Ram Kinetic Field	攻城锤动能力场
+Battleship Bastion Shield	战列舰堡垒护盾
+Battleship Hull equipped with Heavy Armor	装备重型装甲的战列舰船体
+Battleship Hull equipped with Pulsing Plating	装备脉冲镀层的战列舰船体
+Battleship Hull equipped with Titanium Plating.	装备钛合金镀层的战列舰船体。
+Battleship Sheild Equipped with Bastion Protocol	装备堡垒协议的战列舰护盾
+Battleship Sheild Equipped with Shield Extender	装备护盾扩展器的战列舰护盾
+Battleship Shield equipped with Power Surge	装备能量涌动的战列舰护盾
+Battleship Shield equipped with Shielded Armor	装备护盾装甲的战列舰护盾
+Bouncing plasma + drop mines. Reposition rains hazards behind you.	弹射等离子搭配布雷，在机动转移时于身后留下重重杀机。
+Burn hot, reload fast. Afterburners damage anything you skim past while your laser refits between strafes.	炽热推进，快速装填。加力推进器灼伤擦身而过的敌人，激光武器则在扫射间隙完成装填。
+Burst Drive	爆发驱动
+Burst into the cluster, end it with plasma. Missile kills chain plasma blasts across the swarm.	冲入敌群，以等离子终结战斗。导弹击杀会在敌群中引发连锁等离子爆炸。
+Bursted AutoCannon	连发自动炮
+CATACLYSM	大灾变
+CITADEL	堡垒
+CRUSH DEPTH	极限深压
+Calibrated Systems	校准系统
+Cascading Plasma Arc	连锁等离子弧
+Cataclysm Rail Gun	灾变轨道炮
+Chain Strike Missile	连击导弹
+Chained AutoCannon	连锁自动炮
+Charges before firing a powerful instant-hit beam that pierces through enemies in a line.	蓄力后发射强大的瞬发光束，贯穿直线上的敌人。
+Citadel Autocannon	堡垒自动炮
+Compression Field corrals enemies while Afterburners carry Aegis through the formation. Shielded Armor restores Shields when hull damage gets through.	压缩力场聚拢敌人，加力推进器携神盾穿过敌阵。船体受到伤害时，护盾装甲会恢复护盾。
+Compression Field turns forced movement into damage. The first recovered Shield charge blasts enemies near the hangar.	压缩力场将强制位移转化为伤害。恢复的第一层护盾充能会轰击机库附近的敌人。
+Contains all Sub Systems, with Mining Equipment, Pickup Drones, Teachers for Experience, and Traders for Gold Gained.	整合各类子系统，包括采矿设备、拾取无人机、提升经验收益的教学模块和提升信用点收益的交易模块。
+Creates a forward-facing hemispherical damage zone, making ship heading and aggressive positioning part of the attack.	在前方生成半球形伤害区域，舰船朝向与主动走位都将影响攻击效果。
+Creates a ring-shaped damage zone with an inner dead zone, rewarding careful distance control.	生成内圈无伤害的环形伤害区域，需要精确控制距离。
+Creates a spherical damage zone around the ship that repeatedly damages nearby enemies.	在舰船周围生成球形伤害区域，持续伤害附近敌人。
+Crit beams refract across enemies. Shields recharge harder the longer you push.	暴击光束在敌人之间折射。持续进攻越久，护盾充能就越强。
+Crit missiles spawn more missiles. One good shot becomes a swarm.	导弹暴击会生成更多导弹，一次精准命中便可引发导弹风暴。
+Crit, irradiate, repeat. The longer the fight, the more poisoned the battlefield gets.	暴击、辐射、循环往复。战斗越久，战场上的辐射就越致命。
+Critcal Cruise Missile Ordinance	暴击巡航导弹军械
+Crits feed the chain. Each bounce hits harder than the last.	暴击强化连锁，每次弹射都比上一次更加致命。
+Cruise Missile Equipped with Critical Capacity and Ordinance OverDrive	装备暴击容量与军械超载的巡航导弹
+Cruise Missile equipped with Nuclear Warheads.	装备核弹头的巡航导弹。
+Cruise Missile equipped with Recyled Ammo.	装备弹药回收的巡航导弹。
+Cruiser Hull Equipped with Electro Reactive Armor	装备电反应装甲的巡洋舰船体
+Cruiser Hull Equipped with Pulsing Plating	装备脉冲镀层的巡洋舰船体
+Cruiser Hull Equipped with Titanium Plating	装备钛合金镀层的巡洋舰船体
+Cruiser Shield equipped with Power Surge	装备能量涌动的巡洋舰护盾
+Cruiser Shield equipped with Radiation Leak	装备辐射泄漏的巡洋舰护盾
+Cruiser Shield equipped with Shielded Armor	装备护盾装甲的巡洋舰护盾
+DEAD RECKONING	航位推算
+DISRUPTOR	扰乱者
+DREADWING's carrier core. Its effective component level scales Reprisal Fighter Health and Damage.	恐惧之翼的航母核心。其有效组件等级决定反击战斗机的生命值与伤害。
+Decimator Railgun	毁灭者轨道炮
+Default AutoCannon	默认自动炮
+Default Cruise Missile	默认巡航导弹
+Default Phase Thrusters equipped with Phase Drive.	装备相位驱动的默认相位推进器。
+Default RailGun	默认轨道炮
+Default Standard Missile	默认标准导弹
+Default Sub System	默认子系统
+Default Warp Drive	默认跃迁驱动
+Deploys three orbiting drones that intercept nearby enemies and detonate on impact.	部署三架环绕无人机，拦截附近敌人并在撞击时引爆。
+Deploys three synchronized Impact Drones around your ship. Each drone independently intercepts the nearest nearby threat and detonates on contact, dealing heavy damage in an area. Destroyed drones are rebuilt after a delay.	在舰船周围部署三架同步冲击无人机。每架无人机独立拦截最近的威胁，接触时引爆，造成高额范围伤害。被摧毁的无人机会在一段时间后重建。
+Description missing	暂无描述
+Dimensional Phase Drive	维度相位驱动
+Disruptor Plasma Arc	扰乱者等离子弧
+Dodge to fire faster, charge to obliterate.	闪避提升射速，蓄力歼灭敌人。
+Drone Bay - Fighter	无人机舱 - 战斗机
+EMP Warp Drive	电磁脉冲跃迁驱动
+EMP on warp, slow on hit. Nobody moves while Leviathan finishes the work.	跃迁释放电磁脉冲，命中施加减速。利维坦终结战斗时，谁也别想逃。
+EPICENTER	震中
+Each hit charges the next reload. When the gun stops, the room explodes.	每次命中都为下一次装填充能。枪声停歇之时，便是全场爆炸之刻。
+Electro Reactive Frigate Hull	电反应护卫舰船体
+Electro-Plating	电能镀层
+Emergency Protocol Machine Gun	紧急协议机枪
+Enhanced Frigate Shield	强化护卫舰护盾
+Enhanced Phase Drive	强化相位驱动
+Enhanced Phase Thrusters equipped with Phase Drive.	装备相位驱动的强化相位推进器。
+Enhanced Plasma Thruster	强化等离子推进器
+Enhanced Plasma Thruster Equipped with basic Burst Drive	装备基础爆发驱动的强化等离子推进器
+Escalating Plasma Arc	递增等离子弧
+Evasive Phase Drive	闪避相位驱动
+Event Horizon groups enemies for Riftwake. Warp Resistance protects Sunder after the jump.	事件视界聚拢敌人，供裂隙尾迹打击。跃迁抗性在跳跃后保护裂空者。
+Expands in rhythmic damage pulses, then collapses to a small core between beats.	随节奏扩张并造成脉冲伤害，在两次脉冲之间收缩为小型核心。
+Extended Battleship Shield	扩容战列舰护盾
+Extended Machine Gun	扩容机枪
+FALLOUT	核尘
+FAULTLINE	断层
+FEEDBACK	反馈
+FISSION	裂变
+FLAKSCREEN	防空屏障
+FROSTBITE	霜噬
+Fallout Drive	核尘驱动
+Field Marshal Ion Field	元帅离子力场
+Field kills feed your hull. Charge in armored, reap at range.	力场击杀修复船体。披甲冲锋，以力场收割敌人。
+Fighter Damage	战斗机伤害
+Fighter Health	战斗机生命值
+Fires a heavy disc that reverses after impact, damaging enemies again on the return path.	发射沉重的圆盘，命中后折返，在返回路径上再次伤害敌人。
+Fires a missile that creates a gravity well at its destination, pulling nearby enemies inward before detonating.	发射导弹，在目标位置生成引力井，吸入附近敌人后引爆。
+Fires a rapid stream of low-damage projectiles, excelling at sustained pressure and frequent on-hit effects.	快速发射低伤害弹丸，擅长持续压制并频繁触发命中效果。
+Fires a slow, heavy homing missile with massive damage and a wide blast radius.	发射缓慢的重型追踪导弹，造成巨大伤害与大范围爆炸。
+Fires a wide blast of close-range projectiles, delivering heavy damage against nearby targets.	发射宽幅近距离弹幕，对附近目标造成高额伤害。
+Fires an instant-hit beam that bounces between nearby enemies, rewarding dense groups.	发射在附近敌人之间弹射的瞬发光束，对密集敌群效果尤佳。
+Fires homing missiles with a reliable blast radius, making it an approachable foundation for explosive builds.	发射爆炸范围可靠的追踪导弹，是爆炸流配装的易用基础。
+Fires multiple small homing missiles that spread damage and trigger effects across groups of enemies.	发射多枚小型追踪导弹，在敌群中分散造成伤害并触发效果。
+Fires slow, high-damage projectiles that pierce through multiple enemies in a line.	发射速度较慢的高伤害弹丸，贯穿直线上的多个敌人。
+Fires steady, moderate-damage projectiles with a small impact area, making it a reliable all-rounder.	稳定发射伤害适中、影响范围较小的弹丸，是可靠的通用武器。
+Focused Swarm Missile	集火蜂群导弹
+Frigate Extended Shield	护卫舰扩容护盾
+Frigate Hull equipped with Neutron Plating	装备中子镀层的护卫舰船体
+Frigate Hull equipped with Pulsing Plating	装备脉冲镀层的护卫舰船体
+Frigate Hull equipped with Titanium Plating	装备钛合金镀层的护卫舰船体
+Frigate Neutron Hull	护卫舰中子船体
+Frigate Shield	护卫舰护盾
+Frigate Shield Equipped with Shield Extender	装备护盾扩展器的护卫舰护盾
+Frigate Shield equipped with Power Surge	装备能量涌动的护卫舰护盾
+Frigate Shield equipped with Shielded Armor	装备护盾装甲的护卫舰护盾
+Frostbite Missile	霜噬导弹
+Glancing Burst Drive	掠击爆发驱动
+Gravity Based Sub System	引力子系统
+HALF-LIFE	半衰期
+HAMMERFALL	重锤落击
+HARVESTER	收割者
+Half-Life Phase Beam	半衰期相位光束
+Harvester Nuclear Field	收割者核能力场
+Heavy Battleship Hull	重型战列舰船体
+Heavy Hull	重型船体
+High-capacity shields capable of absorbing tremendous punishment.	高容量护盾，能够承受猛烈攻击。
+Impact Drone Bay	冲击无人机舱
+Ion Field weaponized with concentrated Ion Beams and Tactical Surge bursts.	以聚焦离子束和战术涌动爆发强化离子力场。
+Ion pulses push nearby enemies outward while falling Shields deploy more Fighters.	离子脉冲推开附近敌人，护盾下降则部署更多战斗机。
+Irradiated Railgun	辐射轨道炮
+Kinetic Blast Field	动能爆破力场
+Kinetic-guided Cruise Missiles erase priority targets while Overclocked Shields cycle Fighter pairs through the hangar.	动能制导巡航导弹消灭优先目标，超频护盾让战斗机两两轮换出入机库。
+Large Shield Generator	大型护盾发生器
+Launches a coordinated five-drone fighter swarm controlled by the carrier.	发射由航母控制、协同作战的五机无人战斗机群。
+Learning Sub System	学习子系统
+Light Hull	轻型船体
+Lightweight armor that prioritizes speed over protection.	轻量化装甲，侧重速度而非防护。
+Low-capacity shields suitable for agile ships that avoid damage.	低容量护盾，适合依靠机动规避伤害的舰船。
+MIRAGE	蜃影
+MISSING DESCRIPTION	暂无描述
+Machine Gun equipped with Nanobot Rounds.	装备纳米机器人弹的机枪。
+Machine gun with Extended AutoLoader Equipped.	装备扩展自动装弹机的机枪。
+Medium-capacity shields offering solid protection for balanced combat.	中等容量护盾，为均衡作战提供稳固防护。
+Micro Warp Drive	微型跃迁驱动
+Minelayer Phase Drive	布雷相位驱动
+Move fast, hit harder. The faster you go, the deadlier the field becomes.	高速移动，重击敌人。速度越快，力场就越致命。
+Nanobot Machine Gun	纳米机器人机枪
+Nemesis Core	复仇女神核心
+Nova Core (Offensive Evasion)	新星核心（进攻性闪避）
+Nuclear Cruise Missile	核巡航导弹
+OUTER RING	外环
+OVERHEAT	过热
+One in the chamber, one shot to the head. Reload Rush keeps the cycle ruthless.	膛中一发，一击致命。装填突进让致命循环永不停歇。
+Orbital Beam	轨道光束
+Overcharged Phase Beam	超充相位光束
+Overheat Machine Gun	过热机枪
+PRISM	棱镜
+Phantom Drive	幻影驱动
+Phase Drive	相位驱动
+Phase Drive equipped with Dimensional Tear.	装备维度撕裂的相位驱动。
+Phase Drive that drops a Proximity Trail behind every jump.	每次跳跃都会在身后留下近炸轨迹的相位驱动。
+Phase Thrusters equipped with Phase Drive and Hologram Skin Augment.	装备相位驱动与全息外壳增强件的相位推进器。
+Phase Thrusters equipped with Phase Drive and Reload Rush Augment	装备相位驱动与装填突进增强件的相位推进器
+Phase out, stasis them, vanish before they react. Holograms cover your retreat.	相位脱离，静滞敌人，在他们反应之前消失。全息影像掩护你的撤退。
+Pierce, leave poison. Every railgun pierce and every warp jump bleeds radiation into the battlefield.	贯穿敌人，留下剧毒。每次轨道炮贯穿与跃迁跳跃都会向战场散播辐射。
+Plasma Burst Drive	等离子爆发驱动
+Plasma Thruster Equipped with Burst Drive and Armored Charge	装备爆发驱动与装甲冲锋的等离子推进器
+Plasma Thruster Equipped with basic Burst Drive	装备基础爆发驱动的等离子推进器
+Plasma Thruster Equipped with basic Burst Drive equipped with Plasma Overload.	装备基础爆发驱动与等离子过载的等离子推进器。
+Plasma Thruster Equipped with basic Burst Drive equipped with Radiation Release.	装备基础爆发驱动与辐射释放的等离子推进器。
+Power Surged Battleship Shield	能量涌动战列舰护盾
+Power Surged Cruiser Shield	能量涌动巡洋舰护盾
+Power Surged Frigate Shield	能量涌动护卫舰护盾
+Pulse Laser description goes here	暂无脉冲激光描述
+Pulse Laser equipped with Recycled Ammo.	装备弹药回收的脉冲激光。
+Pulsing Battleship Hull	脉冲战列舰船体
+Pulsing Cruiser Hull	脉冲巡洋舰船体
+Pulsing Frigate Hull	脉冲护卫舰船体
+Pure defense. Extra projectiles per shot, shields that never go down.	纯粹的防御。每次射击都有额外弹丸，护盾始终屹立不倒。
+RINGWALKER	环行者
+RUPTURE	破裂
+Radiated Cruiser Shield	辐射巡洋舰护盾
+Radiated Plasma Thruster	辐射等离子推进器
+Radiation trails along every beam. Move, shoot, and the battlefield slowly dies around you.	每束光线都留下辐射轨迹。边移动边射击，让周围战场逐渐化为死地。
+Radioactive Phase Drive	放射性相位驱动
+RailGun Equipped with Reactor Breach	装备反应堆破裂的轨道炮
+RailGun equipped with One in the Chamber Augment	装备膛中一发增强件的轨道炮
+RailGun equipped with Soft Point Rounds	装备软尖弹的轨道炮
+Rampage Autocannon	狂暴自动炮
+Rapid Gravity Missiles disrupt groups before Fighters deploy. Phase Drive restores Shields to recall and rearm them.	速射引力导弹在战斗机出动前扰乱敌群。相位驱动恢复护盾，召回战斗机并重新整备。
+Rapid Swarm Missile	速射蜂群导弹
+Rapidly fires instant-hit beam pulses for steady, reliable pressure.	快速发射瞬发脉冲光束，施加稳定可靠的火力压制。
+Reactive Phase Drive	反应式相位驱动
+Reclaimer Disc	回收者圆盘
+Recycling Pulse Laser	回收脉冲激光
+Recyled Cruise Missile	回收巡航导弹
+Refracted Pulse Laser	折射脉冲激光
+Reinforced armor providing maximum protection at the cost of maneuverability.	强化装甲，牺牲机动性以提供最大防护。
+Releases a damaging pulse, then contracts to push nearby enemies outward and pull distant enemies inward.	释放伤害脉冲后收缩，将近处敌人推开、远处敌人拉近。
+Reload Rush Warp Drive	装填突进跃迁驱动
+Repair Drone Damage per Shot	维修无人机单发伤害
+Reprisal Machine Gun	反击机枪
+Resonance Field	共振力场
+Riftwake cuts the approach. Waste Heat Recycling irradiates the exit, and Concussive Load blasts survivors away.	裂隙尾迹切断来路，余热回收辐射出口，震荡载荷轰飞幸存者。
+Riftwake opens the lane. Charging Pulse burns the exit while Extended Aperture widens the Phase Beam.	裂隙尾迹开辟通路，充能脉冲灼烧出口，扩展孔径则拓宽相位光束。
+SCRAMBLE	紧急出击
+SHOCK FRONT	冲击前锋
+SINGULARITY	奇点
+STARWARD's escort core. It carries the exclusive Aegis Capacitor Array signature system.	星卫的护航核心，搭载专属的神盾电容阵列系统。
+SUNDANCER	逐日者
+SUNDER's assault core. It carries the Riftwake signature system.	裂空者的突击核心，搭载专属的裂隙尾迹系统。
+SWEET SPOT	最佳距离
+Self-repairing hull with Autocannon that fires faster after each kill.	自我修复船体搭配自动炮，每次击杀后射速都会提升。
+Shattered Cruiser Shield	破碎巡洋舰护盾
+Single-target swarms ramp with repeat hits. Dodge knocks the rest into your firing line.	蜂群导弹反复命中单个目标时威力递增。闪避将其余敌人击入射击线。
+Singularity Burst Drive	奇点爆发驱动
+Small Shield Generator	小型护盾发生器
+Smart Sub System	智能子系统
+Soft Point RailGun	软尖弹轨道炮
+Standard Hyper Velocity Missile	标准超高速导弹
+Standard Missile equipped with Hyper Velocity Missiles.	装备超高速导弹增强件的标准导弹。
+Standard Missile with Followup Strike equipped.	装备追击打击的标准导弹。
+Standard Missile with Plasma Aftershock Augment Eqiupped.	装备等离子余震增强件的标准导弹。
+Stun-charge in, fragment rounds out. Mass casualties in seconds.	眩晕冲锋切入，破片弹药倾泻，转瞬之间歼灭敌群。
+Sub System	子系统
+Sub System Equipped with Gravitic Manipulation Field	装备引力操控场的子系统
+Sub System with AI Armor Assist Equipped.	装备智能装甲辅助的子系统。
+Sub System with Learning Curve Augment Equipped.	装备学习曲线增强件的子系统。
+Sub System with Prime Condition equipped.	装备巅峰状态的子系统。
+Sub Systems	子系统
+Sustained Machine Gun fire activates Supercharged Turret. Reload Rush accelerates Warp repositioning, while extended Shields strengthen Aegis detonations.	机枪持续射击激活超充炮塔。装填突进加快跃迁转移，扩容护盾则强化神盾爆炸。
+Swarm Carrier Fighter Bay	蜂群航母战斗机舱
+Swarm Missile equipped with Focus Fire Augment.	装备集中火力增强件的蜂群导弹。
+Swarm Missile that comes equipped with Critical Swarm Augment.	自带暴击蜂群增强件的蜂群导弹。
+Swarm Missiles	蜂群导弹
+Sweeps an array of cutting beams across a wide arc. Each beam cuts through every enemy and environmental obstacle along its path.	以一组切割光束扫过宽阔弧面，每束光线都会贯穿路径上的所有敌人与环境障碍。
+TACTICAL ABILITY: Activate for a short but powerful speed boost in your current direction.	战术能力：激活后沿当前方向获得短暂而强劲的加速。
+TACTICAL ABILITY: Activate to choose a nearby location for instant teleportation.	战术能力：激活后选择附近位置，立即传送至该处。
+TACTICAL ABILITY: Activate to gain a temporary boost of speed.	战术能力：激活后暂时提升速度。
+TACTICAL ABILITY: Activate to gain speed, pass through ships/projectiles, and become immune to damage.	战术能力：激活后提升速度、穿过舰船与弹丸，并免疫伤害。
+Tactical Phase Drive	战术相位驱动
+Take the hit, hit them back. Shields breaking blasts the room while swarm missiles ramp on fire.	承受攻击，强势反击。护盾破裂引爆全场，蜂群导弹越射越强。
+Tempest Missiles	风暴导弹
+Test Loadout	测试配装
+The biggest payload in the game. Slow-firing missiles that hit like a small moon.	游戏中载荷最大的导弹，射速缓慢，威力却如小型卫星撞击。
+Thick armor and an Autocannon that speeds up with every kill. Stay in the fight long enough and nothing can keep up.	厚重装甲搭配随击杀提升射速的自动炮。战斗持续得越久，就越无人能敌。
+Titanium Battleship Hull	钛合金战列舰船体
+Titanium Cruiser Hull	钛合金巡洋舰船体
+Titanium Frigate Hull	钛合金护卫舰船体
+Two fields, one black hole. Pull them in, watch them dissolve.	双重力场汇聚为一个黑洞，将敌人吸入，任其消融。
+VANGUARD	先锋
+Vulcan Fighter Hangar	火神战斗机库
+WORLDBREAKER	碎界者
+Warp Drive equipped with EMP Release.	装备电磁脉冲释放的跃迁驱动。
+Warp Drive equipped with Warp Resistance	装备跃迁抗性的跃迁驱动
+Warp Drive equipped with Waste Heat Recycling	装备余热回收的跃迁驱动
+Warp Resistant Drive	抗性跃迁驱动
+Wide flak blasts clear a path while stronger Shields strengthen Aegis detonations.	宽幅防空弹幕开辟道路，更强的护盾则强化神盾爆炸。
+Worldbreaker Cruise Missile	碎界者巡航导弹

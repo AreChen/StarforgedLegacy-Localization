@@ -1,0 +1,310 @@
+[
+  {
+    "namespace": "",
+    "key": "085841E0435B204A9AC4DC82D24F667E",
+    "source": "Current XP",
+    "occurrences": [
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+        "offset": 10190,
+        "kind": "property"
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "key": "085841E0435B204A9AC4DC82D24F667E",
+    "source": "XP",
+    "occurrences": [
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+        "offset": 42005,
+        "kind": "property"
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "key": "274A06A1452631671A64199947B5011F",
+    "source": "Sweeps a wide arc with cutting beams.",
+    "occurrences": [
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/StartingAugmentOverhaul/DA_Loadout_Entry_Starward_Breaker_Circuit_ArcCutter.uexp",
+        "offset": 334,
+        "kind": "property"
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "key": "274A06A1452631671A64199947B5011F",
+    "source": "Sweeps cutting beams in an arc.",
+    "occurrences": [
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_ArcCutter.uexp",
+        "offset": 328,
+        "kind": "property"
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "key": "2D6FE9DE4E13026C7AFCC59EEDB4EF3A",
+    "source": "Fighters pursue nearby enemies.",
+    "occurrences": [
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_DroneBay_Fighter_MachineGun.uexp",
+        "offset": 200,
+        "kind": "property"
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "key": "2D6FE9DE4E13026C7AFCC59EEDB4EF3A",
+    "source": "Fighters that pursue nearby enemies.",
+    "occurrences": [
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/StartingAugmentOverhaul/DA_Loadout_Entry_Dreadwing_Air_Cover_VulcanFighters.uexp",
+        "offset": 208,
+        "kind": "property"
+      },
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/StartingAugmentOverhaul/DA_Loadout_Entry_Rook_Battlegroup_VulcanFighters.uexp",
+        "offset": 198,
+        "kind": "property"
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "key": "37D0F66F4E5FC9E315F6CA90E1669C14",
+    "source": "Charges a beam that cuts through enemies.",
+    "occurrences": [
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/StartingAugmentOverhaul/DA_Loadout_Entry_Sunder_Rupture_PhaseBeam.uexp",
+        "offset": 304,
+        "kind": "property"
+      },
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Drone_PhaseBeam.uexp",
+        "offset": 356,
+        "kind": "property"
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "key": "37D0F66F4E5FC9E315F6CA90E1669C14",
+    "source": "Charges a piercing beam.",
+    "occurrences": [
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_PhaseBeam.uexp",
+        "offset": 288,
+        "kind": "property"
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "key": "37ED2F9F4856E63C5BEBEC8B0C27195C",
+    "source": "Formation support with piercing railgun fire.",
+    "occurrences": [
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/StartingAugmentOverhaul/DA_Loadout_Entry_Rook_Firebase_ArsenalSentries.uexp",
+        "offset": 208,
+        "kind": "property"
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "key": "37ED2F9F4856E63C5BEBEC8B0C27195C",
+    "source": "Sentries hold formation and fire.",
+    "occurrences": [
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_DroneBay_Support_RailSentry.uexp",
+        "offset": 205,
+        "kind": "property"
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "key": "3E7D62754F43EBC27A8A4F88BBAD8D90",
+    "source": "Forms a damaging ring around the ship.",
+    "occurrences": [
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/StartingAugmentOverhaul/DA_Loadout_Entry_Stormbolt_Live_Wire_IonField.uexp",
+        "offset": 308,
+        "kind": "property"
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "key": "3E7D62754F43EBC27A8A4F88BBAD8D90",
+    "source": "Rings the ship with damage.",
+    "occurrences": [
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_IonField.uexp",
+        "offset": 292,
+        "kind": "property"
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "key": "4D4938524DF3142D9F0D75BF3F1A9F77",
+    "source": "Fires volleys of homing missiles.",
+    "occurrences": [
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Missile_Swarm.uexp",
+        "offset": 304,
+        "kind": "property"
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "key": "4D4938524DF3142D9F0D75BF3F1A9F77",
+    "source": "Fires volleys of small homing missiles.",
+    "occurrences": [
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/StartingAugmentOverhaul/DA_Loadout_Entry_Kestrel_Saturation_SwarmMissiles.uexp",
+        "offset": 310,
+        "kind": "property"
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "key": "742D99404E8E9A546EEE7DBD744F0B10",
+    "source": "Fires rounds that burst on impact.",
+    "occurrences": [
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Autocannon.uexp",
+        "offset": 280,
+        "kind": "property"
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "key": "742D99404E8E9A546EEE7DBD744F0B10",
+    "source": "Fires steady rounds that burst on impact.",
+    "occurrences": [
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/StartingAugmentOverhaul/DA_Loadout_Entry_Stormbolt_Dead_Zone_Autocannon.uexp",
+        "offset": 286,
+        "kind": "property"
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "key": "8F3D1C494B2EEDDBA04B7E98CF19CEE0",
+    "source": "0.5.0 / DEC 2026",
+    "occurrences": [
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Roadmap/Data/DT_RoadmapEntries.uexp",
+        "offset": 2819,
+        "kind": "property"
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "key": "8F3D1C494B2EEDDBA04B7E98CF19CEE0",
+    "source": "TARGET: DEC 2026",
+    "occurrences": [
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Roadmap/WBP_RoadmapCard.uexp",
+        "offset": 5151,
+        "kind": "property"
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "key": "90EE69F24D3EB4CAB2DFF694027D3CC6",
+    "source": "• Fight the Observers in a new system.\n• 5 bosses, 11 missions, 22 stories.\n• 37 new Augments with 12 Capstones.\n• Hire mercenaries and hack consoles.\n• Raise your score with Instability.",
+    "occurrences": [
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Roadmap/Data/DT_RoadmapEntries.uexp",
+        "offset": 2330,
+        "kind": "property"
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "key": "90EE69F24D3EB4CAB2DFF694027D3CC6",
+    "source": "• New Alien star system and maps.\n• Distinct enemies and bosses.\n• Missions and narrative encounters.\n• Sector Tiers I / II / III.\n• Optional Sector Instability challenges with greater rewards.\n• Alien technology to unlock.\n• Augment improvements and weapon balance.",
+    "occurrences": [
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Roadmap/WBP_RoadmapCard.uexp",
+        "offset": 4503,
+        "kind": "property"
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "key": "B6D0291A4A081CA804503DBC796BA306",
+    "source": "Fires explosive homing missiles.",
+    "occurrences": [
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Missile_Standard.uexp",
+        "offset": 315,
+        "kind": "property"
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "key": "B6D0291A4A081CA804503DBC796BA306",
+    "source": "Launches explosive homing missiles.",
+    "occurrences": [
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/StartingAugmentOverhaul/DA_Loadout_Entry_Kestrel_Talon_StandardMissile.uexp",
+        "offset": 321,
+        "kind": "property"
+      },
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/StartingAugmentOverhaul/DA_Loadout_Entry_Leviathan_Frostbite_StandardMissile.uexp",
+        "offset": 321,
+        "kind": "property"
+      },
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/StartingAugmentOverhaul/DA_Loadout_Entry_Trailblazer_Plasma_Storm_StandardMissile.uexp",
+        "offset": 321,
+        "kind": "property"
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "key": "E3854A2E402210FB1F6867A643318F9C",
+    "source": "Laser fighters pursue enemies.",
+    "occurrences": [
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_DroneBay_Fighter_PulseLaser.uexp",
+        "offset": 200,
+        "kind": "property"
+      }
+    ]
+  },
+  {
+    "namespace": "",
+    "key": "E3854A2E402210FB1F6867A643318F9C",
+    "source": "Laser fighters that pursue nearby enemies.",
+    "occurrences": [
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/StartingAugmentOverhaul/DA_Loadout_Entry_Dreadwing_Arc_Command_PulseFighters.uexp",
+        "offset": 208,
+        "kind": "property"
+      }
+    ]
+  }
+]

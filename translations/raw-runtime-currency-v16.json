@@ -1,0 +1,26 @@
+[
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/BP_Global_Data.uexp",
+    "offset": 7850,
+    "source": "Credits",
+    "target": "信用点"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/BP_Global_Data.uexp",
+    "offset": 7934,
+    "source": "Materials",
+    "target": "材料"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/BP_Global_Data.uexp",
+    "offset": 8020,
+    "source": "Science",
+    "target": "科研点"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/BP_Global_Data.uexp",
+    "offset": 8104,
+    "source": "Artifacts",
+    "target": "遗物"
+  }
+]

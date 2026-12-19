@@ -1,0 +1,80 @@
+Captain, sector conditions: {0}	舰长，扇区状况：{0}
+Sector Conditions	扇区状况
+Boss Detected	发现首领
+New Contract	新合约
+Endless Phase {0}	无尽阶段 {0}
+Hull	船体
+Other	其他
+Shields	护盾
+Subsystems	子系统
+Thrusters	推进器
+Weapons: Beams	武器：光束
+Weapons: Fields	武器：力场
+Weapons: General	武器：通用
+Weapons: Missiles	武器：导弹
+Weapons: Projectiles	武器：弹丸
+Spend {0} to unlock	花费 {0} 解锁
+Pool at capacity. Re-enable another augment first.	已达禁用上限，请先重新启用另一个增强件。
+Disable	禁用
+Enabled in drop pool	已加入掉落池
+Slots used: {0} / {1}	已用槽位：{0} / {1}
+COMBAT LOG UNAVAILABLE	战斗日志不可用
+CHALLENGE: {0}	挑战：{0}
+CHALLENGE	挑战
+Press a key for [{0}] ({1})\n\nEsc to cancel  |  Delete / Backspace to clear	请为 [{0}]（{1}）按下一个按键\n\nEsc 取消  |  Delete / Backspace 清除
+Primary	主要
+Lvl {Level}	等级 {Level}
+Progress: {0}%	进度：{0}%
+Bonus Rewards: {0}	额外奖励：{0}
+AVAILABLE	可用
+({Count} maps)	（{Count} 张地图）
+Component Upgrade	组件升级
+{0} component upgrade	{0} 组件升级
+Component	组件
+Upgrade {0}	升级 {0}
+Rolls a valid upgrade for your ship.	为你的舰船随机生成一项适用升级。
+Random {0} {1} Enhancement	随机 {0} {1} 强化
+(Persistent)	（持续生效）
+Rewards	奖励
+({Count} map)	（{Count} 张地图）
+Choose one pre-augmented combo weapon.	选择一件预装增强件的组合武器。
+Combo Weapon Choice	组合武器选择
+Ship Systems	舰船系统
+This ship is unavailable. Select another ship and try again.	此舰船不可用，请选择另一艘舰船后重试。
+Unable to Start Run	无法开始战斗
+Purchase	购买
+View in Codex	在图鉴中查看
+Augment	增强件
+{0}/{1} UNLOCKED	已解锁 {0}/{1}
+BATTLESHIPS	战列舰
+CRUISERS	巡洋舰
+FRIGATES	护卫舰
+FREE	免费
+SIGNAL DISCOUNT	信号折扣
+Select an offer to banish for the rest of this run	选择一件商品，使其在本局余下时间不再出现
+Select an offer to hold for the next shop	选择一件商品，保留至下一家商店
+FULL REPAIR	完全修复
+REPAIR {0} HP	修复 {0} 点船体值
+REPAIR +5%	修复 +5%
+Background Audio	后台音效
+Damage Numbers	伤害数字
+Show Every Hit	显示每次命中
+Stacked	合并显示
+Gamepad Vibration	手柄震动
+A sector hazard is active.	当前扇区存在环境危害。
+Reward:	奖励：
+Copy	复制
+Your current identifier:	你当前的标识符：
+Privacy notice	隐私声明
+Reset	重置
+Resets the identifier used for future gameplay data. Data already collected is not deleted by this — to request deletion, contact support with your previous identifier (shown here before you reset).	重置今后游戏数据使用的标识符。此操作不会删除已收集的数据。如需删除，请向客服提供旧标识符（重置前显示于此处）。
+Reset telemetry identifier	重置遥测标识符
+Sends data about your runs so we can balance the game. Never includes your name or Steam account.	发送你的对局数据，以帮助我们调整游戏平衡。绝不包含你的姓名或 Steam 账号。
+Share gameplay data	分享游戏数据
+Not generated	尚未生成
+We'd like to collect gameplay data — things like which ships and augments you use, how runs end, and where players get stuck. It helps us balance the game.\n\nWe never collect your name, your Steam ID, your messages, or anything you type. Your data is tied only to a random identifier that you can reset or delete at any time.\n\nYou can change this whenever you like in Settings under Privacy.	我们希望收集游戏数据，例如你使用的舰船和增强件、对局如何结束，以及玩家在哪些地方遇到困难。这有助于我们调整游戏平衡。\n\n我们绝不会收集你的姓名、Steam ID、消息或任何输入内容。你的数据仅关联一个随机标识符，你可以随时重置或删除它。\n\n你可以随时在设置的隐私选项中更改此选择。
+No thanks	不用了，谢谢
+Help us improve Starforged Legacy?	愿意帮助我们改进《Starforged Legacy》吗？
+N/A	不适用
+Skip Reward?	跳过奖励？
+Skip this reward and gain {0} credits?	跳过此奖励并获得 {0} 信用点？

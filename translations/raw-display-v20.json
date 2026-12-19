@@ -1,0 +1,3530 @@
+[
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Augmentations/Ship/EmergencyProtocols/DA_Augment_Subsystem_EmergencyProtocols.uexp",
+    "offset": 90,
+    "source": "Repair Drone Damage per Shot",
+    "target": "维修无人机单发伤害",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Augmentations/Ship/ReprisalWing/DA_Augment_Subsystem_ReprisalWing.uexp",
+    "offset": 90,
+    "source": "Fighter Health",
+    "target": "战斗机生命值",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Augmentations/Ship/ReprisalWing/DA_Augment_Subsystem_ReprisalWing.uexp",
+    "offset": 234,
+    "source": "Fighter Damage",
+    "target": "战斗机伤害",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Augmentations/Weapons/Field/Shared/ImpactAmplifier/DA_Augment_Weapon_Field_ImpactAmplifier.uexp",
+    "offset": 123,
+    "source": "<img id=\"WeaponDamageScalar\"/> Field Damage increased by {1}, but Tick Interval is {2} longer.",
+    "target": "<img id=\"WeaponDamageScalar\"/> 力场伤害提高 {1}，但伤害间隔延长 {2}。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Thruster/AfterBurner/DA_Loadout_Entry_Thruster_Afterburner.uexp",
+    "offset": 140,
+    "source": "Default Chemical Thrusters equipped with Afterburners.",
+    "target": "装备加力推进器的默认化学推进器。",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Thruster/AfterBurner/DA_Loadout_Entry_Thruster_Afterburner_AggressiveBurn.uexp",
+    "offset": 91,
+    "source": "Defensive Burn",
+    "target": "防御燃烧",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Thruster/AfterBurner/DA_Loadout_Entry_Thruster_Afterburner_AggressiveBurn.uexp",
+    "offset": 157,
+    "source": "Chemical Thrusters equipped with Afterburners that have the Aggressive Burn Augment attached.",
+    "target": "附带攻击性燃烧增强件的加力化学推进器。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Thruster/AfterBurner/DA_Loadout_Entry_Thruster_Afterburner_Level5.uexp",
+    "offset": 81,
+    "source": "Enhanced Chemical Thrusters",
+    "target": "强化化学推进器",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Thruster/AfterBurner/DA_Loadout_Entry_Thruster_Afterburner_Level5.uexp",
+    "offset": 160,
+    "source": "Enhanced Chemical Thrusters equipped with Afterburners.",
+    "target": "装备加力推进器的强化化学推进器。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Thruster/AfterBurner/DA_Loadout_Entry_Thruster_Afterburner_SakashimaSundrive.uexp",
+    "offset": 89,
+    "source": "Sundancer Afterburner",
+    "target": "日舞加力推进器",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Thruster/AfterBurner/DA_Loadout_Entry_Thruster_Afterburner_WingedHussar.uexp",
+    "offset": 91,
+    "source": "Winged Chemical Thrusters",
+    "target": "翼式化学推进器",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Thruster/AfterBurner/DA_Loadout_Entry_Thruster_Afterburner_WingedHussar.uexp",
+    "offset": 168,
+    "source": "Chemical Thrusters equipped with Afterburners that have the Winged Hussar Augment Attached.",
+    "target": "附带翼骑兵增强件的加力化学推进器。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Weapons/ArcCutter/DA_Loadout_Entry_ArcCutter_ConvergentArray.uexp",
+    "offset": 91,
+    "source": "Arc Cutter: Convergent Array",
+    "target": "弧切割器：汇聚阵列",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Weapons/ArcCutter/DA_Loadout_Entry_ArcCutter_ConvergentArray.uexp",
+    "offset": 171,
+    "source": "Arc Cutter with Convergent Array pre-installed.",
+    "target": "预装汇聚阵列的弧切割器。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Weapons/ArcCutter/DA_Loadout_Entry_ArcCutter_GrandSweep.uexp",
+    "offset": 91,
+    "source": "Arc Cutter: Grand Sweep",
+    "target": "弧切割器：大范围横扫",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Weapons/ArcCutter/DA_Loadout_Entry_ArcCutter_GrandSweep.uexp",
+    "offset": 166,
+    "source": "Arc Cutter with Grand Sweep pre-installed.",
+    "target": "预装大范围横扫的弧切割器。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Weapons/CompressionField/DA_Loadout_Entry_CompressionField_FocalAnchor.uexp",
+    "offset": 91,
+    "source": "Compression Field: Focal Anchor",
+    "target": "压缩场：焦点锚",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Weapons/CompressionField/DA_Loadout_Entry_CompressionField_FocalAnchor.uexp",
+    "offset": 174,
+    "source": "Compression Field with Focal Anchor pre-installed.",
+    "target": "预装焦点锚的压缩场。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Weapons/CompressionField/DA_Loadout_Entry_CompressionField_InertialTrauma.uexp",
+    "offset": 91,
+    "source": "Compression Field: Inertial Trauma",
+    "target": "压缩场：惯性创伤",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Weapons/CompressionField/DA_Loadout_Entry_CompressionField_InertialTrauma.uexp",
+    "offset": 177,
+    "source": "Compression Field with Inertial Trauma pre-installed.",
+    "target": "预装惯性创伤的压缩场。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Weapons/CruiseMissile/DA_Loadout_Entry_CruiseMissile_KineticGuidance.uexp",
+    "offset": 91,
+    "source": "Cruise Missile: Kinetic Guidance",
+    "target": "巡航导弹：动能制导",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Weapons/CruiseMissile/DA_Loadout_Entry_CruiseMissile_KineticGuidance.uexp",
+    "offset": 175,
+    "source": "Cruise Missile with Kinetic Guidance pre-installed.",
+    "target": "预装动能制导的巡航导弹。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Weapons/GravityMissile/DA_Loadout_Entry_GravityMissile_AccretionAnchor.uexp",
+    "offset": 91,
+    "source": "Gravity Missile: Rapid Collapse",
+    "target": "引力导弹：极速坍缩",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Weapons/GravityMissile/DA_Loadout_Entry_GravityMissile_AccretionAnchor.uexp",
+    "offset": 174,
+    "source": "Gravity Missile with Rapid Collapse pre-installed.",
+    "target": "预装极速坍缩的引力导弹。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Weapons/GravityMissile/DA_Loadout_Entry_GravityMissile_EventHorizon.uexp",
+    "offset": 91,
+    "source": "Gravity Missile: Event Horizon",
+    "target": "引力导弹：事件视界",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Weapons/GravityMissile/DA_Loadout_Entry_GravityMissile_EventHorizon.uexp",
+    "offset": 173,
+    "source": "Gravity Missile with Event Horizon pre-installed.",
+    "target": "预装事件视界的引力导弹。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Weapons/IonField/DA_Loadout_Entry_IonField_IonPulse_ProtectiveField.uexp",
+    "offset": 101,
+    "source": "Ion Field: Outer Ring",
+    "target": "离子场：外环",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Weapons/IonField/DA_Loadout_Entry_IonField_IonPulse_ProtectiveField.uexp",
+    "offset": 174,
+    "source": "Ion Field with Ion Pulse and Protective Field pre-installed.",
+    "target": "预装离子脉冲和防护场的离子场。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Weapons/MachineGun/DA_Loadout_Entry_MachineGun_SuperchargedTurret.uexp",
+    "offset": 91,
+    "source": "Machine Gun: Supercharged Turret",
+    "target": "机枪：超充能炮塔",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Weapons/MachineGun/DA_Loadout_Entry_MachineGun_SuperchargedTurret.uexp",
+    "offset": 175,
+    "source": "Machine Gun with Supercharged Turret pre-installed.",
+    "target": "预装超充能炮塔的机枪。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Weapons/PhaseBeam/DA_Loadout_Entry_PhaseBeam_ChargingPulse_ExtendedAperture.uexp",
+    "offset": 101,
+    "source": "Phase Beam: Rupture",
+    "target": "相位光束：断裂",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Weapons/PhaseBeam/DA_Loadout_Entry_PhaseBeam_ChargingPulse_ExtendedAperture.uexp",
+    "offset": 172,
+    "source": "Phase Beam with Charging Pulse and Extended Aperture pre-installed.",
+    "target": "预装充能脉冲和扩展孔径的相位光束。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Weapons/Shotgun/DA_Loadout_Entry_Shotgun_ConcussiveLoad.uexp",
+    "offset": 91,
+    "source": "Flak Cannon: Concussive Load",
+    "target": "爆裂炮：震荡装填",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Weapons/Shotgun/DA_Loadout_Entry_Shotgun_ConcussiveLoad.uexp",
+    "offset": 171,
+    "source": "Flak Cannon with Concussive Load pre-installed.",
+    "target": "预装震荡装填的爆裂炮。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Weapons/Shotgun/DA_Loadout_Entry_Shotgun_FlechetteBloom.uexp",
+    "offset": 91,
+    "source": "Flak Cannon: Flechette Bloom",
+    "target": "爆裂炮：箭簇绽放",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Weapons/Shotgun/DA_Loadout_Entry_Shotgun_FlechetteBloom.uexp",
+    "offset": 171,
+    "source": "Flak Cannon with Flechette Bloom pre-installed.",
+    "target": "预装箭簇绽放的爆裂炮。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Weapons/SwarmMissile/DA_Loadout_Entry_Swarm_Missile.uexp",
+    "offset": 77,
+    "source": "Swarm Missile",
+    "target": "蜂群导弹",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Weapons/SwarmMissile/DA_Loadout_Entry_Swarm_Missile.uexp",
+    "offset": 142,
+    "source": "Default Swarm Missile",
+    "target": "默认蜂群导弹",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Weapons/Weapons/Temp/DA_Loadout_Entry_Swarm_Missile_OP.uexp",
+    "offset": 113,
+    "source": "OP Swarm Missile",
+    "target": "OP 蜂群导弹",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/Weapons/Weapons/Temp/DA_Loadout_Entry_Swarm_Missile_OP.uexp",
+    "offset": 181,
+    "source": "Railgun that comes preequiped with critical stacks",
+    "target": "预先附带暴击层数的磁轨炮",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Battleship/Battleship_01/DA_Loadout_Preset_Battleship_01_CrushDepth.uexp",
+    "offset": 136,
+    "source": "CRUSH DEPTH",
+    "target": "极限深压",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Battleship/Battleship_01/DA_Loadout_Preset_Battleship_01_CrushDepth.uexp",
+    "offset": 199,
+    "source": "Compression Field turns forced movement into damage. The first recovered Shield charge blasts enemies near the hangar.",
+    "target": "压缩力场将强制位移转化为伤害。恢复的第一层护盾充能会轰击机库附近的敌人。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Battleship/Battleship_01/DA_Loadout_Preset_Battleship_01_DeadReckoning.uexp",
+    "offset": 136,
+    "source": "DEAD RECKONING",
+    "target": "航位推算",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Battleship/Battleship_01/DA_Loadout_Preset_Battleship_01_DeadReckoning.uexp",
+    "offset": 202,
+    "source": "Kinetic-guided Cruise Missiles erase priority targets while Overclocked Shields cycle Fighter pairs through the hangar.",
+    "target": "动能制导巡航导弹消灭优先目标，超频护盾让战斗机两两轮换出入机库。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Battleship/Battleship_01/DA_Loadout_Preset_Battleship_01_Default.uexp",
+    "offset": 138,
+    "source": "SCRAMBLE",
+    "target": "紧急出击",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Battleship/Battleship_01/DA_Loadout_Preset_Battleship_01_Default.uexp",
+    "offset": 198,
+    "source": "Rapid Gravity Missiles disrupt groups before Fighters deploy. Phase Drive restores Shields to recall and rearm them.",
+    "target": "速射引力导弹在战斗机出动前扰乱敌群。相位驱动恢复护盾，召回战斗机并重新整备。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Battleship/Battleship_01/DA_Loadout_Preset_Battleship_01_OuterRing.uexp",
+    "offset": 136,
+    "source": "OUTER RING",
+    "target": "外环",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Battleship/Battleship_01/DA_Loadout_Preset_Battleship_01_OuterRing.uexp",
+    "offset": 198,
+    "source": "Ion pulses push nearby enemies outward while falling Shields deploy more Fighters.",
+    "target": "离子脉冲推开附近敌人，护盾下降则部署更多战斗机。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Battleship/Battleship_02/DA_Loadout_Preset_Battleship_02_Citadel_Default.uexp",
+    "offset": 138,
+    "source": "CITADEL",
+    "target": "堡垒",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Battleship/Battleship_02/DA_Loadout_Preset_Battleship_02_Citadel_Default.uexp",
+    "offset": 197,
+    "source": "Pure defense. Extra projectiles per shot, shields that never go down.",
+    "target": "纯粹的防御。每次射击都有额外弹丸，护盾始终屹立不倒。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Battleship/Battleship_02/DA_Loadout_Preset_Battleship_02_HalfLife.uexp",
+    "offset": 136,
+    "source": "HALF-LIFE",
+    "target": "半衰期",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Battleship/Battleship_02/DA_Loadout_Preset_Battleship_02_HalfLife.uexp",
+    "offset": 197,
+    "source": "Radiation trails along every beam. Move, shoot, and the battlefield slowly dies around you.",
+    "target": "每束光线都留下辐射轨迹。边移动边射击，让周围战场逐渐化为死地。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Battleship/Battleship_02/DA_Loadout_Preset_Battleship_02_Harvester.uexp",
+    "offset": 136,
+    "source": "HARVESTER",
+    "target": "收割者",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Battleship/Battleship_02/DA_Loadout_Preset_Battleship_02_Harvester.uexp",
+    "offset": 197,
+    "source": "Field kills feed your hull. Charge in armored, reap at range.",
+    "target": "力场击杀修复船体。披甲冲锋，以力场收割敌人。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Battleship/Battleship_02/DA_Loadout_Preset_Battleship_02_Worldbreaker.uexp",
+    "offset": 136,
+    "source": "WORLDBREAKER",
+    "target": "碎界者",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Battleship/Battleship_02/DA_Loadout_Preset_Battleship_02_Worldbreaker.uexp",
+    "offset": 200,
+    "source": "The biggest payload in the game. Slow-firing missiles that hit like a small moon.",
+    "target": "游戏中载荷最大的导弹，射速缓慢，威力却如小型卫星撞击。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Battleship/Battleship_03/DA_Loadout_Preset_Battleship_03_Default.uexp",
+    "offset": 138,
+    "source": "CATACLYSM",
+    "target": "大灾变",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Battleship/Battleship_03/DA_Loadout_Preset_Battleship_03_Default.uexp",
+    "offset": 199,
+    "source": "Stun-charge in, fragment rounds out. Mass casualties in seconds.",
+    "target": "眩晕冲锋切入，破片弹药倾泻，转瞬之间歼灭敌群。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Battleship/Battleship_03/DA_Loadout_Preset_Battleship_03_Disruptor.uexp",
+    "offset": 136,
+    "source": "DISRUPTOR",
+    "target": "扰乱者",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Battleship/Battleship_03/DA_Loadout_Preset_Battleship_03_Disruptor.uexp",
+    "offset": 197,
+    "source": "EMP on warp, slow on hit. Nobody moves while Leviathan finishes the work.",
+    "target": "跃迁释放电磁脉冲，命中施加减速。利维坦终结战斗时，谁也别想逃。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Battleship/Battleship_03/DA_Loadout_Preset_Battleship_03_Frostbite.uexp",
+    "offset": 136,
+    "source": "FROSTBITE",
+    "target": "霜噬",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Battleship/Battleship_03/DA_Loadout_Preset_Battleship_03_Frostbite.uexp",
+    "offset": 197,
+    "source": "Phase out, stasis them, vanish before they react. Holograms cover your retreat.",
+    "target": "相位脱离，静滞敌人，在他们反应之前消失。全息影像掩护你的撤退。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Battleship/Battleship_03/DA_Loadout_Preset_Battleship_03_Singularity.uexp",
+    "offset": 136,
+    "source": "SINGULARITY",
+    "target": "奇点",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Battleship/Battleship_03/DA_Loadout_Preset_Battleship_03_Singularity.uexp",
+    "offset": 199,
+    "source": "Two fields, one black hole. Pull them in, watch them dissolve.",
+    "target": "双重力场汇聚为一个黑洞，将敌人吸入，任其消融。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Battleship/DA_Loadout_Preset_Battleship_Test.uexp",
+    "offset": 163,
+    "source": "Test Loadout",
+    "target": "测试配装",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Cruiser/Cruiser_01/DA_Loadout_Preset_Cruiser_01_Bulwark.uexp",
+    "offset": 136,
+    "source": "BULWARK",
+    "target": "坚壁",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Cruiser/Cruiser_01/DA_Loadout_Preset_Cruiser_01_Bulwark.uexp",
+    "offset": 195,
+    "source": "Take the hit, hit them back. Shields breaking blasts the room while swarm missiles ramp on fire.",
+    "target": "承受攻击，强势反击。护盾破裂引爆全场，蜂群导弹越射越强。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Cruiser/Cruiser_01/DA_Loadout_Preset_Cruiser_01_Gauntlet.uexp",
+    "offset": 136,
+    "source": "GAUNTLET",
+    "target": "钢铁重拳",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Cruiser/Cruiser_01/DA_Loadout_Preset_Cruiser_01_Gauntlet.uexp",
+    "offset": 196,
+    "source": "Bouncing plasma + drop mines. Reposition rains hazards behind you.",
+    "target": "弹射等离子搭配布雷，在机动转移时于身后留下重重杀机。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Cruiser/Cruiser_01/DA_Loadout_Preset_Cruiser_01_Relentless_Default.uexp",
+    "offset": 130,
+    "source": "RELENTLESS",
+    "target": "势不可挡",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Cruiser/Cruiser_01/DA_Loadout_Preset_Cruiser_01_Relentless_Default.uexp",
+    "offset": 192,
+    "source": "Thick armor and an Autocannon that speeds up with every kill. Stay in the fight long enough and nothing can keep up.",
+    "target": "厚重装甲搭配随击杀提升射速的自动炮。战斗持续得越久，就越无人能敌。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Cruiser/Cruiser_01/DA_Loadout_Preset_Cruiser_01_Wasteland.uexp",
+    "offset": 136,
+    "source": "WASTELAND",
+    "target": "废土",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Cruiser/Cruiser_01/DA_Loadout_Preset_Cruiser_01_Wasteland.uexp",
+    "offset": 197,
+    "source": "Crit, irradiate, repeat. The longer the fight, the more poisoned the battlefield gets.",
+    "target": "暴击、辐射、循环往复。战斗越久，战场上的辐射就越致命。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Cruiser/Cruiser_05/DA_Loadout_Preset_Cruiser_05_BatteringRam.uexp",
+    "offset": 136,
+    "source": "BATTERING RAM",
+    "target": "攻城锤",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Cruiser/Cruiser_05/DA_Loadout_Preset_Cruiser_05_BatteringRam.uexp",
+    "offset": 201,
+    "source": "Move fast, hit harder. The faster you go, the deadlier the field becomes.",
+    "target": "高速移动，重击敌人。速度越快，力场就越致命。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Cruiser/Cruiser_05/DA_Loadout_Preset_Cruiser_05_Overheat_Default.uexp",
+    "offset": 138,
+    "source": "OVERHEAT",
+    "target": "过热",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Cruiser/Cruiser_05/DA_Loadout_Preset_Cruiser_05_Overheat_Default.uexp",
+    "offset": 198,
+    "source": "Each hit charges the next reload. When the gun stops, the room explodes.",
+    "target": "每次命中都为下一次装填充能。枪声停歇之时，便是全场爆炸之刻。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Cruiser/Cruiser_05/DA_Loadout_Preset_Cruiser_05_Prism.uexp",
+    "offset": 136,
+    "source": "PRISM",
+    "target": "棱镜",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Cruiser/Cruiser_05/DA_Loadout_Preset_Cruiser_05_Prism.uexp",
+    "offset": 193,
+    "source": "Crit beams refract across enemies. Shields recharge harder the longer you push.",
+    "target": "暴击光束在敌人之间折射。持续进攻越久，护盾充能就越强。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Cruiser/Cruiser_05/DA_Loadout_Preset_Cruiser_05_SweetSpot.uexp",
+    "offset": 136,
+    "source": "SWEET SPOT",
+    "target": "最佳距离",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Cruiser/Cruiser_05/DA_Loadout_Preset_Cruiser_05_SweetSpot.uexp",
+    "offset": 198,
+    "source": "Single-target swarms ramp with repeat hits. Dodge knocks the rest into your firing line.",
+    "target": "蜂群导弹反复命中单个目标时威力递增。闪避将其余敌人击入射击线。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Cruiser/Cruiser_06/DA_Loadout_Preset_Cruiser_06_Default.uexp",
+    "offset": 138,
+    "source": "FAULTLINE",
+    "target": "断层",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Cruiser/Cruiser_06/DA_Loadout_Preset_Cruiser_06_Default.uexp",
+    "offset": 199,
+    "source": "Event Horizon groups enemies for Riftwake. Warp Resistance protects Sunder after the jump.",
+    "target": "事件视界聚拢敌人，供裂隙尾迹打击。跃迁抗性在跳跃后保护裂空者。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Cruiser/Cruiser_06/DA_Loadout_Preset_Cruiser_06_Epicenter.uexp",
+    "offset": 136,
+    "source": "EPICENTER",
+    "target": "震中",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Cruiser/Cruiser_06/DA_Loadout_Preset_Cruiser_06_Epicenter.uexp",
+    "offset": 197,
+    "source": "Riftwake cuts the approach. Waste Heat Recycling irradiates the exit, and Concussive Load blasts survivors away.",
+    "target": "裂隙尾迹切断来路，余热回收辐射出口，震荡载荷轰飞幸存者。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Cruiser/Cruiser_06/DA_Loadout_Preset_Cruiser_06_Rupture.uexp",
+    "offset": 136,
+    "source": "RUPTURE",
+    "target": "破裂",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Cruiser/Cruiser_06/DA_Loadout_Preset_Cruiser_06_Rupture.uexp",
+    "offset": 195,
+    "source": "Riftwake opens the lane. Charging Pulse burns the exit while Extended Aperture widens the Phase Beam.",
+    "target": "裂隙尾迹开辟通路，充能脉冲灼烧出口，扩展孔径则拓宽相位光束。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Cruiser/Cruiser_06/DA_Loadout_Preset_Cruiser_06_ShockFront.uexp",
+    "offset": 136,
+    "source": "SHOCK FRONT",
+    "target": "冲击前锋",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Cruiser/DA_Loadout_Preset_Cruiser_Test.uexp",
+    "offset": 161,
+    "source": "Self-repairing hull with Autocannon that fires faster after each kill.",
+    "target": "自我修复船体搭配自动炮，每次击杀后射速都会提升。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Frigate/DA_Loadout_Frigate_Test.uexp",
+    "offset": 163,
+    "source": "Test Loadout",
+    "target": "测试配装",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Frigate/Frigate_01/DA_Loadout_Preset_Frigate_01_Fallout.uexp",
+    "offset": 136,
+    "source": "FALLOUT",
+    "target": "核尘",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Frigate/Frigate_01/DA_Loadout_Preset_Frigate_01_Fallout.uexp",
+    "offset": 195,
+    "source": "Pierce, leave poison. Every railgun pierce and every warp jump bleeds radiation into the battlefield.",
+    "target": "贯穿敌人，留下剧毒。每次轨道炮贯穿与跃迁跳跃都会向战场散播辐射。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Frigate/Frigate_01/DA_Loadout_Preset_Frigate_01_PlasmaStorm.uexp",
+    "offset": 164,
+    "source": "Burst into the cluster, end it with plasma. Missile kills chain plasma blasts across the swarm.",
+    "target": "冲入敌群，以等离子终结战斗。导弹击杀会在敌群中引发连锁等离子爆炸。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Frigate/Frigate_01/DA_Loadout_Preset_Frigate_01_Sundancer.uexp",
+    "offset": 136,
+    "source": "SUNDANCER",
+    "target": "逐日者",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Frigate/Frigate_01/DA_Loadout_Preset_Frigate_01_Sundancer.uexp",
+    "offset": 197,
+    "source": "Burn hot, reload fast. Afterburners damage anything you skim past while your laser refits between strafes.",
+    "target": "炽热推进，快速装填。加力推进器灼伤擦身而过的敌人，激光武器则在扫射间隙完成装填。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Frigate/Frigate_01/DA_Loadout_Preset_Frigate_01_Vanguard.uexp",
+    "offset": 136,
+    "source": "VANGUARD",
+    "target": "先锋",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Frigate/Frigate_04/DA_Loadout_Preset_Frigate_04_BreakerCircuit.uexp",
+    "offset": 136,
+    "source": "BREAKER CIRCUIT",
+    "target": "断路回环",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Frigate/Frigate_04/DA_Loadout_Preset_Frigate_04_BreakerCircuit.uexp",
+    "offset": 203,
+    "source": "Arc Cutter blades converge on the firing line. Shattered Shields punish incoming hits, Phase Drive restores Shields, and Shield Breaks empower Aegis.",
+    "target": "弧光切割器的刃束汇聚于射击线上。破碎护盾反击来袭攻击，相位驱动恢复护盾，护盾破裂则强化神盾。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Frigate/Frigate_04/DA_Loadout_Preset_Frigate_04_Breakwater.uexp",
+    "offset": 136,
+    "source": "BREAKWATER",
+    "target": "防波堤",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Frigate/Frigate_04/DA_Loadout_Preset_Frigate_04_Breakwater.uexp",
+    "offset": 198,
+    "source": "Sustained Machine Gun fire activates Supercharged Turret. Reload Rush accelerates Warp repositioning, while extended Shields strengthen Aegis detonations.",
+    "target": "机枪持续射击激活超充炮塔。装填突进加快跃迁转移，扩容护盾则强化神盾爆炸。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Frigate/Frigate_04/DA_Loadout_Preset_Frigate_04_Default.uexp",
+    "offset": 138,
+    "source": "FLAKSCREEN",
+    "target": "防空屏障",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Frigate/Frigate_04/DA_Loadout_Preset_Frigate_04_Default.uexp",
+    "offset": 200,
+    "source": "Wide flak blasts clear a path while stronger Shields strengthen Aegis detonations.",
+    "target": "宽幅防空弹幕开辟道路，更强的护盾则强化神盾爆炸。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Frigate/Frigate_04/DA_Loadout_Preset_Frigate_04_Ringwalker.uexp",
+    "offset": 136,
+    "source": "RINGWALKER",
+    "target": "环行者",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Frigate/Frigate_04/DA_Loadout_Preset_Frigate_04_Ringwalker.uexp",
+    "offset": 198,
+    "source": "Compression Field corrals enemies while Afterburners carry Aegis through the formation. Shielded Armor restores Shields when hull damage gets through.",
+    "target": "压缩力场聚拢敌人，加力推进器携神盾穿过敌阵。船体受到伤害时，护盾装甲会恢复护盾。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Frigate/Frigate_05/DA_Loadout_Preset_Frigate_05_Feedback.uexp",
+    "offset": 136,
+    "source": "FEEDBACK",
+    "target": "反馈",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Frigate/Frigate_05/DA_Loadout_Preset_Frigate_05_Feedback.uexp",
+    "offset": 196,
+    "source": "Crits feed the chain. Each bounce hits harder than the last.",
+    "target": "暴击强化连锁，每次弹射都比上一次更加致命。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Frigate/Frigate_05/DA_Loadout_Preset_Frigate_05_Fission.uexp",
+    "offset": 138,
+    "source": "FISSION",
+    "target": "裂变",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Frigate/Frigate_05/DA_Loadout_Preset_Frigate_05_Fission.uexp",
+    "offset": 197,
+    "source": "Crit missiles spawn more missiles. One good shot becomes a swarm.",
+    "target": "导弹暴击会生成更多导弹，一次精准命中便可引发导弹风暴。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Frigate/Frigate_05/DA_Loadout_Preset_Frigate_05_Hammerfall.uexp",
+    "offset": 136,
+    "source": "HAMMERFALL",
+    "target": "重锤落击",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Frigate/Frigate_05/DA_Loadout_Preset_Frigate_05_Hammerfall.uexp",
+    "offset": 198,
+    "source": "One in the chamber, one shot to the head. Reload Rush keeps the cycle ruthless.",
+    "target": "膛中一发，一击致命。装填突进让致命循环永不停歇。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Frigate/Frigate_05/DA_Loadout_Preset_Frigate_05_Mirage.uexp",
+    "offset": 136,
+    "source": "MIRAGE",
+    "target": "蜃影",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Presets/Frigate/Frigate_05/DA_Loadout_Preset_Frigate_05_Mirage.uexp",
+    "offset": 194,
+    "source": "Dodge to fire faster, charge to obliterate.",
+    "target": "闪避提升射速，蓄力歼灭敌人。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/Armor/Battleship/DA_ShipComp_Armor_Battleship.uexp",
+    "offset": 73,
+    "source": "Heavy Hull",
+    "target": "重型船体",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/Armor/Battleship/DA_ShipComp_Armor_Battleship.uexp",
+    "offset": 135,
+    "source": "Reinforced armor providing maximum protection at the cost of maneuverability.",
+    "target": "强化装甲，牺牲机动性以提供最大防护。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/Armor/Cruiser/DA_ShipComp_Armor_Cruiser.uexp",
+    "offset": 73,
+    "source": "Standard Hull",
+    "target": "标准船体",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/Armor/Cruiser/DA_ShipComp_Armor_Cruiser.uexp",
+    "offset": 138,
+    "source": "Balanced armor offering moderate protection without sacrificing speed.",
+    "target": "均衡装甲，在不牺牲速度的情况下提供适度防护。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/Armor/Frigate/DA_ShipComp_Armor_Frigate.uexp",
+    "offset": 73,
+    "source": "Light Hull",
+    "target": "轻型船体",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/Armor/Frigate/DA_ShipComp_Armor_Frigate.uexp",
+    "offset": 135,
+    "source": "Lightweight armor that prioritizes speed over protection.",
+    "target": "轻量化装甲，侧重速度而非防护。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/Shields/Battleship/DA_ShipComp_Shield_Battleship.uexp",
+    "offset": 73,
+    "source": "Large Shield Generator",
+    "target": "大型护盾发生器",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/Shields/Battleship/DA_ShipComp_Shield_Battleship.uexp",
+    "offset": 147,
+    "source": "High-capacity shields capable of absorbing tremendous punishment.",
+    "target": "高容量护盾，能够承受猛烈攻击。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/Shields/Cruiser/DA_ShipComp_Shield_Cruiser.uexp",
+    "offset": 73,
+    "source": "Medium Shield Generator",
+    "target": "中型护盾发生器",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/Shields/Cruiser/DA_ShipComp_Shield_Cruiser.uexp",
+    "offset": 148,
+    "source": "Medium-capacity shields offering solid protection for balanced combat.",
+    "target": "中等容量护盾，为均衡作战提供稳固防护。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/Shields/Frigate/DA_ShipComp_Shield_Frigate.uexp",
+    "offset": 73,
+    "source": "Small Shield Generator",
+    "target": "小型护盾发生器",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/Shields/Frigate/DA_ShipComp_Shield_Frigate.uexp",
+    "offset": 147,
+    "source": "Low-capacity shields suitable for agile ships that avoid damage.",
+    "target": "低容量护盾，适合依靠机动规避伤害的舰船。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/SubSystem/DreadwingCore/DA_ShipComp_SubSystem_DreadwingCore.uexp",
+    "offset": 73,
+    "source": "Dreadwing Core",
+    "target": "惧翼核心",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/SubSystem/DreadwingCore/DA_ShipComp_SubSystem_DreadwingCore.uexp",
+    "offset": 139,
+    "source": "DREADWING's carrier core. Its effective component level scales Reprisal Fighter Health and Damage.",
+    "target": "恐惧之翼的航母核心。其有效组件等级决定反击战斗机的生命值与伤害。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/SubSystem/IroncladCore/DA_ShipComp_SubSystem_IroncladCore.uexp",
+    "offset": 75,
+    "source": "Ironclad Core",
+    "target": "铁甲核心",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/SubSystem/IroncladCore/DA_ShipComp_SubSystem_IroncladCore.uexp",
+    "offset": 140,
+    "source": "Contains all Sub Systems, with Mining Equipment, Pickup Drones, Teachers for Experience, and Traders for Gold Gained.",
+    "target": "整合各类子系统，包括采矿设备、拾取无人机、提升经验收益的教学模块和提升信用点收益的交易模块。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/SubSystem/NemesisCore/DA_ShipComp_SubSystem_NemesisCore.uexp",
+    "offset": 75,
+    "source": "Nemesis Core",
+    "target": "复仇女神核心",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/SubSystem/NemesisCore/DA_ShipComp_SubSystem_NemesisCore.uexp",
+    "offset": 139,
+    "source": "Contains all Sub Systems, with Mining Equipment, Pickup Drones, Teachers for Experience, and Traders for Gold Gained.",
+    "target": "整合各类子系统，包括采矿设备、拾取无人机、提升经验收益的教学模块和提升信用点收益的交易模块。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/SubSystem/NovaCore/DA_ShipComp_SubSystem_NovaCore.uexp",
+    "offset": 75,
+    "source": "Nova Core",
+    "target": "新星核心",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/SubSystem/NovaCore/DA_ShipComp_SubSystem_NovaCore.uexp",
+    "offset": 136,
+    "source": "Contains all Sub Systems, with Mining Equipment, Pickup Drones, Teachers for Experience, and Traders for Gold Gained.",
+    "target": "整合各类子系统，包括采矿设备、拾取无人机、提升经验收益的教学模块和提升信用点收益的交易模块。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/SubSystem/RiftwakeCore/DA_ShipComp_SubSystem_RiftwakeCore.uexp",
+    "offset": 73,
+    "source": "Riftwake Core",
+    "target": "裂隙唤醒核心",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/SubSystem/RiftwakeCore/DA_ShipComp_SubSystem_RiftwakeCore.uexp",
+    "offset": 138,
+    "source": "SUNDER's assault core. It carries the Riftwake signature system.",
+    "target": "裂空者的突击核心，搭载专属的裂隙尾迹系统。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/SubSystem/StarwardCore/DA_ShipComp_SubSystem_StarwardCore.uexp",
+    "offset": 73,
+    "source": "Starward Core",
+    "target": "星巡者核心",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/SubSystem/StarwardCore/DA_ShipComp_SubSystem_StarwardCore.uexp",
+    "offset": 138,
+    "source": "STARWARD's escort core. It carries the exclusive Aegis Capacitor Array signature system.",
+    "target": "星卫的护航核心，搭载专属的神盾电容阵列系统。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/SubSystem/TrainingFacility/DA_ShipComp_SubSystem_TrainingFacility.uexp",
+    "offset": 75,
+    "source": "Sub Systems",
+    "target": "子系统",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/SubSystem/TrainingFacility/DA_ShipComp_SubSystem_TrainingFacility.uexp",
+    "offset": 138,
+    "source": "Contains all Sub Systems, with Mining Equipment, Pickup Drones, Teachers for Experience, and Traders for Gold Gained.",
+    "target": "整合各类子系统，包括采矿设备、拾取无人机、提升经验收益的教学模块和提升信用点收益的交易模块。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/Thrusters/ChemicalThrusters/DA_ShipComp_Thruster_Afterburner.uexp",
+    "offset": 76,
+    "source": "Afterburners",
+    "target": "加力推进器",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/Thrusters/ChemicalThrusters/DA_ShipComp_Thruster_Afterburner.uexp",
+    "offset": 140,
+    "source": "MISSING DESCRIPTION",
+    "target": "暂无描述",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/Thrusters/ChemicalThrusters/DA_ShipComp_Thruster_Afterburner.uexp",
+    "offset": 211,
+    "source": "TACTICAL ABILITY: Activate to gain a temporary boost of speed.",
+    "target": "战术能力：激活后暂时提升速度。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/Thrusters/MicroWarpDrive/DA_ShipComp_Thruster_MicroWarpDrive.uexp",
+    "offset": 72,
+    "source": "Micro Warp Drive",
+    "target": "微型跃迁驱动",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/Thrusters/MicroWarpDrive/DA_ShipComp_Thruster_MicroWarpDrive.uexp",
+    "offset": 140,
+    "source": "MISSING DESCRIPTION",
+    "target": "暂无描述",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/Thrusters/MicroWarpDrive/DA_ShipComp_Thruster_MicroWarpDrive.uexp",
+    "offset": 211,
+    "source": "TACTICAL ABILITY: Activate to choose a nearby location for instant teleportation.",
+    "target": "战术能力：激活后选择附近位置，立即传送至该处。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/Thrusters/PhaseDrive/DA_ShipComp_Thruster_PhaseDrive.uexp",
+    "offset": 72,
+    "source": "Phase Drive",
+    "target": "相位驱动",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/Thrusters/PhaseDrive/DA_ShipComp_Thruster_PhaseDrive.uexp",
+    "offset": 135,
+    "source": "MISSING DESCRIPTION",
+    "target": "暂无描述",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/Thrusters/PhaseDrive/DA_ShipComp_Thruster_PhaseDrive.uexp",
+    "offset": 206,
+    "source": "TACTICAL ABILITY: Activate to gain speed, pass through ships/projectiles, and become immune to damage.",
+    "target": "战术能力：激活后提升速度、穿过舰船与弹丸，并免疫伤害。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/Thrusters/PlasmaThrusters/DA_ShipComp_Thruster_BurstDrive.uexp",
+    "offset": 70,
+    "source": "Burst Drive",
+    "target": "爆发驱动",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/Thrusters/PlasmaThrusters/DA_ShipComp_Thruster_BurstDrive.uexp",
+    "offset": 133,
+    "source": "MISSING DESCRIPTION",
+    "target": "暂无描述",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/ShipComponents/Thrusters/PlasmaThrusters/DA_ShipComp_Thruster_BurstDrive.uexp",
+    "offset": 204,
+    "source": "TACTICAL ABILITY: Activate for a short but powerful speed boost in your current direction.",
+    "target": "战术能力：激活后沿当前方向获得短暂而强劲的加速。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_ArcCutter.uexp",
+    "offset": 83,
+    "source": "Arc Cutter",
+    "target": "弧切割器",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_ArcCutter.uexp",
+    "offset": 145,
+    "source": "Sweeps an array of cutting beams across a wide arc. Each beam cuts through every enemy and environmental obstacle along its path.",
+    "target": "以一组切割光束扫过宽阔弧面，每束光线都会贯穿路径上的所有敌人与环境障碍。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Autocannon.uexp",
+    "offset": 83,
+    "source": "Auto Cannon",
+    "target": "自动炮",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Autocannon.uexp",
+    "offset": 146,
+    "source": "Fires steady, moderate-damage projectiles with a small impact area, making it a reliable all-rounder.",
+    "target": "稳定发射伤害适中、影响范围较小的弹丸，是可靠的通用武器。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_CompressionField.uexp",
+    "offset": 83,
+    "source": "Compression Field",
+    "target": "压缩场",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_CompressionField.uexp",
+    "offset": 152,
+    "source": "Releases a damaging pulse, then contracts to push nearby enemies outward and pull distant enemies inward.",
+    "target": "释放伤害脉冲后收缩，将近处敌人推开、远处敌人拉近。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Drone_Autocannon.uexp",
+    "offset": 83,
+    "source": "Auto Cannon",
+    "target": "自动炮",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Drone_Autocannon.uexp",
+    "offset": 146,
+    "source": "Balanced in all aspects, this gun delivers steady fire with moderate damage and a reliable clip size. Ideal for versatile combat situations.",
+    "target": "各方面均衡的武器，火力稳定、伤害适中，弹匣容量可靠，适合多种战斗场景。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Drone_EmergencyProtocols_MachineGun.uexp",
+    "offset": 79,
+    "source": "Emergency Protocol Machine Gun",
+    "target": "紧急协议机枪",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Drone_EmergencyProtocols_MachineGun.uexp",
+    "offset": 161,
+    "source": "A dedicated Machine Gun mounted only on Emergency Protocol's temporary Repair Drone.",
+    "target": "仅安装在紧急协议临时维修无人机上的专用机枪。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Drone_Enemy_Fighter.uexp",
+    "offset": 114,
+    "source": "Balanced in all aspects, this gun delivers steady fire with moderate damage and a reliable clip size. Ideal for versatile combat situations.",
+    "target": "各方面均衡的武器，火力稳定、伤害适中，弹匣容量可靠，适合多种战斗场景。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Drone_ImpactPayload.uexp",
+    "offset": 110,
+    "source": "A straightforward missile system with balanced fire rate, damage, and area of effect. It excels at hitting clustered enemies but requires precision targeting.",
+    "target": "结构简单的导弹系统，射速、伤害与爆炸范围均衡。擅长打击密集敌群，但需要精确瞄准。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Drone_MachineGun.uexp",
+    "offset": 114,
+    "source": "Balanced in all aspects, this gun delivers steady fire with moderate damage and a reliable clip size. Ideal for versatile combat situations.",
+    "target": "各方面均衡的武器，火力稳定、伤害适中，弹匣容量可靠，适合多种战斗场景。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Drone_Missile.uexp",
+    "offset": 110,
+    "source": "A straightforward missile system with balanced fire rate, damage, and area of effect. It excels at hitting clustered enemies but requires precision targeting.",
+    "target": "结构简单的导弹系统，射速、伤害与爆炸范围均衡。擅长打击密集敌群，但需要精确瞄准。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Drone_PulseLaser.uexp",
+    "offset": 114,
+    "source": "Pulse Laser description goes here",
+    "target": "暂无脉冲激光描述",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Drone_ReprisalWing_MachineGun.uexp",
+    "offset": 79,
+    "source": "Reprisal Machine Gun",
+    "target": "反击机枪",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Drone_ReprisalWing_MachineGun.uexp",
+    "offset": 151,
+    "source": "A dedicated close-range Machine Gun package used only by DREADWING's Reprisal Fighters.",
+    "target": "仅供恐惧之翼的反击战斗机使用的专用近距离机枪。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_DroneBay_Enemy_Fighter.uexp",
+    "offset": 91,
+    "source": "Drone Bay - Fighter",
+    "target": "无人机舱 - 战斗机",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_DroneBay_Enemy_Fighter_Swarm.uexp",
+    "offset": 100,
+    "source": "Swarm Carrier Fighter Bay",
+    "target": "蜂群航母战斗机舱",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_DroneBay_Enemy_Fighter_Swarm.uexp",
+    "offset": 177,
+    "source": "Launches a coordinated five-drone fighter swarm controlled by the carrier.",
+    "target": "发射由航母控制、协同作战的五机无人战斗机群。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_DroneBay_Fighter_MachineGun.uexp",
+    "offset": 97,
+    "source": "Vulcan Fighter Hangar",
+    "target": "火神战斗机库",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_DroneBay_Fighter_ReprisalWing.uexp",
+    "offset": 130,
+    "source": "Reprisal Wing",
+    "target": "复仇翼",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_DroneBay_Fighter_ReprisalWing.uexp",
+    "offset": 195,
+    "source": "A twelve-Fighter signature wing controlled by DREADWING's shield-band deployment system.",
+    "target": "由恐惧之翼的护盾区间部署系统控制的专属编队，包含十二架战斗机。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_DroneBay_Support_Impact.uexp",
+    "offset": 97,
+    "source": "Impact Drone Bay",
+    "target": "冲击无人机舱",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_DroneBay_Support_Impact.uexp",
+    "offset": 165,
+    "source": "Deploys three synchronized Impact Drones around your ship. Each drone independently intercepts the nearest nearby threat and detonates on contact, dealing heavy damage in an area. Destroyed drones are rebuilt after a delay.",
+    "target": "在舰船周围部署三架同步冲击无人机。每架无人机独立拦截最近的威胁，接触时引爆，造成高额范围伤害。被摧毁的无人机会在一段时间后重建。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_DroneBay_Support_Impact.uexp",
+    "offset": 440,
+    "source": "Deploys three orbiting drones that intercept nearby enemies and detonate on impact.",
+    "target": "部署三架环绕无人机，拦截附近敌人并在撞击时引爆。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_IonField.uexp",
+    "offset": 83,
+    "source": "Ion Field",
+    "target": "离子场域",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_IonField.uexp",
+    "offset": 144,
+    "source": "Creates a ring-shaped damage zone with an inner dead zone, rewarding careful distance control.",
+    "target": "生成内圈无伤害的环形伤害区域，需要精确控制距离。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_KineticField.uexp",
+    "offset": 83,
+    "source": "Kinetic Field",
+    "target": "动能场域",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_KineticField.uexp",
+    "offset": 148,
+    "source": "Creates a forward-facing hemispherical damage zone, making ship heading and aggressive positioning part of the attack.",
+    "target": "在前方生成半球形伤害区域，舰船朝向与主动走位都将影响攻击效果。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_MachineGun.uexp",
+    "offset": 83,
+    "source": "Machine Gun",
+    "target": "机枪",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_MachineGun.uexp",
+    "offset": 146,
+    "source": "Fires a rapid stream of low-damage projectiles, excelling at sustained pressure and frequent on-hit effects.",
+    "target": "快速发射低伤害弹丸，擅长持续压制并频繁触发命中效果。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Missile_Cruise.uexp",
+    "offset": 83,
+    "source": "Cruise Missile",
+    "target": "巡航导弹",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Missile_Cruise.uexp",
+    "offset": 149,
+    "source": "Fires a slow, heavy homing missile with massive damage and a wide blast radius.",
+    "target": "发射缓慢的重型追踪导弹，造成巨大伤害与大范围爆炸。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Missile_Gravity.uexp",
+    "offset": 83,
+    "source": "Gravity Missile",
+    "target": "引力导弹",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Missile_Gravity.uexp",
+    "offset": 150,
+    "source": "Fires a missile that creates a gravity well at its destination, pulling nearby enemies inward before detonating.",
+    "target": "发射导弹，在目标位置生成引力井，吸入附近敌人后引爆。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Missile_Standard.uexp",
+    "offset": 83,
+    "source": "Standard Missile",
+    "target": "标准导弹",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Missile_Standard.uexp",
+    "offset": 151,
+    "source": "Fires homing missiles with a reliable blast radius, making it an approachable foundation for explosive builds.",
+    "target": "发射爆炸范围可靠的追踪导弹，是爆炸流配装的易用基础。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Missile_Swarm.uexp",
+    "offset": 83,
+    "source": "Swarm Missiles",
+    "target": "蜂群导弹",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Missile_Swarm.uexp",
+    "offset": 149,
+    "source": "Fires multiple small homing missiles that spread damage and trigger effects across groups of enemies.",
+    "target": "发射多枚小型追踪导弹，在敌群中分散造成伤害并触发效果。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_NuclearField.uexp",
+    "offset": 83,
+    "source": "Nuclear Field",
+    "target": "核场域",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_NuclearField.uexp",
+    "offset": 148,
+    "source": "Creates a spherical damage zone around the ship that repeatedly damages nearby enemies.",
+    "target": "在舰船周围生成球形伤害区域，持续伤害附近敌人。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_OrbitalBeam.uexp",
+    "offset": 83,
+    "source": "Orbital Beam",
+    "target": "轨道光束",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_OrbitalBeam.uexp",
+    "offset": 147,
+    "source": "Description missing",
+    "target": "暂无描述",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_PhaseBeam.uexp",
+    "offset": 83,
+    "source": "Phase Beam",
+    "target": "相位光束",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_PhaseBeam.uexp",
+    "offset": 145,
+    "source": "Charges before firing a powerful instant-hit beam that pierces through enemies in a line.",
+    "target": "蓄力后发射强大的瞬发光束，贯穿直线上的敌人。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_PlasmaArc.uexp",
+    "offset": 83,
+    "source": "Plasma Arc",
+    "target": "等离子弧",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_PlasmaArc.uexp",
+    "offset": 145,
+    "source": "Fires an instant-hit beam that bounces between nearby enemies, rewarding dense groups.",
+    "target": "发射在附近敌人之间弹射的瞬发光束，对密集敌群效果尤佳。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_PulseLaser.uexp",
+    "offset": 83,
+    "source": "Pulse Laser",
+    "target": "脉冲激光",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_PulseLaser.uexp",
+    "offset": 146,
+    "source": "Rapidly fires instant-hit beam pulses for steady, reliable pressure.",
+    "target": "快速发射瞬发脉冲光束，施加稳定可靠的火力压制。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Railgun.uexp",
+    "offset": 83,
+    "source": "Railgun",
+    "target": "轨道炮",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Railgun.uexp",
+    "offset": 142,
+    "source": "Fires slow, high-damage projectiles that pierce through multiple enemies in a line.",
+    "target": "发射速度较慢的高伤害弹丸，贯穿直线上的多个敌人。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Reclaimer.uexp",
+    "offset": 83,
+    "source": "Reclaimer Disc",
+    "target": "回收者圆盘",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Reclaimer.uexp",
+    "offset": 149,
+    "source": "Fires a heavy disc that reverses after impact, damaging enemies again on the return path.",
+    "target": "发射沉重的圆盘，命中后折返，在返回路径上再次伤害敌人。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_ResonanceField.uexp",
+    "offset": 83,
+    "source": "Resonance Field",
+    "target": "共振力场",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_ResonanceField.uexp",
+    "offset": 150,
+    "source": "Expands in rhythmic damage pulses, then collapses to a small core between beats.",
+    "target": "随节奏扩张并造成脉冲伤害，在两次脉冲之间收缩为小型核心。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Shotgun.uexp",
+    "offset": 83,
+    "source": "Flak Cannon",
+    "target": "爆裂炮",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Shotgun.uexp",
+    "offset": 146,
+    "source": "Fires a wide blast of close-range projectiles, delivering heavy damage against nearby targets.",
+    "target": "发射宽幅近距离弹幕，对附近目标造成高额伤害。",
+    "basis": "dataassets"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Characters/Enemies/AI/E_AIState.uexp",
+    "offset": 69,
+    "source": "Patrol",
+    "target": "巡逻",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Characters/Enemies/AI/E_AIState.uexp",
+    "offset": 135,
+    "source": "Follow",
+    "target": "跟随",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Characters/Enemies/AI/E_AIState.uexp",
+    "offset": 201,
+    "source": "Engage",
+    "target": "交战",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Characters/Enemies/AI/E_AIState.uexp",
+    "offset": 267,
+    "source": "Retreat",
+    "target": "撤退",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Characters/Enemies/AI/E_AIState.uexp",
+    "offset": 334,
+    "source": "Attack",
+    "target": "攻击",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Characters/Enemies/AI/E_AttackTypes.uexp",
+    "offset": 69,
+    "source": "Melee",
+    "target": "近战",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Characters/Enemies/AI/E_AttackTypes.uexp",
+    "offset": 134,
+    "source": "Static",
+    "target": "静止",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Characters/Enemies/AI/E_AttackTypes.uexp",
+    "offset": 200,
+    "source": "Orbit",
+    "target": "环绕",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Characters/Enemies/AI/E_AttackTypes.uexp",
+    "offset": 265,
+    "source": "Evasive",
+    "target": "闪避",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Characters/Enemies/AI/E_AttackTypes.uexp",
+    "offset": 332,
+    "source": "Strafe",
+    "target": "横移",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Characters/Enemies/Boss/BP_Space_Enemy_Ranged_Boss_Base.uexp",
+    "offset": 17638,
+    "source": "Boss",
+    "target": "首领",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Characters/Enemies/Boss/Carrier/Alien/BP_Boss_Carrier_Alien_Base.uexp",
+    "offset": 1617,
+    "source": "Enemy",
+    "target": "敌人",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Characters/Enemies/Boss/Carrier/CWM/BP_Boss_Carrier_CWM_Base.uexp",
+    "offset": 1909,
+    "source": "Enemy",
+    "target": "敌人",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Characters/Enemies/Boss/Cruiser/Alien/BP_Boss_Cruiser_Alien_Base.uexp",
+    "offset": 595,
+    "source": "Enemy",
+    "target": "敌人",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Characters/Enemies/BP_Space_Enemy_Convoy_Base.uexp",
+    "offset": 1396,
+    "source": "Convoy",
+    "target": "运输队",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Characters/Enemies/Special/Breacher/BP_Enemy_Breacher_Base.uexp",
+    "offset": 5919,
+    "source": "Breacher",
+    "target": "突破者",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Characters/Enemies/Special/FortifiedTurret/BP_Space_Enemy_FortifiedTurret_base.uexp",
+    "offset": 596,
+    "source": "Turret",
+    "target": "炮塔",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/BP_Global_Data.uexp",
+    "offset": 6063,
+    "source": "Phase Beam",
+    "target": "相位光束",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/BP_Global_Data.uexp",
+    "offset": 6135,
+    "source": "Plasma Arc",
+    "target": "等离子弧",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/BP_Global_Data.uexp",
+    "offset": 6207,
+    "source": "Pulse Laser",
+    "target": "脉冲激光",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/BP_Global_Data.uexp",
+    "offset": 6280,
+    "source": "Orbital Beam",
+    "target": "轨道光束",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/BP_Global_Data.uexp",
+    "offset": 6354,
+    "source": "All Fields",
+    "target": "所有力场",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/BP_Global_Data.uexp",
+    "offset": 6426,
+    "source": "Ion Field",
+    "target": "离子场域",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/BP_Global_Data.uexp",
+    "offset": 6497,
+    "source": "Kinetic Field",
+    "target": "动能场域",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/BP_Global_Data.uexp",
+    "offset": 6572,
+    "source": "Nuclear Field",
+    "target": "核场域",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/BP_Global_Data.uexp",
+    "offset": 6647,
+    "source": "All Missiles",
+    "target": "所有导弹",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/BP_Global_Data.uexp",
+    "offset": 6721,
+    "source": "Cruise Missile",
+    "target": "巡航导弹",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/BP_Global_Data.uexp",
+    "offset": 6797,
+    "source": "Standard Missile",
+    "target": "标准导弹",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/BP_Global_Data.uexp",
+    "offset": 6875,
+    "source": "Swarm Missile",
+    "target": "蜂群导弹",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/BP_Global_Data.uexp",
+    "offset": 6950,
+    "source": "All Projectiles",
+    "target": "所有弹丸",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/BP_Global_Data.uexp",
+    "offset": 7027,
+    "source": "Autocannon",
+    "target": "自动炮",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/BP_Global_Data.uexp",
+    "offset": 7099,
+    "source": "Machine Gun",
+    "target": "机枪",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/BP_Global_Data.uexp",
+    "offset": 7172,
+    "source": "Railgun",
+    "target": "轨道炮",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/BP_Global_Data.uexp",
+    "offset": 7241,
+    "source": "Flak Cannon",
+    "target": "爆裂炮",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/BP_Global_Data.uexp",
+    "offset": 7314,
+    "source": "Gravity Missile",
+    "target": "引力导弹",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/BP_Global_Data.uexp",
+    "offset": 7391,
+    "source": "Arc Cutter",
+    "target": "弧切割器",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/BP_Global_Data.uexp",
+    "offset": 7463,
+    "source": "Compression Field",
+    "target": "压缩场",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/BP_Global_Data.uexp",
+    "offset": 7542,
+    "source": "Afterburners",
+    "target": "加力推进器",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/BP_Global_Data.uexp",
+    "offset": 7616,
+    "source": "Burst Drive",
+    "target": "爆发驱动",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/BP_Global_Data.uexp",
+    "offset": 7689,
+    "source": "Phase Drive",
+    "target": "相位驱动",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/BP_Global_Data.uexp",
+    "offset": 7762,
+    "source": "Micro Warp Drive",
+    "target": "微型跃迁驱动",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/Gameplay/Missions/BP_Mission_PowerZone.uexp",
+    "offset": 10001,
+    "source": "Tactial Zone",
+    "target": "战术区域",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/Gameplay/Missions/Primary/ContaminationBreach/BP_ContaminationBreach_Actor.uexp",
+    "offset": 10488,
+    "source": "Contaminated Station",
+    "target": "受污染的空间站",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/Gameplay/Missions/Primary/RogueAI/BP_Space_Enemy_Boss_Ranged_Carrier_RogueAI.uexp",
+    "offset": 380,
+    "source": "Enemy",
+    "target": "敌人",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/Gameplay/Missions/Secondary/AITakeover/BP_ZoneControl_AITakeover.uexp",
+    "offset": 12991,
+    "source": "Station",
+    "target": "空间站",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/Gameplay/Missions/Secondary/AlienArtifacts/BP_Pickup_AlienArtifacts.uexp",
+    "offset": 1360,
+    "source": "Relic",
+    "target": "遗物",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/Gameplay/Missions/Secondary/AlienPortal/BP_AlienPortal_Enemy.uexp",
+    "offset": 1193,
+    "source": "Alien Portal",
+    "target": "外星传送门",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/Gameplay/Missions/Secondary/AnomalyCrystals/BP_Pickup_AnomalyCrystal.uexp",
+    "offset": 1519,
+    "source": "Anomaly Crystal",
+    "target": "异常晶体",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/Gameplay/Missions/Secondary/BlackBoxRecovery/BP_Pickup_Collect_BlackBox_Fake.uexp",
+    "offset": 893,
+    "source": "Black Box",
+    "target": "黑匣子",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/Gameplay/Missions/Secondary/BlackBoxRecovery/BP_Pickup_Collect_BlackBox_Real.uexp",
+    "offset": 171,
+    "source": "Black Box",
+    "target": "黑匣子",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/Gameplay/Missions/Secondary/CombatContainer/GE_AttackSpeedBuff_zone.uexp",
+    "offset": 213,
+    "source": "Attack Speed Power Zone",
+    "target": "攻击速度能量区",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/Gameplay/Missions/Secondary/CombatContainer/GE_AttackSpeedBuff_zone.uexp",
+    "offset": 288,
+    "source": "Gain 50% Attack Speed while in the zone",
+    "target": "在区域内获得50%攻击速度",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/Gameplay/Missions/Secondary/CombatContainer/GE_CritBuff_zone.uexp",
+    "offset": 213,
+    "source": "Critical Power Zone",
+    "target": "暴击能量区",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/Gameplay/Missions/Secondary/CombatContainer/GE_CritBuff_zone.uexp",
+    "offset": 284,
+    "source": "Gain 50% Critical Chance while in the zone",
+    "target": "在区域内获得50%暴击率",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/Gameplay/Missions/Secondary/DataCollection/BP_DataCollection_Shell.uexp",
+    "offset": 4680,
+    "source": "Destroy Object!",
+    "target": "摧毁目标！",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/Gameplay/Missions/Secondary/RescueOperation/BP_Pickup_RescueOperation.uexp",
+    "offset": 848,
+    "source": "Survivor",
+    "target": "幸存者",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/Gameplay/Missions/Secondary/ScienceStation/BP_Pickup_ScienceStation.uexp",
+    "offset": 1863,
+    "source": "Drive Key",
+    "target": "驱动按键",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/Gameplay/Missions/Secondary/ScienceStation/BP_ScienceStation_Actor.uexp",
+    "offset": 1160,
+    "source": "Station",
+    "target": "空间站",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/Gameplay/Missions/Secondary/ScienceStation/BP_ZoneControl_ScienceStation.uexp",
+    "offset": 3930,
+    "source": "Station Dropoff Point",
+    "target": "空间站交付点",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/Gameplay/Missions/Secondary/TacticalContainer/GE_HealTimer_zone.uexp",
+    "offset": 181,
+    "source": "Healing Power Zone",
+    "target": "治疗能量区",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/Gameplay/Missions/Secondary/TacticalContainer/GE_HealTimer_zone.uexp",
+    "offset": 251,
+    "source": "While in the zone gain health every second.",
+    "target": "在区域内每秒获得船体值。",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/Gameplay/Missions/Secondary/TacticalContainer/GE_ShieldTimer_zone.uexp",
+    "offset": 181,
+    "source": "Shield Power Zone",
+    "target": "护盾能量区",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/Gameplay/Missions/Secondary/TacticalContainer/GE_ShieldTimer_zone.uexp",
+    "offset": 250,
+    "source": "While in the zone gain Shield every second",
+    "target": "在区域内每秒获得护盾",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/Gameplay/Missions/Secondary/UnknownTechnology/BP_ZoneControl_UnknownTechnology.uexp",
+    "offset": 5410,
+    "source": "Unknown Technology",
+    "target": "未知技术",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Enums/Enum_Mission_Display_Rule.uexp",
+    "offset": 69,
+    "source": "Value",
+    "target": "数值",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Enums/Enum_Mission_Display_Rule.uexp",
+    "offset": 134,
+    "source": "Percentage",
+    "target": "百分比",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/GAS/Abilities/Enemy/SpatialContamination/BP_SpatialContamination_SafeZone.uexp",
+    "offset": 4120,
+    "source": "Safe Zone",
+    "target": "安全区",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/GAS/Abilities/Enemy/SpatialContamination/GE_SpatialContamination_DOT.uexp",
+    "offset": 181,
+    "source": "Radiation Gassed",
+    "target": "辐射气体侵蚀",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/GAS/Abilities/Enemy/SpatialContamination/GE_SpatialContamination_DOT.uexp",
+    "offset": 249,
+    "source": "Your taking Radiation Gas Damage. Get to a Safe Zone!",
+    "target": "你正在受到辐射气体伤害。前往安全区！",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/GAS/Abilities/Enemy/TimeBubble/GE_TimeBubble.uexp",
+    "offset": 181,
+    "source": "Time Bubble",
+    "target": "时间泡",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/GAS/Abilities/Enemy/TimeBubble/GE_TimeBubble.uexp",
+    "offset": 244,
+    "source": "Ship caught in a time bubble and slowed.",
+    "target": "舰船陷入时间泡，速度降低。",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Interactables/BP_Interactable_Base.uexp",
+    "offset": 55,
+    "source": "Beacon",
+    "target": "信标",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Interactables/BP_Interactable_Cost.uexp",
+    "offset": 71,
+    "source": "Buy",
+    "target": "购买",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Interactables/BP_Interactable_Cost.uexp",
+    "offset": 649,
+    "source": "Purchase unavailable. Credits refunded.",
+    "target": "无法购买，信用点已退还。",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Interactables/BP_Interactable_Cost_Augment.uexp",
+    "offset": 55,
+    "source": "Buy Augment",
+    "target": "购买增强件",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Interactables/BP_Interactable_Cost_Augment.uexp",
+    "offset": 362,
+    "source": "Augment Beacon",
+    "target": "增强件信标",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Interactables/BP_Interactable_Cost_RepairSupport.uexp",
+    "offset": 55,
+    "source": "Buy Repair Drone",
+    "target": "购买维修无人机",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Interactables/BP_Interactable_Cost_RepairSupport.uexp",
+    "offset": 918,
+    "source": "Unable to deploy repair drone",
+    "target": "无法部署维修无人机",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Interactables/BP_Interactable_Cost_RepairSupport.uexp",
+    "offset": 999,
+    "source": "Hull already full",
+    "target": "船体值已满",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Interactables/BP_Interactable_Cost_RepairSupport.uexp",
+    "offset": 1068,
+    "source": "Repair drone capacity reached",
+    "target": "维修无人机已达数量上限",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Interactables/BP_Interactable_Cost_RepairSupport.uexp",
+    "offset": 1153,
+    "source": "Unable to deploy repair drone. Credits refunded.",
+    "target": "无法部署维修无人机，信用点已退还。",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Interactables/BP_Interactable_Cost_RepairSupport.uexp",
+    "offset": 7426,
+    "source": "Repair Beacon",
+    "target": "维修信标",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Interactables/BP_Interactable_Cost_Upgrade.uexp",
+    "offset": 55,
+    "source": "Buy Upgrade",
+    "target": "购买升级",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Interactables/BP_Interactable_Cost_Upgrade.uexp",
+    "offset": 1004,
+    "source": "Upgrade Beacon",
+    "target": "升级信标",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Interactables/BP_Interactable_Cost_Weapon.uexp",
+    "offset": 55,
+    "source": "Buy Weapon",
+    "target": "购买武器",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Interactables/BP_Interactable_Cost_Weapon.uexp",
+    "offset": 363,
+    "source": "Weapon Beacon",
+    "target": "武器信标",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Interactables/BP_Interactable_CostBeacon.uexp",
+    "offset": 486,
+    "source": "Beacon",
+    "target": "信标",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Interactables/BP_Interactable_MerchantBeacon.uexp",
+    "offset": 55,
+    "source": "Trade",
+    "target": "交易",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Interactables/BP_Interactable_MerchantBeacon.uexp",
+    "offset": 732,
+    "source": "Shop unavailable",
+    "target": "商店不可用",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Interactables/BP_Interactable_MerchantBeacon.uexp",
+    "offset": 4091,
+    "source": "Merchant Beacon",
+    "target": "商人信标",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Interactables/BP_Interactable_Trader.uexp",
+    "offset": 55,
+    "source": "Trade",
+    "target": "交易",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Interactables/BP_Interactable_Trader.uexp",
+    "offset": 2754,
+    "source": "Trader",
+    "target": "商人",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Interactables/BP_Interactabled_BossDrop.uexp",
+    "offset": 55,
+    "source": "Open",
+    "target": "打开",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Interactables/BP_Interactabled_BossDrop.uexp",
+    "offset": 5355,
+    "source": "Crate",
+    "target": "货箱",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Interactables/BP_Interactabled_WeaponDrop.uexp",
+    "offset": 55,
+    "source": "Open",
+    "target": "打开",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Interactables/BP_Interactabled_WeaponDrop.uexp",
+    "offset": 747,
+    "source": "Reward unavailable",
+    "target": "奖励不可用",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Interactables/BP_Interactabled_WeaponDrop.uexp",
+    "offset": 3953,
+    "source": "Crate",
+    "target": "货箱",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Map_Transition/BP_Transition_Portal.uexp",
+    "offset": 6779,
+    "source": "Warp Portal",
+    "target": "跃迁传送门",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Misc/ChaosDestruction/FS_ExplosionField.uexp",
+    "offset": 6505,
+    "source": "Ship Destruction Field",
+    "target": "舰船毁灭力场",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Misc/ChaosDestruction/FS_ExplosionField.uexp",
+    "offset": 6751,
+    "source": "Off",
+    "target": "关闭",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Misc/ChaosDestruction/FS_ExplosionField.uexp",
+    "offset": 6885,
+    "source": "Triggered",
+    "target": "已触发",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Misc/ChaosDestruction/FS_ExplosionField.uexp",
+    "offset": 51120,
+    "source": "Active:",
+    "target": "当前生效：",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Misc/ChaosDestruction/FS_ExplosionField.uexp",
+    "offset": 51806,
+    "source": "Chaos Field",
+    "target": "混沌力场",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Misc/ChaosDestruction/FS_MasterField_Starforged.uexp",
+    "offset": 7793,
+    "source": "Chaos Field",
+    "target": "混沌力场",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Misc/ChaosDestruction/FS_MasterField_Starforged.uexp",
+    "offset": 8052,
+    "source": "Off",
+    "target": "关闭",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Misc/ChaosDestruction/FS_MasterField_Starforged.uexp",
+    "offset": 8186,
+    "source": "Triggered",
+    "target": "已触发",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Misc/ChaosDestruction/FS_MasterField_Starforged.uexp",
+    "offset": 89242,
+    "source": "Active:",
+    "target": "当前生效：",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Misc/ChaosDestruction/FS_MasterField_Starforged.uexp",
+    "offset": 89928,
+    "source": "Chaos Field",
+    "target": "混沌力场",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Misc/Enemy_Spawner/BP_WaveMarker.uexp",
+    "offset": 279,
+    "source": "Group",
+    "target": "组别",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Misc/Environmental/E_DangerSpawnType.uexp",
+    "offset": 69,
+    "source": "OutOfBounds",
+    "target": "区域外",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Misc/InteractionObject/BP_InteractionObject_MissionEngager_Base.uexp",
+    "offset": 55,
+    "source": "Accept Mission",
+    "target": "接受任务",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Misc/Thrusters/BP_ENUM_Thruster.uexp",
+    "offset": 69,
+    "source": "Forward",
+    "target": "前进",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Misc/Thrusters/BP_ENUM_Thruster.uexp",
+    "offset": 136,
+    "source": "Backwards",
+    "target": "后退",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Misc/Thrusters/BP_ENUM_Thruster.uexp",
+    "offset": 205,
+    "source": "Left",
+    "target": "左",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Misc/Thrusters/BP_ENUM_Thruster.uexp",
+    "offset": 269,
+    "source": "Right",
+    "target": "右",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Misc/ZoneControl/BP_ZoneControl_Moveable_Base.uexp",
+    "offset": 15189,
+    "source": "ANOMALY",
+    "target": "异常现象",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Pickups/BP_Pickup_Collect_Base.uexp",
+    "offset": 229,
+    "source": "Salvage",
+    "target": "打捞物",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Pickups/Spawners/BP_Pickup_Spawner.uexp",
+    "offset": 55,
+    "source": "Open",
+    "target": "打开",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Pickups/Spawners/BP_Pickup_Spawner.uexp",
+    "offset": 1616,
+    "source": "Unable to dispense pickup",
+    "target": "无法发放拾取物",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Pickups/Spawners/BP_Pickup_Spawner_Combat.uexp",
+    "offset": 55,
+    "source": "Combat Container",
+    "target": "战斗容器",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Pickups/Spawners/BP_Pickup_Spawner_Tactical.uexp",
+    "offset": 55,
+    "source": "Tactical Container",
+    "target": "战术容器",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Debug/WBP_AttributeSetDisplay.uexp",
+    "offset": 10669,
+    "source": "Level:",
+    "target": "等级：",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Debug/WBP_AttributeSetDisplay.uexp",
+    "offset": 10764,
+    "source": "Name:",
+    "target": "名称：",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Debug/WBP_UI_Debug_Menu.uexp",
+    "offset": 8357,
+    "source": "Menus",
+    "target": "菜单",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Debug/WBP_UI_Debug_Menu.uexp",
+    "offset": 8469,
+    "source": "Progression",
+    "target": "进度",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Debug/WBP_UI_Debug_Menu.uexp",
+    "offset": 8565,
+    "source": "Attributes",
+    "target": "属性",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Debug/WBP_UI_Debug_Menu.uexp",
+    "offset": 8664,
+    "source": "Upgrades",
+    "target": "强化项",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Debug/WBP_UI_Debug_Menu.uexp",
+    "offset": 9028,
+    "source": "Load",
+    "target": "加载",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Debug/WBP_UI_Debug_Menu.uexp",
+    "offset": 9096,
+    "source": "Reset Progression",
+    "target": "重置进度",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Debug/WBP_UI_Debug_Menu.uexp",
+    "offset": 9177,
+    "source": "Save",
+    "target": "保存",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Debug/WBP_UI_Debug_Menu.uexp",
+    "offset": 9320,
+    "source": "Shield 01",
+    "target": "护盾 01",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Debug/WBP_UI_Debug_Menu.uexp",
+    "offset": 9393,
+    "source": "Shield 02",
+    "target": "护盾 02",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Debug/WBP_UI_Debug_Menu.uexp",
+    "offset": 9466,
+    "source": "SAVES",
+    "target": "存档",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+    "offset": 13618,
+    "source": "Name",
+    "target": "名称",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Rewards/WBP_Reward_Bundle_Preview_Entry.uexp",
+    "offset": 850,
+    "source": "Sector Name",
+    "target": "扇区名称",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Attribute_Display/WBP_RewardActionTooltip.uexp",
+    "offset": 2597,
+    "source": "Description",
+    "target": "描述",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Attribute_Display/WBP_StatTooltip.uexp",
+    "offset": 830,
+    "source": "MAX",
+    "target": "最大",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Augments/WBP_Augment_Tooltip.uexp",
+    "offset": 72,
+    "source": "Category",
+    "target": "类别",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Codex/WBP_Codex_ActionPanel.uexp",
+    "offset": 7067,
+    "source": "Can appear in future runs.",
+    "target": "可在未来的本轮游戏中出现。",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Codex/WBP_Codex_ActionPanel.uexp",
+    "offset": 7176,
+    "source": "ENABLED",
+    "target": "已启用",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Codex/WBP_Codex_ActionPanel.uexp",
+    "offset": 7907,
+    "source": "Disable from Drop Pool",
+    "target": "从掉落池禁用",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/CombatHistory/WBP_CombatHistory.uexp",
+    "offset": 2069,
+    "source": "ALL",
+    "target": "全部",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/CombatHistory/WBP_CombatHistory.uexp",
+    "offset": 2219,
+    "source": "DEALT",
+    "target": "造成伤害",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/CombatHistory/WBP_CombatHistory.uexp",
+    "offset": 2523,
+    "source": "TAKEN",
+    "target": "承受伤害",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/CombatHistory/WBP_CombatHistoryScene.uexp",
+    "offset": 832,
+    "source": "CLOSE",
+    "target": "关闭",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/CombatHistory/WBP_PlayerCombatLog.uexp",
+    "offset": 4162,
+    "source": "ALL",
+    "target": "全部",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/CombatHistory/WBP_PlayerCombatLog.uexp",
+    "offset": 4394,
+    "source": "TAKEN",
+    "target": "承受伤害",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/CombatHistory/WBP_PlayerCombatLog.uexp",
+    "offset": 4509,
+    "source": "KILL",
+    "target": "击杀",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/CombatHistory/WBP_PlayerCombatLog.uexp",
+    "offset": 4741,
+    "source": "DEALT",
+    "target": "造成伤害",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Common_UI/Input/Generic/IA_UI_Back.uexp",
+    "offset": 55,
+    "source": "BACK",
+    "target": "返回",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Common_UI/Input/Generic/IA_UI_Banish.uexp",
+    "offset": 57,
+    "source": "Banish",
+    "target": "放逐",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Common_UI/Input/Generic/IA_UI_Confirm.uexp",
+    "offset": 57,
+    "source": "CONFIRM",
+    "target": "确认",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Common_UI/Input/Generic/IA_UI_Lock.uexp",
+    "offset": 57,
+    "source": "Lock",
+    "target": "锁定",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Common_UI/Input/Generic/IA_UI_Refresh.uexp",
+    "offset": 57,
+    "source": "CONFIRM",
+    "target": "确认",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Common_UI/Input/Generic/IA_UI_Select.uexp",
+    "offset": 55,
+    "source": "SELECT",
+    "target": "选择",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Common_UI/Input/Generic/IA_UI_Special_Action.uexp",
+    "offset": 55,
+    "source": "SELECT",
+    "target": "选择",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Common_UI/Input/Generic/IA_UI_Special_Left.uexp",
+    "offset": 55,
+    "source": "SELECT",
+    "target": "选择",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Common_UI/Input/Generic/IA_UI_TabLeft.uexp",
+    "offset": 55,
+    "source": "SELECT",
+    "target": "选择",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Common_UI/Input/Generic/IA_UI_TabRight.uexp",
+    "offset": 55,
+    "source": "SELECT",
+    "target": "选择",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevAugmentEntry.uexp",
+    "offset": 752,
+    "source": "Augment Name",
+    "target": "增强件名称",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevAugmentToolScene.uexp",
+    "offset": 485,
+    "source": "Search augments...",
+    "target": "搜索增强件…",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevAugmentToolScene.uexp",
+    "offset": 980,
+    "source": "Applied Augments",
+    "target": "已应用增强件",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevAugmentToolScene.uexp",
+    "offset": 1084,
+    "source": "Apply Augment",
+    "target": "应用增强件",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevAugmentToolScene.uexp",
+    "offset": 1163,
+    "source": "Close",
+    "target": "关闭",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevAugmentToolScene.uexp",
+    "offset": 1242,
+    "source": "Components",
+    "target": "组件",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevAugmentToolScene.uexp",
+    "offset": 1344,
+    "source": "Level:",
+    "target": "等级：",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevAugmentToolScene.uexp",
+    "offset": 1442,
+    "source": "No augments applied",
+    "target": "尚未应用增强件",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevAugmentToolScene.uexp",
+    "offset": 1548,
+    "source": "No augments found",
+    "target": "未找到增强件",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnemyEntry.uexp",
+    "offset": 245,
+    "source": "Enemy Name",
+    "target": "敌人名称",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnemyEntry.uexp",
+    "offset": 464,
+    "source": "Cost: 0",
+    "target": "费用：0",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnemyToolScene.uexp",
+    "offset": 686,
+    "source": "Search enemies...",
+    "target": "搜索敌人…",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnemyToolScene.uexp",
+    "offset": 2224,
+    "source": "Close",
+    "target": "关闭",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnemyToolScene.uexp",
+    "offset": 2322,
+    "source": "Difficulty Rating",
+    "target": "难度评级",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnemyToolScene.uexp",
+    "offset": 2431,
+    "source": "Distance",
+    "target": "距离",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnemyToolScene.uexp",
+    "offset": 2649,
+    "source": "Map Index",
+    "target": "地图序号",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnemyToolScene.uexp",
+    "offset": 2858,
+    "source": "Quantity",
+    "target": "数量",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnemyToolScene.uexp",
+    "offset": 2958,
+    "source": "Radius",
+    "target": "半径",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnemyToolScene.uexp",
+    "offset": 3056,
+    "source": "Disable recycling",
+    "target": "禁用回收",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnemyToolScene.uexp",
+    "offset": 3175,
+    "source": "Spawn",
+    "target": "生成",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnemyToolScene.uexp",
+    "offset": 3484,
+    "source": "Groups",
+    "target": "组别",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnemyToolScene.uexp",
+    "offset": 3590,
+    "source": "Singles",
+    "target": "单体",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnemyToolScene.uexp",
+    "offset": 3912,
+    "source": "Difficulty Tier",
+    "target": "难度级别",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnemyToolScene.uexp",
+    "offset": 4148,
+    "source": "No enemies found",
+    "target": "未找到敌人",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnhancementEntry.uexp",
+    "offset": 762,
+    "source": "Augment Name",
+    "target": "增强件名称",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnhancementEntry.uexp",
+    "offset": 990,
+    "source": "Stats: {Stats}\nTier rolls: {Ranges}",
+    "target": "属性：{Stats}\n品阶随机范围：{Ranges}",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnhancementEntry.uexp",
+    "offset": 1077,
+    "source": "Stats: {Stats}\nTier rolls: {Ranges}\nUnavailable: {Reason}",
+    "target": "属性：{Stats}\n品阶随机范围：{Ranges}\n不可用：{Reason}",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnhancementEntry.uexp",
+    "offset": 1186,
+    "source": "{Tier} | Roll {Magnitude}",
+    "target": "{Tier} | 随机幅度 {Magnitude}",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnhancementToolScene.uexp",
+    "offset": 505,
+    "source": "Search enhancements...",
+    "target": "搜索强化…",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnhancementToolScene.uexp",
+    "offset": 848,
+    "source": "Applied Enhancements",
+    "target": "已应用强化",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnhancementToolScene.uexp",
+    "offset": 958,
+    "source": "Apply Enhancement",
+    "target": "应用强化",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnhancementToolScene.uexp",
+    "offset": 1047,
+    "source": "Close",
+    "target": "关闭",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnhancementToolScene.uexp",
+    "offset": 1126,
+    "source": "Live Components",
+    "target": "当前组件",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnhancementToolScene.uexp",
+    "offset": 1233,
+    "source": "No enhancements applied",
+    "target": "尚未应用强化",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnhancementToolScene.uexp",
+    "offset": 1343,
+    "source": "No matching enhancements",
+    "target": "无匹配的强化",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnhancementToolScene.uexp",
+    "offset": 1456,
+    "source": "Select a live component and enhancement.",
+    "target": "请选择当前组件与强化。",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnhancementToolScene.uexp",
+    "offset": 2048,
+    "source": "Tier",
+    "target": "品阶",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnhancementToolScene.uexp",
+    "offset": 2104,
+    "source": "Select an enhancement to see its current-to-new effects.",
+    "target": "选择一项强化，查看应用前后的效果变化。",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnhancementToolScene.uexp",
+    "offset": 2212,
+    "source": "No live ship components were found.",
+    "target": "未找到当前舰船组件。",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnhancementToolScene.uexp",
+    "offset": 2299,
+    "source": "No compatible enhancements were found for this component.",
+    "target": "未找到与此组件兼容的强化。",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnhancementToolScene.uexp",
+    "offset": 2632,
+    "source": "The selected live component or enhancement is no longer valid. Select it again.",
+    "target": "所选当前组件或强化已失效，请重新选择。",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnhancementToolScene.uexp",
+    "offset": 2763,
+    "source": "This enhancement is not compatible with the selected component.",
+    "target": "此强化与所选组件不兼容。",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnhancementToolScene.uexp",
+    "offset": 2878,
+    "source": "That tier is not authored for this enhancement.",
+    "target": "此强化尚未配置该品阶。",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnhancementToolScene.uexp",
+    "offset": 2977,
+    "source": "The selected weapon has no live weapon ability system. Enter gameplay and select the spawned weapon instance.",
+    "target": "所选武器没有运行中的武器能力系统，请进入战斗并选择已生成的武器实例。",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnhancementToolScene.uexp",
+    "offset": 3138,
+    "source": "The selected drone bay has no live drone manager.",
+    "target": "所选无人机舱没有运行中的无人机管理器。",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnhancementToolScene.uexp",
+    "offset": 3239,
+    "source": "The player ability system is not available.",
+    "target": "玩家能力系统不可用。",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnhancementToolScene.uexp",
+    "offset": 3334,
+    "source": "Unavailable: {Reason}",
+    "target": "不可用：{Reason}",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnhancementToolScene.uexp",
+    "offset": 3475,
+    "source": "Component Level",
+    "target": "组件等级",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnhancementToolScene.uexp",
+    "offset": 3542,
+    "source": "Exact stat preview unavailable",
+    "target": "无法显示精确属性预览",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnhancementToolScene.uexp",
+    "offset": 4479,
+    "source": "Apply failed. The live component was not changed.",
+    "target": "应用失败，当前组件未发生更改。",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevWeaponEntry.uexp",
+    "offset": 517,
+    "source": "Weapon Name",
+    "target": "武器名称",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevWeaponToolScene.uexp",
+    "offset": 378,
+    "source": "Search weapons...",
+    "target": "搜索武器…",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevWeaponToolScene.uexp",
+    "offset": 771,
+    "source": "Add Weapon",
+    "target": "添加武器",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevWeaponToolScene.uexp",
+    "offset": 847,
+    "source": "Close",
+    "target": "关闭",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevWeaponToolScene.uexp",
+    "offset": 926,
+    "source": "Level:",
+    "target": "等级：",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevWeaponToolScene.uexp",
+    "offset": 1024,
+    "source": "No weapons equipped",
+    "target": "未装备武器",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevWeaponToolScene.uexp",
+    "offset": 1130,
+    "source": "No weapons found",
+    "target": "未找到武器",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevWeaponToolScene.uexp",
+    "offset": 1233,
+    "source": "Weapons: 0/2",
+    "target": "武器：0/2",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Difficulty_Select/WBP_UI_DifficultySelect.uexp",
+    "offset": 843,
+    "source": "Hard Unlock Text",
+    "target": "解锁条件",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/MissionBoard/CurrentMissions/WBP_CurrentMission_Slot.uexp",
+    "offset": 129,
+    "source": "Mission Description",
+    "target": "任务说明",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/MissionBoard/CurrentMissions/WBP_CurrentMission_Slot.uexp",
+    "offset": 258,
+    "source": "Mission Name",
+    "target": "任务名称",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/MissionBoard/MissionSummary/WBP_MissionSummaryCard.uexp",
+    "offset": 469,
+    "source": "Mission Description",
+    "target": "任务说明",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/MissionBoard/WBP_MissionCategory_Tab.uexp",
+    "offset": 70,
+    "source": "Category",
+    "target": "类别",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/MissionBoard/WBP_MissionList_Entry.uexp",
+    "offset": 407,
+    "source": "Mission Description",
+    "target": "任务说明",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/NarrativeEvents/WBP_NarrativeDebugRow.uexp",
+    "offset": 282,
+    "source": "Event Category",
+    "target": "事件类别",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/NarrativeEvents/WBP_NarrativeDebugRow.uexp",
+    "offset": 380,
+    "source": "Event Name",
+    "target": "事件名称",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/NarrativeEvents/WBP_NarrativeDebugRow.uexp",
+    "offset": 476,
+    "source": "Event Type",
+    "target": "事件类型",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/NarrativeEvents/WBP_NarrativeEvent.uexp",
+    "offset": 816,
+    "source": "'Good trade!' He passes you a sealed weapon module and a heavy credit chip. The deal is brisk. Both of you pull away clean.",
+    "target": "'好交易！'他递给你一件密封的武器模块和一枚大额信用点芯片。交易干脆利落。你们各自毫发无伤地离开。",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/NarrativeEvents/WBP_NarrativeEvent.uexp",
+    "offset": 7981,
+    "source": "Event Name",
+    "target": "事件名称",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/NarrativeEvents/WBP_NarrativeOutcome.uexp",
+    "offset": 5111,
+    "source": "Merchant Convoy Attack",
+    "target": "商队遇袭",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/NarrativeEvents/WBP_NarrativeOutcome.uexp",
+    "offset": 5222,
+    "source": "Distress Call",
+    "target": "求救信号",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/PopUps/WBP_Modal_Popup.uexp",
+    "offset": 535,
+    "source": "Title Text",
+    "target": "标题文本",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/PopUps/WBP_RunModeCard.uexp",
+    "offset": 110,
+    "source": "Description",
+    "target": "描述",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/PopUps/WBP_RunModeCard.uexp",
+    "offset": 225,
+    "source": "Title",
+    "target": "标题",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/PopUps/WBP_Telemetry_Consent_Popup.uexp",
+    "offset": 565,
+    "source": "Title Text",
+    "target": "标题文本",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/RunSummary/WBP_RunSummary_Stage1.uexp",
+    "offset": 757,
+    "source": "DMG",
+    "target": "伤害",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Settings/WBP_Audio_Settings.uexp",
+    "offset": 928,
+    "source": "SFX",
+    "target": "音效",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Settings/WBP_General_Settings_Panel.uexp",
+    "offset": 2186,
+    "source": "Off",
+    "target": "关闭",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Settings/WBP_Graphic_Settings.uexp",
+    "offset": 1081,
+    "source": "Off",
+    "target": "关闭",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Settings/WBP_Graphic_Settings.uexp",
+    "offset": 1344,
+    "source": "Low",
+    "target": "低",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Settings/WBP_Graphic_Settings.uexp",
+    "offset": 1592,
+    "source": "Low",
+    "target": "低",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Settings/WBP_Graphic_Settings.uexp",
+    "offset": 1894,
+    "source": "Off",
+    "target": "关闭",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Settings/WBP_Graphic_Settings.uexp",
+    "offset": 2580,
+    "source": "Low",
+    "target": "低",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Settings/WBP_Graphic_Settings.uexp",
+    "offset": 3269,
+    "source": "Low",
+    "target": "低",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Settings/WBP_Graphic_Settings.uexp",
+    "offset": 3513,
+    "source": "Off",
+    "target": "关闭",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Settings/WBP_Graphic_Settings.uexp",
+    "offset": 3774,
+    "source": "Low",
+    "target": "低",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Settings/WBP_Graphic_Settings.uexp",
+    "offset": 4072,
+    "source": "Low",
+    "target": "低",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Settings/WBP_Graphic_Settings.uexp",
+    "offset": 4316,
+    "source": "Off",
+    "target": "关闭",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Settings/WBP_Privacy_Settings_Panel.uexp",
+    "offset": 718,
+    "source": "COPY",
+    "target": "复制",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Settings/WBP_Privacy_Settings_Panel.uexp",
+    "offset": 865,
+    "source": "RESET",
+    "target": "重置",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Settings/WBP_Settings_Checkbox_Entry.uexp",
+    "offset": 191,
+    "source": "Resoultion",
+    "target": "分辨率",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Settings/WBP_Settings_Dropdown_Entry.uexp",
+    "offset": 84,
+    "source": "Resoultion",
+    "target": "分辨率",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Settings/WBP_Settings_Rotator_Entry.uexp",
+    "offset": 84,
+    "source": "Resoultion",
+    "target": "分辨率",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Settings/WBP_Settings_Slider_Option_Entry.uexp",
+    "offset": 147,
+    "source": "Resoultion",
+    "target": "分辨率",
+    "basis": "blueprints"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Settings/WBP_UI_Settings.uexp",
+    "offset": 6485,
+    "source": "Privacy",
+    "target": "隐私",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Settings/WBP_UI_Settings.uexp",
+    "offset": 6587,
+    "source": "Generic",
+    "target": "通用",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Settings/WBP_UI_Settings.uexp",
+    "offset": 6666,
+    "source": "Generic",
+    "target": "通用",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Settings/WBP_UI_Settings.uexp",
+    "offset": 6747,
+    "source": "Generic",
+    "target": "通用",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Shared/WBP_LoadoutDetailView.uexp",
+    "offset": 194,
+    "source": "Loadout Name",
+    "target": "配装名称",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Ship_Overview/WBP_ShipLoadout_Display.uexp",
+    "offset": 181,
+    "source": "Loadout Name",
+    "target": "配装名称",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Map_Select/DT_Hex_Display_Info.uexp",
+    "offset": 1218,
+    "source": "Shop",
+    "target": "商店",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Missions/DT_Mission_Display_Info.uexp",
+    "offset": 15553,
+    "source": "Shop",
+    "target": "商店",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Rewards/Player_Rewards/DT_ShipComponentRewardData.uexp",
+    "offset": 14091,
+    "source": "Longshot Flak Cannon",
+    "target": "远射防空炮",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Rewards/Player_Rewards/DT_ShipComponentRewardData.uexp",
+    "offset": 14163,
+    "source": "Tightens the pellet spread and extends range, but fires one fewer projectile.",
+    "target": "缩小弹丸散布并延长射程，但每次少发射一枚弹丸。",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Rewards/Player_Rewards/DT_ShipComponentRewardData.uexp",
+    "offset": 14540,
+    "source": "Carom Flak Cannon",
+    "target": "弹射防空炮",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Rewards/Player_Rewards/DT_ShipComponentRewardData.uexp",
+    "offset": 14609,
+    "source": "The first successful Pierce redirects each projectile toward another nearby enemy at reduced damage.",
+    "target": "每枚弹丸首次成功贯穿后，会以较低伤害转向附近的另一个敌人。",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Rewards/Player_Rewards/DT_ShipComponentRewardData.uexp",
+    "offset": 15009,
+    "source": "Slingshot Gravity Missile",
+    "target": "弹弓引力导弹",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Rewards/Player_Rewards/DT_ShipComponentRewardData.uexp",
+    "offset": 15086,
+    "source": "Pulls enemies into the well, then launches and Stuns pulled survivors damaged by the detonation.",
+    "target": "将敌人拉入引力井，随后击飞并眩晕被吸入且受到爆炸伤害的幸存者。",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Rewards/Player_Rewards/DT_ShipComponentRewardData.uexp",
+    "offset": 15482,
+    "source": "Breach Convergence Gravity Missile",
+    "target": "破甲汇聚引力导弹",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Rewards/Player_Rewards/DT_ShipComponentRewardData.uexp",
+    "offset": 15568,
+    "source": "Detonation damage increases for each Armor-Breached enemy inside the Gravity Well. Damaged survivors receive Armor Breach.",
+    "target": "引力井内每有一个被破甲的敌人，爆炸伤害便会提高。受到伤害的幸存者将被施加破甲。",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Rewards/Player_Rewards/DT_ShipComponentRewardData.uexp",
+    "offset": 15990,
+    "source": "Razor Array Arc Cutter",
+    "target": "利刃阵列弧光切割器",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Rewards/Player_Rewards/DT_ShipComponentRewardData.uexp",
+    "offset": 16064,
+    "source": "Adds two trailing cutting beams, but reduces maximum ammo.",
+    "target": "增加两束尾随切割光束，但降低最大弹药量。",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Rewards/Player_Rewards/DT_ShipComponentRewardData.uexp",
+    "offset": 16422,
+    "source": "Backlash Arc Cutter",
+    "target": "回击弧光切割器",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Rewards/Player_Rewards/DT_ShipComponentRewardData.uexp",
+    "offset": 16493,
+    "source": "Every blade reverses after its forward sweep, creating a second hit opportunity at reduced damage.",
+    "target": "每道刃束向前扫过后都会折返，以较低伤害获得第二次命中机会。",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Rewards/Player_Rewards/DT_ShipComponentRewardData.uexp",
+    "offset": 16891,
+    "source": "Vector Compression Field",
+    "target": "矢量压缩力场",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Rewards/Player_Rewards/DT_ShipComponentRewardData.uexp",
+    "offset": 16967,
+    "source": "Contraction arranges affected enemies into a Stunned firing line in front of the ship.",
+    "target": "收缩将受影响的敌人排列在舰船前方的射击线上，并使其眩晕。",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Rewards/Player_Rewards/DT_ShipComponentRewardData.uexp",
+    "offset": 17353,
+    "source": "Implosion Compression Field",
+    "target": "内爆压缩力场",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Rewards/Player_Rewards/DT_ShipComponentRewardData.uexp",
+    "offset": 17432,
+    "source": "Increases field damage and compresses enemies into a dangerously tight ring around the ship.",
+    "target": "提高力场伤害，并将敌人压缩至舰船周围危险的狭窄环带中。",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "offset": 9095,
+    "source": "Level",
+    "target": "等级",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "offset": 10231,
+    "source": "Rate",
+    "target": "速率",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "offset": 14210,
+    "source": "Rate",
+    "target": "速率",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "offset": 15109,
+    "source": "Range",
+    "target": "射程",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "offset": 18434,
+    "source": "Ammo",
+    "target": "弹药",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "offset": 18792,
+    "source": "Ammo",
+    "target": "弹药",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "offset": 20937,
+    "source": "Range",
+    "target": "射程",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "offset": 20994,
+    "source": "Range",
+    "target": "射程",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "offset": 23629,
+    "source": "Beams",
+    "target": "光束",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "offset": 23686,
+    "source": "Beams",
+    "target": "光束",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "offset": 23743,
+    "source": "Beams",
+    "target": "光束",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "offset": 23963,
+    "source": "Beams",
+    "target": "光束",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "offset": 24020,
+    "source": "Beams",
+    "target": "光束",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "offset": 24077,
+    "source": "Beams",
+    "target": "光束",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "offset": 41826,
+    "source": "Rate",
+    "target": "速率",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "offset": 50659,
+    "source": "Luck",
+    "target": "幸运",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "offset": 51435,
+    "source": "Luck",
+    "target": "幸运",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeStatGroups.uexp",
+    "offset": 3603,
+    "source": "Drone Bay Stats",
+    "target": "无人机舱属性",
+    "basis": "v19"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeStatGroups.uexp",
+    "offset": 4080,
+    "source": "Arc Cutter Stats",
+    "target": "弧光切割器属性",
+    "basis": "v19"
+  }
+]

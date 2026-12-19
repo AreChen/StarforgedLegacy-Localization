@@ -1,0 +1,4 @@
+interface:
+  display_name: "StarBornZH 汉化维护"
+  short_description: "定位漏译、缺失标题与字体问题，安全构建验证并安装中文补丁"
+  default_prompt: "使用 $starborn-localization 检查 StarBornZH 的汉化问题，保护文本身份和已验证字体，修复后分别报告构建、安装与实机验证状态。"

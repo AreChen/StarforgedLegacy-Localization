@@ -1,0 +1,134 @@
+[
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Progression/DT_Master_Progression_Data.uexp",
+    "source": "Defeat the first boss.",
+    "target": "击败第一个 Boss。",
+    "allCurrentOccurrences": true
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Ship_Select/DT_Ship_Display_Info.uexp",
+    "source": "Cruiser",
+    "target": "巡洋舰",
+    "allCurrentOccurrences": true
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Ship_Select/DT_Ship_Display_Info.uexp",
+    "source": "Battleship",
+    "target": "战列舰",
+    "allCurrentOccurrences": true
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "source": "Health",
+    "target": "船体值",
+    "allCurrentOccurrences": true
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "source": "Shields",
+    "target": "护盾",
+    "allCurrentOccurrences": true
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "source": "Shield Recharge Rate",
+    "target": "护盾充能速率",
+    "allCurrentOccurrences": true
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "source": "Shield Recharge Percentage",
+    "target": "护盾充能百分比",
+    "allCurrentOccurrences": true
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "source": "Cooldown",
+    "target": "冷却时间",
+    "allCurrentOccurrences": true
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "source": " (MAX)",
+    "target": " (最大)",
+    "allCurrentOccurrences": true
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "source": "Damage",
+    "target": "伤害",
+    "allCurrentOccurrences": true
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "source": "Crit Chance",
+    "target": "暴击几率",
+    "allCurrentOccurrences": true
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "source": "Charge Up Time",
+    "target": "充能时间",
+    "allCurrentOccurrences": true
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "source": "Fire Rate",
+    "target": "射速",
+    "allCurrentOccurrences": true
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "source": "Projectile Speed",
+    "target": "投射物速度",
+    "allCurrentOccurrences": true
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "source": "Rotation Speed",
+    "target": "转向速度",
+    "allCurrentOccurrences": true
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "source": "Duration",
+    "target": "持续时间",
+    "allCurrentOccurrences": true
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "source": "Improves the quality of rewards and lucky outcomes",
+    "target": "提高奖励和幸运结果的质量",
+    "allCurrentOccurrences": true
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "source": "Level",
+    "target": "等级",
+    "allCurrentOccurrences": true
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "source": "Range",
+    "target": "射程",
+    "allCurrentOccurrences": true
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+    "source": "Luck",
+    "target": "幸运",
+    "allCurrentOccurrences": true
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_ShipAINotifications.uexp",
+    "source": "Vanguard",
+    "target": "先锋",
+    "allCurrentOccurrences": true
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_ShipAINotifications.uexp",
+    "source": "Bounty - Rebel Cruiser",
+    "target": "悬赏 - 叛军巡洋舰",
+    "allCurrentOccurrences": true
+  }
+]

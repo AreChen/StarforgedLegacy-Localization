@@ -1,0 +1,8 @@
+[
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/Gameplay/Missions/Secondary/RegionScan/BP_ZoneControl_RegionScan.uexp",
+    "offset": 7536,
+    "source": "Planetary Scanner",
+    "target": "行星扫描仪"
+  }
+]

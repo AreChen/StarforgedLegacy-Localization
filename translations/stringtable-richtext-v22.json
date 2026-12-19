@@ -1,0 +1,16 @@
+[
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_Augments.uexp",
+    "key": "StasisFracture.Description",
+    "source": "When <img id=\"StatusSlow\"/> <StatusSlow>Slow</> is applied, {1} Chance to also apply <img id=\"StatusArmorBreach\"/> <StatusArmorBreach>Armor Breach</>, increasing damage by {2}.",
+    "target": "施加<img id=\"StatusSlow\"/> <StatusSlow>减速</>时，有 {1} 的概率同时施加<img id=\"StatusArmorBreach\"/> <StatusArmorBreach>破甲</>，使目标受到的伤害提高 {2}。",
+    "baseline_source": "<img id=\"StatusSlow\"/><StatusSlow></></><img id=\"StatusArmorBreach\"/><StatusArmorBreach>施加减速时，有 {1} 的几率同时施加破甲，使受到的伤害提高 {2}。"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_Augments.uexp",
+    "key": "StasisExplosion.Description",
+    "source": "On Hit, if the target is <img id=\"StatusSlow\"/> <StatusSlow>Slowed</>, {1} Chance to <img id=\"StatusStun\"/> <StatusStun>Stun</> all enemies in a {2} Damage Radius.",
+    "target": "命中处于<img id=\"StatusSlow\"/> <StatusSlow>减速</>状态的目标时，有 {1} 的概率使半径 {2} 范围内的所有敌人<img id=\"StatusStun\"/> <StatusStun>眩晕</>。",
+    "baseline_source": "<img id=\"StatusSlow\"/><StatusSlow></></><img id=\"StatusStun\"/><StatusStun>命中时，如果目标被减速，则有 {1} 的几率使 {2} 伤害半径内所有敌人眩晕。"
+  }
+]

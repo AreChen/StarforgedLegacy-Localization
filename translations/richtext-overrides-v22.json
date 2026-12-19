@@ -1,0 +1,6 @@
+{
+  "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_Augments.uexp": {
+    "StasisFracture.Description": "施加<img id=\"StatusSlow\"/> <StatusSlow>减速</>时，有 {1} 的概率同时施加<img id=\"StatusArmorBreach\"/> <StatusArmorBreach>破甲</>，使目标受到的伤害提高 {2}。",
+    "StasisExplosion.Description": "命中处于<img id=\"StatusSlow\"/> <StatusSlow>减速</>状态的目标时，有 {1} 的概率使半径 {2} 范围内的所有敌人<img id=\"StatusStun\"/> <StatusStun>眩晕</>。"
+  }
+}

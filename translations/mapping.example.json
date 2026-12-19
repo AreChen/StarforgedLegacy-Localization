@@ -1,0 +1,8 @@
+[
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_UIMenus.uexp",
+    "key": "SystemSelect.Difficulty.Normal",
+    "source": "NORMAL",
+    "target": "普通"
+  }
+]

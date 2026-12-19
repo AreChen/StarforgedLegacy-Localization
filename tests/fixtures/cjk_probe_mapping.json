@@ -1,0 +1,20 @@
+[
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_UIMenus.uexp",
+    "key": "SystemSelect.Difficulty.Normal",
+    "source": "NORMAL",
+    "target": "普通"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_UIMenus.uexp",
+    "key": "SystemSelect.Difficulty.Hard",
+    "source": "HARD",
+    "target": "困难模式"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_UIMenus.uexp",
+    "key": "SystemSelect.Text.Locked",
+    "source": "AVAILABLE IN EARLY ACCESS",
+    "target": "抢先体验可用"
+  }
+]

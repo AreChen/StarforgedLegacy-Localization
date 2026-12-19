@@ -1,0 +1,52 @@
+[
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_Augments.uexp",
+    "key": "ReloadRush.Name",
+    "target": "快速装填"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_EffectInfo.uexp",
+    "key": "Augment.Buff.AggressiveBurn.Name",
+    "target": "强袭燃烧"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_EffectInfo.uexp",
+    "key": "Augment.Buff.GlancingBlows.Name",
+    "target": "擦身而过"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_Augments.uexp",
+    "key": "Hull.Name",
+    "target": "船体加固"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_EffectInfo.uexp",
+    "key": "Skill.PerfectForm.Name",
+    "target": "完美姿态"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_EffectInfo.uexp",
+    "key": "Augment.Buff.PowerSurge.Name",
+    "target": "能量涌动"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_EffectInfo.uexp",
+    "key": "Augment.Buff.ReloadRush.Name",
+    "target": "快速装填"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_EffectInfo.uexp",
+    "key": "PowerUp.Tactical.ThrusterBoost.Name",
+    "target": "推进器加速"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_MapModifiers.uexp",
+    "key": "ThrusterBoost.Title",
+    "target": "推进器加速"
+  },
+  {
+    "asset": "Untitled_Space_Game/Content/SpaceGame/StringTables/ST_Notfications.uexp",
+    "key": "Notification.Mission.StationDefense.Name",
+    "target": "突击舰来袭！"
+  }
+]

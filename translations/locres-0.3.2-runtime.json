@@ -1,0 +1,44 @@
+[
+  {
+    "file": "Engine/Content/Localization/Engine/en/Engine.locres",
+    "namespace": "RewardAcquisition",
+    "key": "EquippedToWeaponSlot",
+    "source": "Equipped to Weapon Slot {0}",
+    "target": "已装备至武器槽位 {0}"
+  },
+  {
+    "file": "Engine/Content/Localization/Engine/en/Engine.locres",
+    "namespace": "RewardAcquisition",
+    "key": "EquippedToWeaponLoadout",
+    "source": "Equipped to Weapon Loadout",
+    "target": "已装备至武器装配"
+  },
+  {
+    "file": "Engine/Content/Localization/Engine/en/Engine.locres",
+    "namespace": "RewardAcquisition",
+    "key": "AppliedToComponent",
+    "source": "Applied to {0}",
+    "target": "已应用于 {0}"
+  },
+  {
+    "file": "Engine/Content/Localization/Engine/en/Engine.locres",
+    "namespace": "RewardAcquisition",
+    "key": "WeaponEquipped",
+    "source": "WEAPON EQUIPPED",
+    "target": "武器已装备"
+  },
+  {
+    "file": "Engine/Content/Localization/Engine/en/Engine.locres",
+    "namespace": "RewardAcquisition",
+    "key": "EnhancementApplied",
+    "source": "SHIP UPGRADE APPLIED",
+    "target": "舰船升级已应用"
+  },
+  {
+    "file": "Engine/Content/Localization/Engine/en/Engine.locres",
+    "namespace": "RewardAcquisition",
+    "key": "AugmentEquipped",
+    "source": "AUGMENT EQUIPPED",
+    "target": "增强件已装备"
+  }
+]

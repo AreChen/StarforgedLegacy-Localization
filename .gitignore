@@ -1,0 +1,77 @@
+work/
+artifacts/
+reports/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+/build/
+/dist/
+
+# Local secrets, logs, and crash artifacts
+.env
+.env.*
+!.env.example
+*.log
+*.dmp
+*.mdmp
+*.stackdump
+*.bak
+*.tmp
+*.tmp.*
+
+# Cooked or generated Unreal containers
+*.pak
+*.utoc
+*.ucas
+*.uasset
+*.uexp
+*.ubulk
+*.uptnl
+scriptobjects.bin
+*.locres
+*.locmeta
+*.ufont
+
+# Original fonts, binaries and debugger databases are local inputs, not source
+*.ttf
+*.otf
+*.ttc
+*.woff
+*.woff2
+*.exe
+*.dll
+*.pdb
+*.i64
+*.id0
+*.id1
+*.id2
+*.nam
+
+# Generated release archives, save data, backups and raw captures
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tgz
+*.sav
+/Saved/
+/backups/
+/captures/
+/downloads/
+codex-clipboard-*.png
+Thumbs.db
+.DS_Store
+
+# Keep reviewed .agents skills, docs, JSON/TSV mappings and source tests tracked.
+
+# Local editor files
+.idea/
+.vscode/
