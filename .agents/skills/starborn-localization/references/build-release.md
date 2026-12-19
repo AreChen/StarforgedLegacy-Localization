@@ -5,7 +5,16 @@ retoc/repak paths; don't install duplicate tools. Resolve `--retoc` explicitly o
 set `STARFORGED_RETOC`. All paths/counts labelled v23 are a snapshot, not a generic
 one-command build from a fresh clone. Extracted copyrighted inputs are not in Git.
 
-## Current 0.5.0@3459 / v25 → v26
+## Public maintenance workflow
+
+Use [maintain.py](../../../../docs/maintain.md) and the [release checklist](../../../../docs/release.md).
+The active source is `translations/current`. The standalone build checks the local
+originals, takes DroidSansFallback from the current PAK, and checks the packed
+skill widget against a reviewed import/name digest and its own pre-patch bytes.
+Each invocation creates an isolated workspace. Only the historical commands below
+depend on prior extracted releases.
+
+## Historical 0.5.0@3459 / v25 → v26 migration
 
 Use the exact Steam build, verified tools, normal Python (assertions enabled) and
 fresh output paths. Check the game path in `release_v24.GAME`. The v24 prepare

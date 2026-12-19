@@ -19,15 +19,16 @@ an ordered recipe to run indiscriminately.
 
 ## Quick Commands
 
-Run in the repository root. Python tests need no game files. Asset validation
-commands require the locally extracted/staged inputs under `work/`.
+Run in the repository root. Start with [maintainer setup](docs/maintain.md)
+and the [release checklist](docs/release.md). CI runs the first two checks
+without game inputs. The two local commands require a Steam installation.
 
 ```powershell
 $env:PYTHONIOENCODING = 'utf-8'
+rtk proxy python scripts/maintain.py check
 rtk proxy python -m pytest -q
-rtk proxy python scripts/verify_legacy_candidate.py work/v26-candidate --expected-assets 765
-rtk proxy python scripts/audit_stringtable_refs.py work/v26-roundtrip --table-root work/v26-roundtrip --report work/v26-stringtable-audit.json
-rtk proxy python scripts/release_v26.py verify
+rtk proxy python scripts/maintain.py diff --game $game
+rtk proxy python scripts/maintain.py build --game $game
 rtk proxy git diff --check
 ```
 
@@ -73,9 +74,10 @@ packages read-only against the matching manifest before rebuilding.
 
 ## Current Baseline and Known Regressions
 
-- Current release is **0.5.0@3459 v26**. Use the [build checklist](.agents/skills/starborn-localization/references/build-release.md).
-  v25 inventories unpacked assets and migrates translations. Keep its mappings,
-  reports and packed roundtrip for v26. A fresh clone supports source tests only.
+- Current release is **0.5.0@3459 v26**. Edit `target` in `translations/current/*.jsonl`.
+  The public build uses the current game, catalog and verified font from its PAK.
+  The historical v25/v26 migration scripts require old local inputs. Do not use
+  those commands for a fresh clone or regenerate over the curated catalog.
 - [v25 migration](docs/2026-12-20_localization-Starforged-Legacy-0.5.0-report.md)
   found 17 tables with 4,161 original entries. Inventory and audit must agree on
   package paths including DataTables/Codex/ST_Codex_Enemies. Recheck the original
@@ -159,7 +161,7 @@ packages read-only against the matching manifest before rebuilding.
 
 ## References
 
-- [README](README.md): project entry, output names and history.
+- [README](README.md): installation and maintenance entry points.
 - [Scope](docs/scope.md): authorized local modifications.
 - [v19/v20 report](docs/2026-09-06_translation-v20.md): fonts, source CRC and coverage.
 - [v21 report](docs/2026-09-06_upgrade-title-v21.md): missing title, reference audit and release.

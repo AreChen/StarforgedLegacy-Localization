@@ -1,0 +1,2099 @@
+{
+  "build": "0.5.0@3459",
+  "originals": {
+    "global.utoc": "9AE883288677280858622FEFBF7FCF0E8F91FA2458A0F2D4D529321C95747BF9",
+    "global.ucas": "87BA08567B19D06C8642CCF2289C1E9585A59667BD8F26507D01A9ED8CAC9789",
+    "Untitled_Space_Game-Windows.utoc": "3DB85981E29A4725A1046C4C3888771E8F129129299168D4610DD9427C75E244",
+    "Untitled_Space_Game-Windows.ucas": "58FA9DEE35F84F92F1FD76E9EEF683608091F578E6C9370B2C214EBDE042289C",
+    "Untitled_Space_Game-Windows.pak": "18AC174EAE9ED046B108582D94D3C002E3C1AD425814341CBC50C9BBC1C69B58"
+  },
+  "exe": "FF7E552A23B45D1F778DAFA06CBF7049B9DAB54DDE78B8F90E3F1B8EE46727C2",
+  "font": "4272F53593FC9AD959A9B072EE993B063D72779DFA56CB320C5D649F27B2ABF0",
+  "faces": [
+    "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Fonts/Rajdhani/Rajdhani-Bold.ufont",
+    "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Fonts/Rajdhani/Rajdhani-Light.ufont",
+    "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Fonts/Rajdhani/Rajdhani-Medium.ufont",
+    "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Fonts/Rajdhani/Rajdhani-Regular.ufont",
+    "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Fonts/Rajdhani/Rajdhani-SemiBold.ufont",
+    "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Fonts/forgotten_futurist_bd.ufont",
+    "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Fonts/forgotten_futurist_bd_it.ufont",
+    "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Fonts/forgotten_futurist_rg.ufont",
+    "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Fonts/forgotten_futurist_rg_it.ufont"
+  ],
+  "identityHashes": {
+    "raw": "98fc3987041ed82d29c05b4cfb1caa36683b8a45d81ab8cb003a79cdd3b1d528",
+    "stringtable": "407b30dc0e1cc4113066dc64f0e85e4ff8e70586b8b725ada7b78a04b71bcf84",
+    "locres": "656aef02f66c9157120dc165cbbdda119c8f84db6094361f2ec73d2737ebc5eb"
+  },
+  "rawReview": {
+    "missingAssets": [],
+    "missingSources": [
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/GameplayTags/DT_GameplayTags_Progression_Unlocks.uexp",
+        "source": "EA final unlock: Pulsar / Battering Ram - Kill 500 enemies by ramming enemies."
+      },
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Progression/DT_Master_Progression_Data.uexp",
+        "source": "Kill 150 Slowed enemies."
+      },
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Progression/DT_Master_Progression_Data.uexp",
+        "source": "Kill 600 Slowed enemies."
+      },
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Progression/DT_Master_Progression_Data.uexp",
+        "source": "Apply Armor Breach to 1,500 enemies."
+      },
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Progression/DT_Master_Progression_Data.uexp",
+        "source": "Kill 500 Armor Breached enemies."
+      },
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Progression/DT_Master_Progression_Data.uexp",
+        "source": "Complete 3 runs."
+      },
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Progression/DT_Unlock_Progression_Data.uexp",
+        "source": "Kill 150 Slowed enemies."
+      },
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Progression/DT_Unlock_Progression_Data.uexp",
+        "source": "Kill 600 Slowed enemies."
+      },
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Progression/DT_Unlock_Progression_Data.uexp",
+        "source": "Apply Armor Breach to 1,500 enemies."
+      },
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Progression/DT_Unlock_Progression_Data.uexp",
+        "source": "Kill 500 Armor Breached enemies."
+      },
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Progression/DT_Unlock_Progression_Data.uexp",
+        "source": "Complete 3 runs."
+      }
+    ],
+    "ambiguousOccurrences": [],
+    "mappedAssets": 748
+  },
+  "locresReview": {
+    "nativeMissing": [],
+    "droppedIdentityCollisions": [],
+    "unknown": [
+      {
+        "namespace": "",
+        "key": "03B9FF90476C8F073C1EB3B3E35BA162",
+        "source": "v{Version}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+            "offset": 9642,
+            "kind": "textconst"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "066F35C5473ADD5FA12356B689C95F9C",
+        "source": "Noise Min/Max: Off",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Misc/ChaosDestruction/FS_ExplosionField.uexp",
+            "offset": 6413,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "0709EDCD45E681137F2A26B71A3A919F",
+        "source": "Xbox",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Settings/WBP_General_Settings_Panel.uexp",
+            "offset": 1405,
+            "kind": "property"
+          },
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Settings/WBP_General_Settings_Panel.uexp",
+            "offset": 1664,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "073A238F41F63D09886B998E8CDD2D6F",
+        "source": "TikTok",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+            "offset": 20867,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "08F5739F49AD400771FB33A4B3B1C21B",
+        "source": "{Speed} {Accel}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Characters/Base/BP_Space_PlayerCharacter_Base.uexp",
+            "offset": 110703,
+            "kind": "textconst"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "09DE75EC49B2542669950AAE83A7275A",
+        "source": "Survive Impossible. Converted old point budget 1.60 + 0.80/map to direct enemies/sec; map 10 target is 5.5/sec, below spawner MaxSingleSpawnRate 8.",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/WaveData/DT_EnemySpawnPressureProfiles.uexp",
+            "offset": 3661,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "0ACEDBCE4981F88A13CC46B3EEF92A60",
+        "source": "Alien boss missions (Kill_AlienBoss, Kill_AlienMiniBoss), Tier II. Alien_Primary_BossSupport_Hard with group points and single-spawn rates halved; caps overridden to 20 regular / 5 special / 0 mini-boss so wave mini-bosses never spawn during the boss fight (mirrors Boss_Carrier_CWM). Brent, November 16 2026 playtest.",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/WaveData/DT_EnemySpawnPressureProfiles.uexp",
+            "offset": 25372,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "0C7337DC40F1CFD6E5D092B8D8FBAB18",
+        "source": "Start Spawner",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnemyToolScene.uexp",
+            "offset": 3699,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "0D10FC5046717470AEA7DCA43F5A254A",
+        "source": "Group Budget",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnemyToolScene.uexp",
+            "offset": 1893,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "10D3456240188A601B5A9F85CA8B94BD",
+        "source": "{Old} | {New}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Skill_Tree/Skill_Node_Entry/WBP_Skill_Node_Entry.uexp",
+            "offset": 14354,
+            "kind": "textconst"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "1236153F40428DF731C445BC78611546",
+        "source": "Testing City",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/Gameplay/MapModifiers/DT_MapModifiers_Environmental.uexp",
+            "offset": 1917,
+            "kind": "property"
+          },
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/Gameplay/MapModifiers/DT_Master_MapModifiers.uexp",
+            "offset": 2288,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "1309A45344186EE41A6B2B874D6609C1",
+        "source": "LIVE  //  0 / 2000  //  OVERWRITTEN 0",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Debug/WBP_DevCombatLog.uexp",
+            "offset": 8144,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "161C4E54458B834C5B8242AE2F5087D0",
+        "source": "Destroy Impossible. Same pressure as Escort using Alien regular-pool average cost.",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/WaveData/DT_EnemySpawnPressureProfiles.uexp",
+            "offset": 8920,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "187BF80B4FBC44249BF8E8AEF4973AC5",
+        "source": "https://store.steampowered.com/app/3353390/Starforged_Legacy/?utm_source=Demo&utm_campaign={Location}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Wishlist/WBP_Wishlist_CTA.uexp",
+            "offset": 2932,
+            "kind": "textconst"
+          },
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Wishlist/WBP_Wishlist_CTA.uexp",
+            "offset": 3754,
+            "kind": "textconst"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "1B8401514BFD3A18726DEEA482041305",
+        "source": "Spawner Preset",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnemyToolScene.uexp",
+            "offset": 3273,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "20C1F5B04D1FF8BFF513288FFD4D9965",
+        "source": "{System}  |  {Tier}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Difficulty_Select/WBP_UI_DifficultySelect.uexp",
+            "offset": 54687,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "22B201294549C3A0547DC4A4F8397511",
+        "source": "{1}\r\n{New}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Debug/WBP_AttributeSetDisplay.uexp",
+            "offset": 9365,
+            "kind": "textconst"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "230A88C249CC358E9673D2A037537FB6",
+        "source": "LOCTABLE(\"/Game/SpaceGame/StringTables/ST_Coop.ST_Coop\", \"Coop.Downed.Hint\")",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Coop/WBP_Coop_Spectate.uexp",
+            "offset": 152,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "27B355A2479EFF2B2499A08045827632",
+        "source": "Show every damage callback with exact timing, tags, actors, and values.",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Debug/WBP_DevCombatLog.uexp",
+            "offset": 5433,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "2C027F274E8EA49D14CB358AC08B5C74",
+        "source": "TikTok",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+            "offset": 18450,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "2E88BB894C4E1727227E2EB8D72A7717",
+        "source": "Nvidia Reflex",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Settings/WBP_Graphic_Settings.uexp",
+            "offset": 3930,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "2E9FAB914E0BD00D6E9EE5B4EF5E418E",
+        "source": "<DNG>",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/BP_Global_Data.uexp",
+            "offset": 1332,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "2FC2628441B36E6AF844DBA20265E680",
+        "source": "Event Description goes here. This is going to be super cool. Blah blah laddy dahhhhhh. Doopity do. La da da.",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/NarrativeEvents/WBP_NarrativeEvent.uexp",
+            "offset": 9016,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "30E9DDF44DCC9484BE377CAF5F2B3F8B",
+        "source": "Instagram",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+            "offset": 18313,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "32658DAF46F6C72C271CBD8E16DF4259",
+        "source": "Boss support Hard. Converted old point budget 0.625 + 0.1875/map using Pirate Hard regular-pool average cost.",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/WaveData/DT_EnemySpawnPressureProfiles.uexp",
+            "offset": 4857,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "34C5889F44F8BA6951BFAD9FBEDCF3F1",
+        "source": "Mission Description - This is a long description showing how long it can be.",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Notification/WBP_Notification_ALIEntry.uexp",
+            "offset": 443,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "3520524F42C3DF34EBE947B66EF13D6F",
+        "source": "Ignore enemy caps",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnemyToolScene.uexp",
+            "offset": 1997,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "3A518E344921C917EFE9BFAEC45F4359",
+        "source": "PlayStation5",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/CommonUI/BP_Space_ControllerData_PC_Gamepad_PlayStation5.uexp",
+            "offset": 292,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "3BD3AD5D4A303926B42346877DA0563A",
+        "source": "PlayStation",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Settings/WBP_General_Settings_Panel.uexp",
+            "offset": 1461,
+            "kind": "property"
+          },
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Settings/WBP_General_Settings_Panel.uexp",
+            "offset": 1720,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "3CEE267F4A13F7939C83B59396043C43",
+        "source": "{Stacks}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/BuffBar/WBP_BuffWidget_Base.uexp",
+            "offset": 4208,
+            "kind": "textconst"
+          },
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/BuffBar/WBP_ReprisalWing_BuffWidget.uexp",
+            "offset": 4208,
+            "kind": "textconst"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "3F71B04B438FFC51A1FD288910DCC248",
+        "source": "Alien boss missions (Kill_AlienBoss, Kill_AlienMiniBoss), Tier III. Alien_Primary_BossSupport_Impossible with group points and single-spawn rates halved; caps overridden to 20 regular / 5 special / 0 mini-boss so wave mini-bosses never spawn during the boss fight (mirrors Boss_Carrier_CWM). Brent, November 16 2026 playtest.",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/WaveData/DT_EnemySpawnPressureProfiles.uexp",
+            "offset": 26164,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "4003DF7E4BCC52855FB6BC8E5DE8E84F",
+        "source": "Manual wave tables",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnemyToolScene.uexp",
+            "offset": 2531,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "40E9C9E44A9225F3978D90A75F38A1CA",
+        "source": "{Health} / {MaxHealth}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Generic_Widgets/WBP_Nameplate.uexp",
+            "offset": 11246,
+            "kind": "textconst"
+          },
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Generic_Widgets/WBP_Nameplate.uexp",
+            "offset": 16987,
+            "kind": "textconst"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "41EC6655457C3D35608A649B7E19069C",
+        "source": "Enhancement Tool requires the investment enhancement system.",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnhancementToolScene.uexp",
+            "offset": 2408,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "4253DFBD418DF84AB252F2BE37AE0870",
+        "source": "{Value} {Label}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+            "offset": 39617,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "45178BCD43CA98649B04268534549749",
+        "source": "Survive Hard. Converted old point budget 0.60 + 0.40/map to direct enemies/sec; exact map 1 and map 10 using Alien regular-pool average cost.",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/WaveData/DT_EnemySpawnPressureProfiles.uexp",
+            "offset": 3004,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "4518ED5048D9870A5D74EB8D95FB3E8A",
+        "source": "LOCAL PLAYER  //  DEBUG STREAM",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Debug/WBP_DevCombatLog.uexp",
+            "offset": 7321,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "4E6A11B049A31F4E31BCCDBF726BF9B2",
+        "source": "Kill Hard. Converted old point budget 1.25 + 0.375/map to direct enemies/sec; exact map 1 and map 10 using Alien regular-pool average cost.",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/WaveData/DT_EnemySpawnPressureProfiles.uexp",
+            "offset": 1091,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "4F8373B447D5C818F33B73871C77289B",
+        "source": "Instagram",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+            "offset": 20596,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "5002CB7D42302BB0BC8969B23326391E",
+        "source": "Radial Mag:",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Misc/ChaosDestruction/FS_MasterField_Starforged.uexp",
+            "offset": 87476,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "527DE8A04CE43FD7C9BDB9B1CD2787D1",
+        "source": "Ctrl +",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/PlayerReport/WBP_PlayerReport.uexp",
+            "offset": 4031,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "58E4366546DD76CAC791638B50977C83",
+        "source": "Saved Seed: {SavedSeed}\r\nGame Instance: {GameSeed}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/Map_Select/BP_Space_HexGrid.uexp",
+            "offset": 11500,
+            "kind": "textconst"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "5923584141C1A293568B6981D22DB6A2",
+        "source": "{Stacks}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Weapon_Bar/Tooltip/WBP_Weapon_BuffWidget.uexp",
+            "offset": 5852,
+            "kind": "textconst"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "59310C9243A8C679D82D909B9EAB17D5",
+        "source": "Escort Normal. Converted old point budget 1.25 + 0.50/map. Legacy per-spawn wave scaling 0.10 is intentionally not carried into the direct-rate model.",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/WaveData/DT_EnemySpawnPressureProfiles.uexp",
+            "offset": 6022,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "597387CC4E4639562A6AD188F3F1392D",
+        "source": "{Tag}: {Cost}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Skill_Tree/Skill_Node_Entry/WBP_Skill_Node_Entry.uexp",
+            "offset": 13785,
+            "kind": "textconst"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "5A478ADD4493DE6FB801E6B4ABA70A49",
+        "source": "{Category} [{level} / {max}]",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Skill_Tree/Skill_Node_Tooltip/WBP_Skill_Node_Tooltip.uexp",
+            "offset": 4030,
+            "kind": "textconst"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "5FD63D4D4324095809DF64BEEB393688",
+        "source": "{Type}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Enhancements/WBP_Enhancement_Tooltip_Choice.uexp",
+            "offset": 8539,
+            "kind": "property"
+          },
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Shop/WBP_Enhancement_Tooltip_Shop.uexp",
+            "offset": 7388,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "618D19134FBFF1B5210C65933384EB4D",
+        "source": "Windows",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/CommonUI/BP_Space_ControllerData_PC_Keyboard.uexp",
+            "offset": 228,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "61D1AB9E4C7F7B039753D8A767A86F7B",
+        "source": "{Name}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Missions/DT_RewardDisplayInfo.uexp",
+            "offset": 923,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "61DAA1C547DB230DB2631C8D87F7AE9C",
+        "source": "Kill Normal. Converted old point budget 1.25 + 0.50/map to direct enemies/sec; exact map 1 and map 10 using Alien regular-pool average cost.",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/WaveData/DT_EnemySpawnPressureProfiles.uexp",
+            "offset": 482,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "61FB1F9C439965D5CF2039A467125411",
+        "source": "Noise Min/Max:           /",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Misc/ChaosDestruction/FS_MasterField_Starforged.uexp",
+            "offset": 87136,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "634AC370441E931CA5C3839021BEEB9A",
+        "source": "+{Value}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Difficulty_Select/RunSetup/WBP_SectorInstabilityTile.uexp",
+            "offset": 7596,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "648C4DA1479A67C66F3E4EBD85CD7C7E",
+        "source": "Enhancement Tool can only apply on the authoritative player.",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnhancementToolScene.uexp",
+            "offset": 2520,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "690EF352426E5B216FE513854AB8DA1D",
+        "source": "Regular: 0   Special: 0   MiniBoss: 0",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnemyToolScene.uexp",
+            "offset": 4019,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "6C3F8F98486BC3EBC07732AE65E5F714",
+        "source": "{Current} / {Max}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Skill_Tree/Skill_Node_Entry/WBP_Skill_Node_Entry.uexp",
+            "offset": 23414,
+            "kind": "textconst"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "6D55550E4E9751D626E389A960A32011",
+        "source": "{Tier}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Enhancements/WBP_EnhancementIcon_Entry.uexp",
+            "offset": 279,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "6EC307644EE0E65E7217D2991B285092",
+        "source": "Destroy Hard. Same pressure as Escort using Alien regular-pool average cost.",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/WaveData/DT_EnemySpawnPressureProfiles.uexp",
+            "offset": 8375,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "70BECF024E3F1BC1562A69AE915420B2",
+        "source": "{Health} / {MaxHealth}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Generic_Widgets/WBP_Nameplate_Mining.uexp",
+            "offset": 2496,
+            "kind": "textconst"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "73C748C4409D509F0CC7E59791AC8912",
+        "source": "+{Percent}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Difficulty_Select/WBP_UI_DifficultySelect.uexp",
+            "offset": 13072,
+            "kind": "textconst"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "7A7D353F4ACC59D9ABA8EA85F22E3007",
+        "source": "Windows",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/CommonUI/BP_Space_ControllerData_PC_Gamepad.uexp",
+            "offset": 229,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "7BEA8D4144AF962DCF3DC29F40C24D47",
+        "source": "{Stacks}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/BuffBar/WBP_BuffWidget_Base.uexp",
+            "offset": 2351,
+            "kind": "textconst"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "7DF05D314A2F86164E17C28F026524B4",
+        "source": "{Stacks}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Weapon_Bar/Tooltip/WBP_Weapon_BuffWidget.uexp",
+            "offset": 3588,
+            "kind": "textconst"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "802A6D39489AEBD1A4FEA8B0F2538330",
+        "source": "Using \"On Tick\"",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Misc/ChaosDestruction/FS_ExplosionField.uexp",
+            "offset": 6291,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "85321C194E446CC2ED2EE69C38275C75",
+        "source": "Screen_Relative",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Misc/Blueprint_Enums/BP_Enum_MovementMode.uexp",
+            "offset": 141,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "858A49B54C928B8E0314F39DD68D1FEA",
+        "source": "Augment: Testing really long word test",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Debug/WBP_AttributeSetDisplay.uexp",
+            "offset": 10302,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "866172C54294936674D3158ABC011661",
+        "source": "YouTube",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Pause_Menu/WBP_Pause_Menu.uexp",
+            "offset": 12619,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "8703CBE34C0A6E27C882D99957B4E740",
+        "source": "Directional Mag:",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Misc/ChaosDestruction/FS_ExplosionField.uexp",
+            "offset": 49872,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "88180BB94CDC2993482F2F8B3FEF99A2",
+        "source": "Alien boss missions (Kill_AlienBoss, Kill_AlienMiniBoss), Tier I. Alien_Primary_BossSupport_Normal with group points and single-spawn rates halved; caps overridden to 20 regular / 5 special / 0 mini-boss so wave mini-bosses never spawn during the boss fight (mirrors Boss_Carrier_CWM). Brent, November 16 2026 playtest.",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/WaveData/DT_EnemySpawnPressureProfiles.uexp",
+            "offset": 24579,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "8C1FD9C84216EF2DEBBEB6B81E39508B",
+        "source": "Mission Description - This is a long description. How long can it be and still.",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Notification/WBP_Notification_MissionCompletionEntry.uexp",
+            "offset": 361,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "8D13FB1F4B9C1B557A4A3C9053C11342",
+        "source": "Test 2",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Settings/WBP_Settings_Rotator_Entry.uexp",
+            "offset": 521,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "90C5A9BA4C7BF5DAC586AD8A8F518C84",
+        "source": "Enemy.Tag",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnemyEntry.uexp",
+            "offset": 350,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "90EB3E5A4D7F148D1002568D3B5DDF20",
+        "source": "Spawner: none",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnemyToolScene.uexp",
+            "offset": 4312,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "918C6B194EAAE7D0CDCA03851F65571B",
+        "source": "{Mode} | {System} | {Tier}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Difficulty_Select/WBP_UI_DifficultySelect.uexp",
+            "offset": 15148,
+            "kind": "textconst"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "91FBE19D4AD3E3CE889A53B883827329",
+        "source": "{Tier} {Value}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnhancementToolScene.uexp",
+            "offset": 3761,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "9816D5934D8C389DD7042E80775CD079",
+        "source": "{Value} {Label}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+            "offset": 24901,
+            "kind": "property"
+          },
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+            "offset": 66464,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "994222E747F3D1E06EE8A39EA210C68B",
+        "source": "Outcome Result Text goes here!",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/NarrativeEvents/WBP_NarrativeOutcome.uexp",
+            "offset": 5422,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "9D3C1F0940676D76DBB94E8318318CFB",
+        "source": "X (Twitter)",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+            "offset": 18593,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "9D68FDD64EA7A863EEFA7ABEEC1C1626",
+        "source": "Dual Sense",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/CommonUI/BP_Space_ControllerData_PC_Gamepad_PlayStation5.uexp",
+            "offset": 168,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "A1E177D344D2578A507503AAB663E357",
+        "source": "Torque Mult:",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Misc/ChaosDestruction/FS_ExplosionField.uexp",
+            "offset": 51039,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "A82A5D834218EE589A1E0C901320B6D7",
+        "source": "BUG-892 (Nov 4, 2026): Tier III row built from the Hard row with the same step as the other boss support rows: points doubled, shorter delays, single spawn rate x1.5.",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/WaveData/DT_EnemySpawnPressureProfiles.uexp",
+            "offset": 23939,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "AA93D34545E0F9CDD228A29A4EA13BA5",
+        "source": "Torque Mult:",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Misc/ChaosDestruction/FS_MasterField_Starforged.uexp",
+            "offset": 87906,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "AAF4BCE04E170E6068BAD8A04F896CBE",
+        "source": "Discord",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+            "offset": 20508,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "AD1D950A499318FAEBBB5FA3ADC887A5",
+        "source": "PlayerPredictedLocation",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Misc/Environmental/E_DangerSpawnType.uexp",
+            "offset": 140,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "ADD40E154484C46D8FAA94AE4E165B03",
+        "source": "<UPG>",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/BP_Global_Data.uexp",
+            "offset": 1275,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "B1BAA6EB43B727A5A81DCB9D8D1085CD",
+        "source": "Reddit",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+            "offset": 20734,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "B8E392FE44116FE09F793786AA2F9BB8",
+        "source": "Noise Min/Max: Off",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Misc/ChaosDestruction/FS_MasterField_Starforged.uexp",
+            "offset": 7583,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "B99796A14A957B3BD1C7949A205318CC",
+        "source": "Ship_Turning",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Misc/Blueprint_Enums/BP_Enum_MovementMode.uexp",
+            "offset": 216,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "B9A1A79448488E31C234A38C7A9AE645",
+        "source": "v{version}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Pause_Menu/WBP_Pause_Menu.uexp",
+            "offset": 7153,
+            "kind": "textconst"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "BD237159454CB26EFB455FBECDD433F5",
+        "source": "YouTube",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+            "offset": 21253,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "BE77A4174C317CBEC7E59090C7BAA452",
+        "source": "{Tier} {Minimum}-{Maximum}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnhancementToolScene.uexp",
+            "offset": 3683,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "C521A18543C0DCA8B6562A8038AF17B7",
+        "source": "LOCTABLE(\"/Game/SpaceGame/StringTables/ST_Coop.ST_Coop\", \"Coop.Downed.Title\")",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Coop/WBP_Coop_Spectate.uexp",
+            "offset": 652,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "C6168F42471479F089805EAA92199574",
+        "source": "Survive Normal. Converted old point budget 0.30 + 0.35/map to direct enemies/sec; exact map 1 and map 10 using Alien regular-pool average cost.",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/WaveData/DT_EnemySpawnPressureProfiles.uexp",
+            "offset": 2345,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "C83464314D006847609B8C9EFF0A4BCE",
+        "source": "Reddit",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+            "offset": 18383,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "CABA3EDD43FA3A34F09606920F5C3713",
+        "source": "Mission Description - This is a long description. How long can it be and still.",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Notification/WBP_Notification_PowerUpEntry.uexp",
+            "offset": 360,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "CAD4E0F94D398345D45B3092CD4536E6",
+        "source": "Directional Mag:",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Misc/ChaosDestruction/FS_MasterField_Starforged.uexp",
+            "offset": 86739,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "CB458495466E28DDF8C244927B6A9562",
+        "source": "YouTube",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+            "offset": 18665,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "CCB873754962690E550738AC95676CBE",
+        "source": "Escort Hard. Converted old point budget 1.25 + 0.375/map using Alien regular-pool average cost.",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/WaveData/DT_EnemySpawnPressureProfiles.uexp",
+            "offset": 6641,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "D710874C427F26D9CD1FBA89A1405930",
+        "source": "Kill Impossible. Converted old point budget 1.50 + 0.50/map to direct enemies/sec; exact map 1 and map 10 using Alien regular-pool average cost.",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/WaveData/DT_EnemySpawnPressureProfiles.uexp",
+            "offset": 1699,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "D7618C53499C5909DDCD6FADC4981A20",
+        "source": "{Health}%",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Generic_Widgets/WBP_ProgressBar.uexp",
+            "offset": 2499,
+            "kind": "textconst"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "D8EAF57D4A671B0903561480C0643C55",
+        "source": "v0.1.0 (Build #XXXX)",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+            "offset": 18742,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "D9D84A10401F220F3B567195A3921FD3",
+        "source": "Ship_Forward",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Misc/Blueprint_Enums/BP_Enum_MovementMode.uexp",
+            "offset": 69,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "DA269FBE4C47B8C00FF17F9FE1508651",
+        "source": "Discord",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Pause_Menu/WBP_Pause_Menu.uexp",
+            "offset": 12251,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "DAF54DB94BEF63B1A7151590E4D8C012",
+        "source": "Spawn Wave",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnemyToolScene.uexp",
+            "offset": 3381,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "DB6DDFAE45C89474E87E7C81D9474A85",
+        "source": "Escort Impossible. Converted old point budget 1.50 + 0.50/map using Alien regular-pool average cost.",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/WaveData/DT_EnemySpawnPressureProfiles.uexp",
+            "offset": 7205,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "DDF031234F21925941EE8E9A3889F690",
+        "source": "LOCTABLE(\"/Game/SpaceGame/StringTables/ST_Coop.ST_Coop\", \"Coop.Downed.SwitchView\")",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Coop/WBP_Coop_Spectate.uexp",
+            "offset": 467,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "DE377A1E4505C759849098A19C40833D",
+        "source": "{Total} / {Maximum}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Difficulty_Select/WBP_UI_DifficultySelect.uexp",
+            "offset": 54616,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "DE662D584C34B82FA027CCB995019E15",
+        "source": "Destroy Normal. Same pressure as Escort. Legacy per-spawn wave scaling 0.10 is intentionally not carried into the direct-rate model.",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/WaveData/DT_EnemySpawnPressureProfiles.uexp",
+            "offset": 7774,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "DEB26B234D86E2B5CA6BD58CCA65E681",
+        "source": "{Name} [{Asset}]",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnhancementToolScene.uexp",
+            "offset": 3407,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "E3C41D6845647818CFAC3BA033D2BD5D",
+        "source": "Using \"On Tick\"",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Misc/ChaosDestruction/FS_MasterField_Starforged.uexp",
+            "offset": 7461,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "E71994CC4E583CBF00A2029D533D6B62",
+        "source": "Radial Mag:",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Misc/ChaosDestruction/FS_ExplosionField.uexp",
+            "offset": 50609,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "E904749F488CFDCED8CF0DA9064C530E",
+        "source": "LOCTABLE(\"/Game/SpaceGame/StringTables/ST_NUE.ST_NUE\", \"Help.ProfileUnavailable\")",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Tutorial/WBP_UI_NUEHelp.uexp",
+            "offset": 770,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "E939F4F249D52E44A4A4B1821C19768C",
+        "source": "Noise Min/Max:           /",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Misc/ChaosDestruction/FS_ExplosionField.uexp",
+            "offset": 50269,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "EDB4A775488090E16561AAB73408EAAC",
+        "source": "{1}\r\n{New}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Debug/WBP_AttributeSetDisplay.uexp",
+            "offset": 6995,
+            "kind": "textconst"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "F130BC834537AF930B1CCDAB45860F6F",
+        "source": "{Stacks}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/BuffBar/WBP_ReprisalWing_BuffWidget.uexp",
+            "offset": 2351,
+            "kind": "textconst"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "F1985D8C4D9533C71C5064A744D4683C",
+        "source": "Test Rarity",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Debug/WBP_UI_Debug_Menu.uexp",
+            "offset": 9069,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "F1A9C05E4AD48C8010F2DB9C7FA0EFEC",
+        "source": "Stop Spawner",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Dev/WBP_DevEnemyToolScene.uexp",
+            "offset": 3807,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "F45CEB2647241B0B33288BA8632CD8B1",
+        "source": "Bluesky",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+            "offset": 17427,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "F4BD23BF453C287956C37E9E651C8568",
+        "source": "Boss support Impossible. Converted old point budget 0.75 + 0.25/map using Pirate Impossible regular-pool average cost.",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/WaveData/DT_EnemySpawnPressureProfiles.uexp",
+            "offset": 5435,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "F5EE24D0410F8A0A736E429E9697ED1E",
+        "source": "Boss support Normal. Converted old point budget 0.50 + 0.125/map using Pirate Normal regular-pool average cost.",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/WaveData/DT_EnemySpawnPressureProfiles.uexp",
+            "offset": 4277,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "F8A0B0764B523E50F0DFF797042326E6",
+        "source": "{name} #{index}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Debug/WBP_UI_Attribute_Info.uexp",
+            "offset": 3256,
+            "kind": "textconst"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "F935602E49F1BCB6C4F24DB245B9EB24",
+        "source": "{New} | {Old}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Skill_Tree/Skill_Node_Entry/WBP_Skill_Node_Entry.uexp",
+            "offset": 17487,
+            "kind": "textconst"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "FB840427491CFBB1C3C478B6705B7786",
+        "source": "Bluesky",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+            "offset": 20389,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "FEBE48AC42B5E20CAD1D03A03E460B14",
+        "source": "Discord",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+            "offset": 18245,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "UMG",
+        "key": "TextBlockDefaultValue",
+        "source": "Text Block",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/BuffBar/WBP_BuffTooltip_Base.uexp",
+            "offset": 3884,
+            "kind": "property"
+          },
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Star_Map/WBP_Hex_MapModifier_Info.uexp",
+            "offset": 734,
+            "kind": "property"
+          },
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Enhancements/WBP_Enhancement_Tooltip_Choice.uexp",
+            "offset": 8000,
+            "kind": "property"
+          },
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Enhancements/WBP_Enhancement_Tooltip_Investment_Small.uexp",
+            "offset": 4403,
+            "kind": "property"
+          },
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Enhancements/WBP_Enhancement_Tooltip_Investment_v2.uexp",
+            "offset": 6249,
+            "kind": "property"
+          },
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/NarrativeEvents/WBP_NarrativeChoiceButton.uexp",
+            "offset": 4041,
+            "kind": "property"
+          },
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Shop/WBP_Enhancement_Tooltip_Shop.uexp",
+            "offset": 6834,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "WeaponTooltip",
+        "key": "DamageSummary",
+        "source": "{Value} {Label}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+            "offset": 17787,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "WeaponTooltip",
+        "key": "MultiDamageSummary",
+        "source": "{Value} x {Count} {Label}",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+            "offset": 17853,
+            "kind": "property"
+          }
+        ]
+      }
+    ],
+    "resolvedIdentityCollisions": [
+      {
+        "namespace": "",
+        "key": "085841E0435B204A9AC4DC82D24F667E",
+        "policy": "property fallback only",
+        "variants": [
+          {
+            "namespace": "",
+            "key": "085841E0435B204A9AC4DC82D24F667E",
+            "source": "Current XP",
+            "occurrences": [
+              {
+                "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+                "offset": 10190,
+                "kind": "property"
+              }
+            ]
+          },
+          {
+            "namespace": "",
+            "key": "085841E0435B204A9AC4DC82D24F667E",
+            "source": "XP",
+            "occurrences": [
+              {
+                "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
+                "offset": 42005,
+                "kind": "property"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "274A06A1452631671A64199947B5011F",
+        "policy": "property fallback only",
+        "variants": [
+          {
+            "namespace": "",
+            "key": "274A06A1452631671A64199947B5011F",
+            "source": "Sweeps a wide arc with cutting beams.",
+            "occurrences": [
+              {
+                "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/StartingAugmentOverhaul/DA_Loadout_Entry_Starward_Breaker_Circuit_ArcCutter.uexp",
+                "offset": 334,
+                "kind": "property"
+              }
+            ]
+          },
+          {
+            "namespace": "",
+            "key": "274A06A1452631671A64199947B5011F",
+            "source": "Sweeps cutting beams in an arc.",
+            "occurrences": [
+              {
+                "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_ArcCutter.uexp",
+                "offset": 328,
+                "kind": "property"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "2D6FE9DE4E13026C7AFCC59EEDB4EF3A",
+        "policy": "property fallback only",
+        "variants": [
+          {
+            "namespace": "",
+            "key": "2D6FE9DE4E13026C7AFCC59EEDB4EF3A",
+            "source": "Fighters pursue nearby enemies.",
+            "occurrences": [
+              {
+                "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_DroneBay_Fighter_MachineGun.uexp",
+                "offset": 200,
+                "kind": "property"
+              }
+            ]
+          },
+          {
+            "namespace": "",
+            "key": "2D6FE9DE4E13026C7AFCC59EEDB4EF3A",
+            "source": "Fighters that pursue nearby enemies.",
+            "occurrences": [
+              {
+                "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/StartingAugmentOverhaul/DA_Loadout_Entry_Dreadwing_Air_Cover_VulcanFighters.uexp",
+                "offset": 208,
+                "kind": "property"
+              },
+              {
+                "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/StartingAugmentOverhaul/DA_Loadout_Entry_Rook_Battlegroup_VulcanFighters.uexp",
+                "offset": 198,
+                "kind": "property"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "37D0F66F4E5FC9E315F6CA90E1669C14",
+        "policy": "property fallback only",
+        "variants": [
+          {
+            "namespace": "",
+            "key": "37D0F66F4E5FC9E315F6CA90E1669C14",
+            "source": "Charges a beam that cuts through enemies.",
+            "occurrences": [
+              {
+                "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/StartingAugmentOverhaul/DA_Loadout_Entry_Sunder_Rupture_PhaseBeam.uexp",
+                "offset": 304,
+                "kind": "property"
+              },
+              {
+                "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Drone_PhaseBeam.uexp",
+                "offset": 356,
+                "kind": "property"
+              }
+            ]
+          },
+          {
+            "namespace": "",
+            "key": "37D0F66F4E5FC9E315F6CA90E1669C14",
+            "source": "Charges a piercing beam.",
+            "occurrences": [
+              {
+                "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_PhaseBeam.uexp",
+                "offset": 288,
+                "kind": "property"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "37ED2F9F4856E63C5BEBEC8B0C27195C",
+        "policy": "property fallback only",
+        "variants": [
+          {
+            "namespace": "",
+            "key": "37ED2F9F4856E63C5BEBEC8B0C27195C",
+            "source": "Formation support with piercing railgun fire.",
+            "occurrences": [
+              {
+                "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/StartingAugmentOverhaul/DA_Loadout_Entry_Rook_Firebase_ArsenalSentries.uexp",
+                "offset": 208,
+                "kind": "property"
+              }
+            ]
+          },
+          {
+            "namespace": "",
+            "key": "37ED2F9F4856E63C5BEBEC8B0C27195C",
+            "source": "Sentries hold formation and fire.",
+            "occurrences": [
+              {
+                "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_DroneBay_Support_RailSentry.uexp",
+                "offset": 205,
+                "kind": "property"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "3E7D62754F43EBC27A8A4F88BBAD8D90",
+        "policy": "property fallback only",
+        "variants": [
+          {
+            "namespace": "",
+            "key": "3E7D62754F43EBC27A8A4F88BBAD8D90",
+            "source": "Forms a damaging ring around the ship.",
+            "occurrences": [
+              {
+                "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/StartingAugmentOverhaul/DA_Loadout_Entry_Stormbolt_Live_Wire_IonField.uexp",
+                "offset": 308,
+                "kind": "property"
+              }
+            ]
+          },
+          {
+            "namespace": "",
+            "key": "3E7D62754F43EBC27A8A4F88BBAD8D90",
+            "source": "Rings the ship with damage.",
+            "occurrences": [
+              {
+                "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_IonField.uexp",
+                "offset": 292,
+                "kind": "property"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "4D4938524DF3142D9F0D75BF3F1A9F77",
+        "policy": "property fallback only",
+        "variants": [
+          {
+            "namespace": "",
+            "key": "4D4938524DF3142D9F0D75BF3F1A9F77",
+            "source": "Fires volleys of homing missiles.",
+            "occurrences": [
+              {
+                "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Missile_Swarm.uexp",
+                "offset": 304,
+                "kind": "property"
+              }
+            ]
+          },
+          {
+            "namespace": "",
+            "key": "4D4938524DF3142D9F0D75BF3F1A9F77",
+            "source": "Fires volleys of small homing missiles.",
+            "occurrences": [
+              {
+                "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/StartingAugmentOverhaul/DA_Loadout_Entry_Kestrel_Saturation_SwarmMissiles.uexp",
+                "offset": 310,
+                "kind": "property"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "742D99404E8E9A546EEE7DBD744F0B10",
+        "policy": "property fallback only",
+        "variants": [
+          {
+            "namespace": "",
+            "key": "742D99404E8E9A546EEE7DBD744F0B10",
+            "source": "Fires rounds that burst on impact.",
+            "occurrences": [
+              {
+                "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Autocannon.uexp",
+                "offset": 280,
+                "kind": "property"
+              }
+            ]
+          },
+          {
+            "namespace": "",
+            "key": "742D99404E8E9A546EEE7DBD744F0B10",
+            "source": "Fires steady rounds that burst on impact.",
+            "occurrences": [
+              {
+                "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/StartingAugmentOverhaul/DA_Loadout_Entry_Stormbolt_Dead_Zone_Autocannon.uexp",
+                "offset": 286,
+                "kind": "property"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "8F3D1C494B2EEDDBA04B7E98CF19CEE0",
+        "policy": "property fallback only",
+        "variants": [
+          {
+            "namespace": "",
+            "key": "8F3D1C494B2EEDDBA04B7E98CF19CEE0",
+            "source": "0.5.0 / DEC 2026",
+            "occurrences": [
+              {
+                "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Roadmap/Data/DT_RoadmapEntries.uexp",
+                "offset": 2819,
+                "kind": "property"
+              }
+            ]
+          },
+          {
+            "namespace": "",
+            "key": "8F3D1C494B2EEDDBA04B7E98CF19CEE0",
+            "source": "TARGET: DEC 2026",
+            "occurrences": [
+              {
+                "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Roadmap/WBP_RoadmapCard.uexp",
+                "offset": 5151,
+                "kind": "property"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "90EE69F24D3EB4CAB2DFF694027D3CC6",
+        "policy": "property fallback only",
+        "variants": [
+          {
+            "namespace": "",
+            "key": "90EE69F24D3EB4CAB2DFF694027D3CC6",
+            "source": "• Fight the Observers in a new system.\n• 5 bosses, 11 missions, 22 stories.\n• 37 new Augments with 12 Capstones.\n• Hire mercenaries and hack consoles.\n• Raise your score with Instability.",
+            "occurrences": [
+              {
+                "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Roadmap/Data/DT_RoadmapEntries.uexp",
+                "offset": 2330,
+                "kind": "property"
+              }
+            ]
+          },
+          {
+            "namespace": "",
+            "key": "90EE69F24D3EB4CAB2DFF694027D3CC6",
+            "source": "• New Alien star system and maps.\n• Distinct enemies and bosses.\n• Missions and narrative encounters.\n• Sector Tiers I / II / III.\n• Optional Sector Instability challenges with greater rewards.\n• Alien technology to unlock.\n• Augment improvements and weapon balance.",
+            "occurrences": [
+              {
+                "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Roadmap/WBP_RoadmapCard.uexp",
+                "offset": 4503,
+                "kind": "property"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "B6D0291A4A081CA804503DBC796BA306",
+        "policy": "property fallback only",
+        "variants": [
+          {
+            "namespace": "",
+            "key": "B6D0291A4A081CA804503DBC796BA306",
+            "source": "Fires explosive homing missiles.",
+            "occurrences": [
+              {
+                "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_Missile_Standard.uexp",
+                "offset": 315,
+                "kind": "property"
+              }
+            ]
+          },
+          {
+            "namespace": "",
+            "key": "B6D0291A4A081CA804503DBC796BA306",
+            "source": "Launches explosive homing missiles.",
+            "occurrences": [
+              {
+                "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/StartingAugmentOverhaul/DA_Loadout_Entry_Kestrel_Talon_StandardMissile.uexp",
+                "offset": 321,
+                "kind": "property"
+              },
+              {
+                "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/StartingAugmentOverhaul/DA_Loadout_Entry_Leviathan_Frostbite_StandardMissile.uexp",
+                "offset": 321,
+                "kind": "property"
+              },
+              {
+                "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/StartingAugmentOverhaul/DA_Loadout_Entry_Trailblazer_Plasma_Storm_StandardMissile.uexp",
+                "offset": 321,
+                "kind": "property"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "E3854A2E402210FB1F6867A643318F9C",
+        "policy": "property fallback only",
+        "variants": [
+          {
+            "namespace": "",
+            "key": "E3854A2E402210FB1F6867A643318F9C",
+            "source": "Laser fighters pursue enemies.",
+            "occurrences": [
+              {
+                "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Weapons/DA_Weapon_DroneBay_Fighter_PulseLaser.uexp",
+                "offset": 200,
+                "kind": "property"
+              }
+            ]
+          },
+          {
+            "namespace": "",
+            "key": "E3854A2E402210FB1F6867A643318F9C",
+            "source": "Laser fighters that pursue nearby enemies.",
+            "occurrences": [
+              {
+                "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Loadouts/Entries/StartingAugmentOverhaul/DA_Loadout_Entry_Dreadwing_Arc_Command_PulseFighters.uexp",
+                "offset": 208,
+                "kind": "property"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "namespace": "ShopWidget",
+        "key": "RepairMaxPartialButtonText",
+        "policy": "property fallback only",
+        "variants": [
+          {
+            "namespace": "ShopWidget",
+            "key": "RepairMaxPartialButtonText",
+            "source": "+{0} HP",
+            "occurrences": [
+              {
+                "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Shop/WBP_UI_Shop.uexp",
+                "offset": 7738,
+                "kind": "property"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "namespace": "ShopWidget",
+        "key": "RepairPatchButtonText",
+        "policy": "property fallback only",
+        "variants": [
+          {
+            "namespace": "ShopWidget",
+            "key": "RepairPatchButtonText",
+            "source": "HALF",
+            "occurrences": [
+              {
+                "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Shop/WBP_UI_Shop.uexp",
+                "offset": 7796,
+                "kind": "property"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

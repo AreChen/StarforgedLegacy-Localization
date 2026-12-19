@@ -21,10 +21,12 @@ description: Maintain StarBornZH Chinese localization for Starforged Legacy / Un
 
 ## Route the task
 
-Start with [v25 migration](../../../docs/2026-12-20_localization-Starforged-Legacy-0.5.0-report.md)
-and [v26 UI follow-up](../../../docs/2026-12-20_localization-v26-native-ui.md).
-v25 supplies the mappings and packed comparison widget used by v26. A fresh clone
-has the source and tests only. Check the local inputs before running either script.
+Start with the [public maintenance workflow](../../../docs/maintain.md).
+Edit `translations/current/*.jsonl`, then use `scripts/maintain.py check`.
+Use `build` with the exact local game or `diff` to inventory a new build.
+The historical migration scripts need old local data. Read the
+[migration](../../../docs/2026-12-20_localization-Starforged-Legacy-0.5.0-report.md)
+and [UI follow-up](../../../docs/2026-12-20_localization-v26-native-ui.md) for evidence.
 
 - Version update, startup crash, missing/English text, placeholder, font failure or
   leaderboard regression:
@@ -56,7 +58,8 @@ has the source and tests only. Check the local inputs before running either scri
 ## Version migration order
 
 1. Hash the current five original containers and make a read-only source copy.
-2. Extract both old and current builds completely; compare package paths and bytes.
+2. Compare the new extraction with the checked-in identities and recorded occurrence
+   counts. Compare old asset bytes when available, especially for ambiguous matches.
 3. Inventory tables by package path, including tables outside StringTables. Compare
    callers against original keys. Check GUIDs, named and empty namespaces, invariant
    properties and native FText separately. Re-discover properties on the new build.

@@ -24,21 +24,24 @@ OVERLAY = ['Untitled_Space_Game-Windows_P' + ext for ext in ('.pak', '.ucas', '.
 class Release:
     """Version-bound output paths for the shared staging and verification steps."""
 
-    def __init__(self, version, tag):
+    def __init__(self, version, tag, *, root=ROOT, paks=PAKS):
+        self.root = root
+        self.paks = paks
+        self.fonts = root / "work/v19-pak-input"
         self.version = version
         self.tag = tag
         self.additions = {}
         self.postprocess_raw = None
-        self.base = ROOT / f'work/starforged-{version}'
-        self.stage = ROOT / f'work/{tag}-candidate'
-        self.raw_stage = ROOT / f'work/{tag}-raw'
-        self.roundtrip = ROOT / f'work/{tag}-roundtrip'
-        self.pak_input = ROOT / f'work/{tag}-pak-input'
-        self.pak_roundtrip = ROOT / f'work/{tag}-pak-roundtrip'
-        self.package = ROOT / f'work/package-{tag}'
-        self.artifact = ROOT / f'artifacts/StarBornZH-{version}-Translation-{tag}'
-        self.font_pak = ROOT / f'artifacts/Untitled_Space_Game-Windows_P_FontMount-{tag}.pak'
-        self.final = ROOT / f'work/{tag}-final-verification.json'
+        self.base = root / f'work/starforged-{version}'
+        self.stage = root / f'work/{tag}-candidate'
+        self.raw_stage = root / f'work/{tag}-raw'
+        self.roundtrip = root / f'work/{tag}-roundtrip'
+        self.pak_input = root / f'work/{tag}-pak-input'
+        self.pak_roundtrip = root / f'work/{tag}-pak-roundtrip'
+        self.package = root / f'work/package-{tag}'
+        self.artifact = root / f'artifacts/StarBornZH-{version}-Translation-{tag}'
+        self.font_pak = root / f'artifacts/Untitled_Space_Game-Windows_P_FontMount-{tag}.pak'
+        self.final = root / f'work/{tag}-final-verification.json'
 
 
 V24 = Release('0.4.1', 'v24')
@@ -107,7 +110,7 @@ def verify_baseline(release=V24) -> None:
     if set(expected) != set(NAMES):
         raise ValueError('Incomplete original container manifest')
     for name, digest in expected.items():
-        if sha(release.base / 'source-paks' / name) != digest or sha(PAKS / name) != digest:
+        if sha(release.base / 'source-paks' / name) != digest or sha(release.paks / name) != digest:
             raise ValueError(f'{release.version} original baseline changed: {name}')
 
 
@@ -289,24 +292,24 @@ def stage(release=V24) -> None:
     raw_report = load(release.base / f'raw-mapping-{release.tag}-report.json')
     if raw_report['ambiguousOccurrences']:
         raise ValueError('Raw occurrence migration remains ambiguous.')
-    for path in (release.stage, release.raw_stage, release.pak_input, ROOT / f'work/{release.tag}-stringtables'):
+    for path in (release.stage, release.raw_stage, release.pak_input, release.root / f'work/{release.tag}-stringtables'):
         if path.exists():
             raise ValueError(f'Refusing to overwrite staging: {path}')
     verify_baseline(release)
     source = release.base / 'legacy-all'
     apply_tables(source, release.base / f'stringtable-mapping-{release.tag}.json',
-                 ROOT / f'work/{release.tag}-stringtables', release.additions)
+                 release.root / f'work/{release.tag}-stringtables', release.additions)
     apply_raw(source, release.base / f'raw-mapping-{release.tag}.json', release.raw_stage)
     if release.postprocess_raw:
         release.postprocess_raw(release.raw_stage)
-    merge([ROOT / f'work/{release.tag}-stringtables', release.raw_stage], release.stage, ROOT / f'work/{release.tag}-merge-report.json')
-    verify(release.stage, ROOT / f'work/{release.tag}-candidate-verification.json', None)
+    merge([release.root / f'work/{release.tag}-stringtables', release.raw_stage], release.stage, release.root / f'work/{release.tag}-merge-report.json')
+    verify(release.stage, release.root / f'work/{release.tag}-candidate-verification.json', None)
     references = audit(release.stage, release.stage)
-    save(ROOT / f'work/{release.tag}-stringtable-refs-candidate.json', references)
+    save(release.root / f'work/{release.tag}-stringtable-refs-candidate.json', references)
     if references['unresolved']:
         raise ValueError(f'Unresolved StringTable references: {references["unresolved"][:3]}')
     # Only the known-good full font payloads are reused from the old release.
-    baseline_fonts = ROOT / 'work/v19-pak-input'
+    baseline_fonts = release.fonts
     fonts = list(baseline_fonts.rglob('*.ufont'))
     assert len(fonts) == 9
     for path in fonts:
@@ -332,7 +335,7 @@ def run(tool: Path, *args: str) -> None:
 
 
 def build(retoc: Path, repak: Path, release=V24) -> None:
-    for path in (release.roundtrip, release.pak_roundtrip, release.package, ROOT / f'work/{release.tag}-roundtrip-source'):
+    for path in (release.roundtrip, release.pak_roundtrip, release.package, release.root / f'work/{release.tag}-roundtrip-source'):
         if path.exists():
             raise ValueError(f'Refusing to overwrite build directory: {path}')
     if Path(str(release.artifact) + '.utoc').exists() or release.font_pak.exists():
@@ -346,7 +349,7 @@ def build(retoc: Path, repak: Path, release=V24) -> None:
     release.package.mkdir()
     for name, source in zip(OVERLAY, [release.font_pak, Path(str(release.artifact) + '.ucas'), Path(str(release.artifact) + '.utoc')]):
         shutil.copy2(source, release.package / name)
-    round_source = ROOT / f'work/{release.tag}-roundtrip-source'
+    round_source = release.root / f'work/{release.tag}-roundtrip-source'
     round_source.mkdir()
     for name in ('global.utoc', 'global.ucas'):
         shutil.copy2(release.base / 'source-paks' / name, round_source / name)
@@ -365,8 +368,8 @@ def verify_release(release=V24) -> None:
     import verify_translation_v23 as common
 
     verify_baseline(release)
-    candidate = verify(release.stage, ROOT / f'work/{release.tag}-candidate-verification.json', None)
-    verify(release.roundtrip, ROOT / f'work/{release.tag}-roundtrip-verification.json', candidate['uasset_count'])
+    candidate = verify(release.stage, release.root / f'work/{release.tag}-candidate-verification.json', None)
+    verify(release.roundtrip, release.root / f'work/{release.tag}-roundtrip-verification.json', candidate['uasset_count'])
     staged = {p.relative_to(release.stage).as_posix(): sha(p) for p in release.stage.rglob('*.uexp')}
     actual = {p.relative_to(release.roundtrip).as_posix(): sha(p) for p in release.roundtrip.rglob('*.uexp')}
     if staged != actual or sha(release.stage / 'scriptobjects.bin') != sha(release.roundtrip / 'scriptobjects.bin'):
@@ -416,6 +419,7 @@ def verify_release(release=V24) -> None:
     common.RAW_MAPPING = release.base / f'raw-mapping-{release.tag}.json'
     common.ROUNDTRIP = release.roundtrip
     common.PAK_INPUT = release.pak_input
+    common.FONT_BASELINE = release.fonts
     common.PAK_ROUNDTRIP = release.pak_roundtrip
     table_count, table_assets = common._verify_stringtables()
     from stringtable import parse_string_table
@@ -435,7 +439,7 @@ def verify_release(release=V24) -> None:
                 raise ValueError(f'Conflicting shared locres key is still packed: {collision["key"]}')
     glyphs = common._verify_glyphs([s for group in release.additions.values() for s in group.values()])
     references = audit(release.roundtrip, release.roundtrip)
-    save(ROOT / f'work/{release.tag}-stringtable-refs-roundtrip.json', references)
+    save(release.root / f'work/{release.tag}-stringtable-refs-roundtrip.json', references)
     assert not references['unresolved']
     expected_artifacts = [release.font_pak, Path(str(release.artifact) + '.ucas'), Path(str(release.artifact) + '.utoc')]
     assert {p.name for p in release.package.iterdir()} == set(OVERLAY)
@@ -456,7 +460,7 @@ def verify_release(release=V24) -> None:
                   stringTableReferences=references['references'], unresolvedStringTableReferences=0,
                   pakFilesRoundtripped=pak_count, fontFacesUnchanged=font_count,
                   translationGlyphsVerified=glyphs, runtimeVerified=False, files=files)
-    archive = ROOT / f'artifacts/StarBornZH-{release.version}-Translation-{release.tag}-Package.zip'
+    archive = release.root / f'artifacts/StarBornZH-{release.version}-Translation-{release.tag}-Package.zip'
     with zipfile.ZipFile(archive, 'w', zipfile.ZIP_DEFLATED) as output:
         for name in OVERLAY:
             output.write(release.package / name, name)
