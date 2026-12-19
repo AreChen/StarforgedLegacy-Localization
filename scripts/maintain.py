@@ -5,18 +5,60 @@ from datetime import datetime
 import hashlib
 import json
 from pathlib import Path
+import re
 import shutil
 import struct
 
 import release_v24 as pipeline
 from release_v24 import ROOT, load, save, sha
-from release_v25 import V25
+from release_v25 import V25, UI_TABLE
 from skill_category_v26 import ARG, TABLE, WIDGET, check_call, patch_skill
 from sync_version_mappings import _validate_target
 from stringtable import inventory
 
 CATALOG = ROOT / 'translations/current'
+LOCALES = ROOT / 'translations/locales'
+DEFAULT = 'zh-CN'
 KINDS = ('stringtable', 'raw', 'locres')
+COMPAT = {'DroneBay.Category': 'All Drone Bays', 'DroneBay.Fighter.Category': 'Fighter Bays'}
+
+
+def locale_dir(locale):
+    if not re.fullmatch(r'[a-z]{2,3}(?:-[A-Z][a-z]{3})?(?:-[A-Z]{2}|-[0-9]{3})?', locale):
+        raise ValueError('Use a language tag such as fr, es-ES or zh-Hant')
+    if locale.upper() in {'AUX', 'NUL', 'CON', 'PRN'}:
+        raise ValueError('Reserved directory name')
+    return CATALOG if locale == DEFAULT else LOCALES / locale
+
+
+def init_locale(locale):
+    path = locale_dir(locale)
+    if locale == DEFAULT:
+        raise ValueError('The default translation already exists')
+    _, catalog = check()
+    path.mkdir(parents=True, exist_ok=False)
+    for kind, rows in catalog.items():
+        with (path / f'{kind}.jsonl').open('x', encoding='utf-8', newline='\n') as stream:
+            for row in rows:
+                # The original Western UI fonts lack these two arrow glyphs.
+                target = row['source'].replace('→', '->').replace('↓', '-')
+                stream.write(json.dumps(dict(row, target=target), ensure_ascii=False) + '\n')
+    save(path / 'compat.json', COMPAT)
+    check(locale)
+    print('Edit target fields in', path)
+
+
+def additions(locale):
+    if locale == DEFAULT:
+        return V25.additions.copy()
+    labels = load(locale_dir(locale) / 'compat.json')
+    if not isinstance(labels, dict) or labels.keys() != COMPAT.keys():
+        raise ValueError('Expected both compatibility keys in compat.json')
+    for key, source in COMPAT.items():
+        if not isinstance(labels[key], str) or not labels[key].strip():
+            raise ValueError(f'Missing compatibility label: {key}')
+        _validate_target(source, labels[key], key)
+    return {UI_TABLE: labels}
 
 
 def read_lines(path):
@@ -28,21 +70,24 @@ def identity_hash(rows):
     return hashlib.sha256(json.dumps(identities, sort_keys=True).encode()).hexdigest()
 
 
-def check():
+def check(locale=DEFAULT):
+    directory = locale_dir(locale)
     meta = load(CATALOG / 'baseline.json')
     result = {}
     for kind in KINDS:
-        rows = read_lines(CATALOG / (kind + '.jsonl'))
+        rows = read_lines(directory / (kind + '.jsonl'))
         if identity_hash(rows) != meta['identityHashes'][kind]:
             raise ValueError(f'{kind}: source identities or order changed. Review the baseline.')
         for line, row in enumerate(rows, 1):
             s, t = row['source'], row['target']
-            where = f'{kind}.jsonl:{line}'
+            where = f'{locale}/{kind}.jsonl:{line}'
             if not isinstance(t, str) or (s and not t.strip()) or s.count('|plural(') != t.count('|plural('):
                 raise ValueError(f'Empty target or changed plural syntax at {where}')
             _validate_target(s, t, where)
         result[kind] = rows
-        print(kind, len(rows))
+        unchanged = sum(bool(r['source']) and r['source'] == r['target'] for r in rows)
+        print(locale, kind, len(rows), 'unchanged nonempty sources:', unchanged)
+    additions(locale)
     return meta, result
 
 
@@ -94,9 +139,11 @@ def verify_widget(root, before):
         raise ValueError('Unexpected packed skill widget names or imports')
 
 
-def build(game, root, tools, meta, catalog):
+def build(game, root, tools, meta, catalog, locale=DEFAULT):
     release = pipeline.Release('0.5.0', 'v26', root=root, paks=game / 'Untitled_Space_Game/Content/Paks')
-    release.additions = V25.additions.copy()
+    release.additions = additions(locale)
+    release.allow_fallback = locale != DEFAULT
+    release.artifact = root / 'artifacts' / f'StarforgedLegacy-Localization-{release.version}-{locale}-{release.tag}'
     base = release.base
     extract(game, base, tools, meta)
     current = [(r['asset'], r['key'], r['source']) for r in read_lines(base / 'stringtables.jsonl')]
@@ -114,7 +161,8 @@ def build(game, root, tools, meta, catalog):
     for face in meta['faces']:
         target = release.fonts / face
         target.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(font, target)
+        source = font if locale == DEFAULT else base / 'pak-original' / face
+        shutil.copy2(source, target)
 
     def bind_widget(staged):
         nonlocal before
@@ -197,15 +245,26 @@ def compare(root, catalog):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('command', choices=['check', 'build', 'diff'])
+    parser.add_argument('command', choices=['init', 'check', 'build', 'diff'])
+    parser.add_argument('--locale', default=DEFAULT, help='translation language, default zh-CN')
+    parser.add_argument('--all', action='store_true', help='check every language directory')
     parser.add_argument('--game', type=Path)
     parser.add_argument('--retoc', type=Path, default=shutil.which('retoc'))
     parser.add_argument('--repak', type=Path, default=shutil.which('repak'))
     args = parser.parse_args()
     if not __debug__:
         parser.error('Assertions must be enabled')
-    meta, catalog = check()
+    if args.all and (args.command != 'check' or args.locale != DEFAULT):
+        parser.error('--all is for check without --locale')
+    if args.command == 'init':
+        init_locale(args.locale)
+        return
+    meta, catalog = check(args.locale)
     if args.command == 'check':
+        if args.all and LOCALES.is_dir():
+            for directory in sorted(LOCALES.iterdir()):
+                if directory.is_dir():
+                    check(directory.name)
         return
     if not args.game or not args.game.is_dir():
         parser.error('Pass --game with the Steam game directory')
@@ -216,7 +275,7 @@ def main():
     root.mkdir(parents=True)
     print('Workspace:', root, flush=True)
     if args.command == 'build':
-        build(args.game.resolve(), root, tools, meta, catalog)
+        build(args.game.resolve(), root, tools, meta, catalog, args.locale)
     else:
         extract(args.game.resolve(), root, tools)
         compare(root, catalog)

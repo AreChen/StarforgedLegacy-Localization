@@ -1,0 +1,4 @@
+interface:
+  display_name: "StarforgedLegacy-Localization 本地化维护"
+  short_description: "维护多语言译文，排查漏译和字体问题，构建并验证语言包"
+  default_prompt: "使用 $starforged-localization 检查指定语言的目录、文本身份和字体覆盖情况，分别报告构建、安装与实机验证状态。"

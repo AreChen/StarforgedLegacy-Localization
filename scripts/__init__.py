@@ -1,1 +1,1 @@
-"""StarBornZH localization utilities."""
+"""Starforged Legacy localization utilities."""

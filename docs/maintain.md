@@ -1,5 +1,7 @@
 # 接手汉化
 
+**简体中文** · [English](maintain.en.md)
+
 ## 准备环境
 
 从仓库根目录打开 Windows PowerShell。以下命令面向普通维护者。使用本项目 Agent 时，按 [AGENTS.md](../AGENTS.md) 给外部命令加 RTK 前缀。
@@ -15,8 +17,8 @@
 只改译文需要第一行。首次配置后在同一窗口执行后续命令。
 
 ```powershell
-git clone https://github.com/AreChen/StarBornZH.git
-cd StarBornZH
+git clone https://github.com/AreChen/StarforgedLegacy-Localization.git
+cd StarforgedLegacy-Localization
 py -3.13 -m venv .venv
 $py = ".\.venv\Scripts\python.exe"
 & $py -m pip install -r requirements.txt
@@ -37,6 +39,20 @@ $py = ".\.venv\Scripts\python.exe"
 例如技能树的 REQUIRES 在 `locres.jsonl` 中对应 `SkillTree` / `Requires`。同一原文在其他界面可能另有含义。若修改装备说明，请同时检查对应的属性回退。不要全局替换 `Standard` 等排行榜标识。保留 `{0}`、`{Destination}`、复数语法、百分号、换行和标签。
 
 运行 `check` 和测试后再提交。检查失败时按文件和行号修正。仅修改译文无需更新 `baseline.json`。其他版本目录与脚本保留作迁移证据，当前构建读取的是 `current/`。
+
+## 添加其他语言
+
+以法语为例。首次运行 `init` 会在 `translations/locales/fr/` 创建独立目录，使用英文原文作为初始译文。已有目录不会被覆盖。
+
+```powershell
+& $py scripts/maintain.py init --locale fr
+& $py scripts/maintain.py check --locale fr
+& $py scripts/maintain.py check --all
+```
+
+翻译三个 JSONL 文件的 `target` 和 `compat.json` 中的两个无人机舱分类值。不要编辑中文目录。格式检查允许暂时保留英文，发布前仍需人工核查翻译进度。构建与差异检查命令也可加 `--locale fr`，省略时默认使用简体中文。
+
+每个语言包单独覆盖游戏的英文资源。其他语言默认使用游戏原有西文字体，缺字会阻止构建。新文字系统需另行验证字体、排版和阅读方向。README 的语言切换只影响文档。
 
 ## 构建当前补丁
 
@@ -65,7 +81,7 @@ $game = 'D:\SteamLibrary\steamapps\common\Project Starborn'  # 改成自己的�
 
 1. **文本表**。查看 `table-review.json` 的新增、改写、移除和未识别路径。遇到新的表目录，验证结构后更新 `stringtable.table_path` 并补测试。用 `stringtables.jsonl` 的真实资产、键和原文做新基线。
 2. **资产文本**。`raw-candidates.json` 按资产、原文和出现序号重定位。即使次数相同也要核对用途，尤其是排行榜。`raw-review.json` 记录次数变化或消失的文本。`extra-review.json` 检查空命名空间和无键属性。不要把所有 FString 当作显示文案。
-3. **动态文本**。`ftext-review.json` 含新增、变更和共享键候选。用 `ftext-identities.json` 核对调用资产，再单独核对当前 EXE 中的原生文本与其他分支。工具不会推断新版原生调用。参见[漏译排查](../.agents/skills/starborn-localization/references/troubleshooting.md)。
+3. **动态文本**。`ftext-review.json` 含新增、变更和共享键候选。用 `ftext-identities.json` 核对调用资产，再单独核对当前 EXE 中的原生文本与其他分支。工具不会推断新版原生调用。参见[漏译排查](../.agents/skills/starforged-localization/references/troubleshooting.md)。
 4. **更新构建入口**。新版适配仍涉及代码审核。以 `scripts/maintain.py` 的 `build` 为入口，更新版本号、补丁标签和三个 JSONL。复核 `V25.additions` 的两个 DroneBay 键、`patch_skill` 的调用布局和 `verify_widget` 的名称与导入检查。上游已修复的特例应移除并补相应测试。
 5. **冻结新基线**。从本次提取的 `baseline.json` 获取版本、五容器和 EXE 哈希，另核实字体路径及哈希。按实际排查结果更新 `rawReview`、`locresReview`。核准身份后，用 `maintain.identity_hash` 对各 JSONL 的记录列表重新计算 `identityHashes`。保留原文，遇到共享键冲突时审核全部调用点。不要通过清空报告或跳过断言强行构建。
 6. 重新运行检查、构建和[发版验证](release.md)。只提交审核后的文本、代码、文档和测试。原始提取物、工具二进制与安装包留在 Git 之外。

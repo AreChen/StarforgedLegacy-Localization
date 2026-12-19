@@ -1,9 +1,9 @@
 ---
-name: starborn-localization
-description: Maintain StarBornZH Chinese localization for Starforged Legacy / Untitled_Space_Game, UE5.7 (through 0.5.0@3459). Use for version migration, stale-overlay crashes, untranslated dynamic UI, enum fallbacks, font failures, leaderboard regressions, cooked FString/FText/locres edits, packaging and authorized installation. Preserve original assets, text identities, backend IDs and the verified nine-font baseline.
+name: starforged-localization
+description: Maintain Starforged Legacy community language packs for UE5.7 (through 0.5.0@3459). Use for translation, version migration, stale overlays, untranslated UI, enum fallbacks, fonts, leaderboards, cooked FString/FText/locres edits, packaging and authorized installation.
 ---
 
-# StarBornZH localization
+# StarforgedLegacy-Localization
 
 ## Start with evidence
 
@@ -22,7 +22,11 @@ description: Maintain StarBornZH Chinese localization for Starforged Legacy / Un
 ## Route the task
 
 Start with the [public maintenance workflow](../../../docs/maintain.md).
-Edit `translations/current/*.jsonl`, then use `scripts/maintain.py check`.
+Simplified Chinese uses `translations/current/*.jsonl`. For another language
+follow the [English guide](../../../docs/maintain.en.md) and use `init --locale TAG`
+once. Edit `translations/locales/TAG/`, including both compatibility labels.
+Run `scripts/maintain.py check --all`. Build one locale per overlay. Verify glyphs
+with the original Western faces for new languages. Keep runtime paths unchanged.
 Use `build` with the exact local game or `diff` to inventory a new build.
 The historical migration scripts need old local data. Read the
 [migration](../../../docs/2026-12-20_localization-Starforged-Legacy-0.5.0-report.md)
@@ -50,7 +54,7 @@ and [UI follow-up](../../../docs/2026-12-20_localization-v26-native-ui.md) for e
 - Across versions, relocate raw mappings by asset/source plus the previous occurrence
   ordinal. Use explicit `allCurrentOccurrences` only after proving every current
   occurrence is display text. A source match alone is unsafe.
-- Fonts: whole original cooked DroidSansFallback at all nine proven paths, unchanged.
+- Simplified Chinese fonts: whole original cooked DroidSansFallback at all nine proven paths, unchanged.
   Inspect coverage read-only. Do not resurrect v17/v18 font regeneration experiments.
 - Leaderboards: service IDs remain English; only visible labels are translatable.
 - Packaging: never ship retoc's empty PAK in place of the font+localization PAK.

@@ -8,8 +8,9 @@ one-command build from a fresh clone. Extracted copyrighted inputs are not in Gi
 ## Public maintenance workflow
 
 Use [maintain.py](../../../../docs/maintain.md) and the [release checklist](../../../../docs/release.md).
-The active source is `translations/current`. The standalone build checks the local
-originals, takes DroidSansFallback from the current PAK, and checks the packed
+The active Chinese source is `translations/current`. Other languages use
+`translations/locales/<tag>` and the original Western UI faces. The standalone build
+checks the local originals, takes DroidSansFallback from the current PAK for zh-CN, and checks the packed
 skill widget against a reviewed import/name digest and its own pre-patch bytes.
 Each invocation creates an isolated workspace. Only the historical commands below
 depend on prior extracted releases.

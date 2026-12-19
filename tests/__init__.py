@@ -1,1 +1,1 @@
-"""StarBornZH tests."""
+"""Starforged Legacy localization tests."""

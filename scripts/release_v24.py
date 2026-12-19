@@ -32,6 +32,7 @@ class Release:
         self.tag = tag
         self.additions = {}
         self.postprocess_raw = None
+        self.allow_fallback = False
         self.base = root / f'work/starforged-{version}'
         self.stage = root / f'work/{tag}-candidate'
         self.raw_stage = root / f'work/{tag}-raw'
@@ -322,7 +323,8 @@ def stage(release=V24) -> None:
     original_locres = release.base / 'pak-original/Engine/Content/Localization/Engine/en/Engine.locres'
     for relative in ('Engine/Content/Localization/Engine/en/Engine.locres',
                      'Untitled_Space_Game/Content/Localization/Game/en/Game.locres'):
-        apply_locres(original_locres, release.base / f'locres-mapping-{release.tag}.json', release.pak_input / relative)
+        apply_locres(original_locres, release.base / f'locres-mapping-{release.tag}.json',
+                     release.pak_input / relative, allow_fallback=release.allow_fallback)
     engine_meta = Path('Engine/Content/Localization/Engine/Engine.locmeta')
     shutil.copy2(release.base / 'pak-original' / engine_meta, release.pak_input / engine_meta)
     clone(release.base / 'pak-original' / engine_meta,
@@ -460,7 +462,7 @@ def verify_release(release=V24) -> None:
                   stringTableReferences=references['references'], unresolvedStringTableReferences=0,
                   pakFilesRoundtripped=pak_count, fontFacesUnchanged=font_count,
                   translationGlyphsVerified=glyphs, runtimeVerified=False, files=files)
-    archive = release.root / f'artifacts/StarBornZH-{release.version}-Translation-{release.tag}-Package.zip'
+    archive = Path(str(release.artifact) + '-Package.zip')
     with zipfile.ZipFile(archive, 'w', zipfile.ZIP_DEFLATED) as output:
         for name in OVERLAY:
             output.write(release.package / name, name)

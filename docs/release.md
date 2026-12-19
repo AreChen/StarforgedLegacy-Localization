@@ -1,5 +1,9 @@
 # 发版清单
 
+[English release checklist](maintain.en.md#release-checklist)
+
+新构建的 ZIP 文件名包含游戏版本、语言标签和补丁版本。按实际发布语言修改标题和下载链接，同步更新中英文首页。已发布的 v26 中文 ZIP 沿用原附件名。提交前运行 `python scripts/maintain.py check --all`，并核对英文占位译文和各语言字形。
+
 ## 合并前
 
 - [自动检查](../.github/workflows/check.yml) 在拉取请求、推送 main、推送 v 开头的标签和手动运行时执行。它使用 Windows 和 Python 3.13，检查文本身份、占位符、富文本并运行测试。任务只有读取仓库权限。

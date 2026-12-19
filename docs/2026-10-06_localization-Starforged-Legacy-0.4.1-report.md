@@ -130,7 +130,7 @@ rtk proxy python -m pytest -q
 | `StarBornZH-0.4.1-Translation-v24-Package.zip` | `33C9B813EF48F59DB72FE3EF472E862BF547B2E2CCC057AAB6E0F463FD864904` |
 
 ZIP 位于 `artifacts/`，只含三个精确 `_P` 文件。构建流程和本机输入前置条件见
-[发布技能参考](../.agents/skills/starborn-localization/references/build-release.md)。
+[发布技能参考](../.agents/skills/starforged-localization/references/build-release.md)。
 需要合法游戏副本的 `work/` 输入、之前版本清单与 v19 字体；它们不提交 Git。
 
 收到原版启动确认并完全退出游戏后，在仓库根目录运行：

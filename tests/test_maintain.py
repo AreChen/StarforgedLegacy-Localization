@@ -21,6 +21,38 @@ def test_only_translation_may_change(maintenance):
         assert digest != maintenance.identity_hash([{**row, field: 'changed'}])
 
 
+def test_locale_is_independent_and_starts_in_english(maintenance, tmp_path, monkeypatch):
+    monkeypatch.setattr(maintenance, 'LOCALES', tmp_path)
+    maintenance.init_locale('fr')
+    path = tmp_path / 'fr'
+    _, rows = maintenance.check('fr')
+    assert all(r['target'] == r['source'].replace('→', '->').replace('↓', '-')
+               for group in rows.values() for r in group)
+    assert maintenance.additions('fr')[maintenance.UI_TABLE]['DroneBay.Category'] == 'All Drone Bays'
+    assert maintenance.additions('zh-CN')[maintenance.UI_TABLE]['DroneBay.Category'] == '所有无人机舱'
+    with pytest.raises(FileExistsError):
+        maintenance.init_locale('fr')
+    maintenance.save(path / 'compat.json', {})
+    with pytest.raises(ValueError, match='compatibility'):
+        maintenance.check('fr')
+
+
+@pytest.mark.parametrize('bad', ['../fr', 'fr/CA', 'zh-CN', 'con', 'FR', ''])
+def test_init_rejects_unsafe_or_default_locale(maintenance, bad):
+    with pytest.raises(ValueError):
+        maintenance.init_locale(bad)
+
+
+def test_english_fallback_is_opt_in(maintenance, tmp_path):
+    from apply_locres_mappings import _load_mappings
+    path = tmp_path / 'test.json'
+    row = dict(namespace='UI', key='Map', source='Map', target='Map')
+    maintenance.save(path, [row])
+    with pytest.raises(ValueError, match='identity translation'):
+        _load_mappings(path)
+    assert _load_mappings(path, allow_fallback=True) == [row]
+
+
 def test_bad_format_rejected(maintenance, tmp_path, monkeypatch):
     row = dict(asset='ST_UI', key='warp', source='Warp to {0}', target='跃迁至')
     monkeypatch.setattr(maintenance, 'CATALOG', tmp_path)

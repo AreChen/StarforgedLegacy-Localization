@@ -1,8 +1,8 @@
-# StarBornZH Agent Guide
+# StarforgedLegacy-Localization Agent Guide
 
 ## Project Overview
 
-Chinese localization of Starforged Legacy 0.5.0@3459, UE 5.7.
+Community localization of Starforged Legacy 0.5.0@3459, UE 5.7.
 The packaged project is `Untitled_Space_Game`.
 
 ## Scope
@@ -13,7 +13,7 @@ Work from the repository, not the Steam installation. External commands use `rtk
 (`rtk proxy` for raw output); PowerShell cmdlets are not external executables.
 
 For localization, fonts, missing text, packaging or installation, first read
-[starborn-localization](.agents/skills/starborn-localization/SKILL.md). It routes to
+[starforged-localization](.agents/skills/starforged-localization/SKILL.md). It routes to
 the troubleshooting and release checklists; do not treat historical scripts as
 an ordered recipe to run indiscriminately.
 
@@ -25,7 +25,7 @@ without game inputs. The two local commands require a Steam installation.
 
 ```powershell
 $env:PYTHONIOENCODING = 'utf-8'
-rtk proxy python scripts/maintain.py check
+rtk proxy python scripts/maintain.py check --all
 rtk proxy python -m pytest -q
 rtk proxy python scripts/maintain.py diff --game $game
 rtk proxy python scripts/maintain.py build --game $game
@@ -39,7 +39,7 @@ packages read-only against the matching manifest before rebuilding.
 
 ## Key Paths
 
-- `.agents/skills/starborn-localization/`: repository-local skill and references.
+- `.agents/skills/starforged-localization/`: repository-local skill and references.
 - `scripts/`: cooked format parsers, exact mapping, audits, staging and packaging.
 - `tests/`: synthetic format and mapping regression cases; run them with `pytest`.
 - `translations/`: reviewed StringTable values, raw display mappings, locres identities
@@ -74,7 +74,11 @@ packages read-only against the matching manifest before rebuilding.
 
 ## Current Baseline and Known Regressions
 
-- Current release is **0.5.0@3459 v26**. Edit `target` in `translations/current/*.jsonl`.
+- Current release is **0.5.0@3459 v26**. Simplified Chinese uses `translations/current/*.jsonl`.
+  For other languages use [the locale guide](docs/maintain.en.md), `--locale` and
+  `translations/locales/<tag>/`. Only zh-CN uses the nine DroidSansFallback copies.
+  Other locales keep the nine original Western faces with full glyph checks.
+  Preserve the Steam folder, Unreal identifiers and published v26 ZIP filename.
   The public build uses the current game, catalog and verified font from its PAK.
   The historical v25/v26 migration scripts require old local inputs. Do not use
   those commands for a fresh clone or regenerate over the curated catalog.
