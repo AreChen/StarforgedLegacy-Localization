@@ -11,7 +11,8 @@ Use [maintain.py](../../../../docs/maintain.md) and the [release checklist](../.
 The active Chinese source is `translations/current`. Other languages use
 `translations/locales/<tag>` and the original Western UI faces. The standalone build
 checks the local originals, takes DroidSansFallback from the current PAK for zh-CN, and checks the packed
-skill widget against a reviewed import/name digest and its own pre-patch bytes.
+skill widget against a reviewed import/name digest. In 0.5.1 the original tooltip
+uses ST_Skills at index zero. Verify the call and leave its argument intact.
 Each invocation creates an isolated workspace. Only the historical commands below
 depend on prior extracted releases.
 

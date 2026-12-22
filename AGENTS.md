@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-Community localization of Starforged Legacy 0.5.0@3459, UE 5.7.
+Community localization of Starforged Legacy 0.5.1@3555, UE 5.7.
 The packaged project is `Untitled_Space_Game`.
 
 ## Scope
@@ -33,7 +33,7 @@ rtk proxy git diff --check
 ```
 
 The raw reference audit deliberately returns nonzero for **any** unresolved
-reference. The 0.5.0 v26 roundtrip resolves 2,167 static references. Dynamic calls
+reference. The 0.5.1 v27 roundtrip resolves 2,208 static references. Dynamic calls
 need separate checks. The release verifier regenerates the ZIP. Compare published
 packages read-only against the matching manifest before rebuilding.
 
@@ -74,7 +74,7 @@ packages read-only against the matching manifest before rebuilding.
 
 ## Current Baseline and Known Regressions
 
-- Current release is **0.5.0@3459 v26**. Simplified Chinese uses `translations/current/*.jsonl`.
+- Current release is **0.5.1@3555 v27**. Simplified Chinese uses `translations/current/*.jsonl`.
   For other languages use [the locale guide](docs/maintain.en.md), `--locale` and
   `translations/locales/<tag>/`. Only zh-CN uses the nine DroidSansFallback copies.
   Other locales keep the nine original Western faces with full glyph checks.
@@ -82,6 +82,10 @@ packages read-only against the matching manifest before rebuilding.
   The public build uses the current game, catalog and verified font from its PAK.
   The historical v25/v26 migration scripts require old local inputs. Do not use
   those commands for a fresh clone or regenerate over the curated catalog.
+- For 0.5.1 the upstream tooltip supplies ST_Skills at index zero. Check the
+  original argument and preserve it. Do not reapply the v26 patch. Menu and
+  shop labels now use ST_UI. Recheck occurrence identity after changes in path
+  casing (e.g. BattleShip to Battleship), even on a case-insensitive filesystem.
 - [v25 migration](docs/2026-12-20_localization-Starforged-Legacy-0.5.0-report.md)
   found 17 tables with 4,161 original entries. Inventory and audit must agree on
   package paths including DataTables/Codex/ST_Codex_Enemies. Recheck the original
@@ -140,12 +144,12 @@ packages read-only against the matching manifest before rebuilding.
 6. Install only when authorized and the game is closed. Verify current baseline,
    backup the complete triplet, verify backup hashes, then replace only that triplet.
    Compare installed/staged hashes and verify original game containers unchanged.
-   `release_v26.py install --vanilla-confirmed` is gated on a user-confirmed vanilla
-   0.5.0 launch; the flag is not permission to assume confirmation.
+   Install only the verified ZIP for the current build after a confirmed vanilla
+   launch. The historical v26 installer is specific to 0.5.0.
 7. Report separately: built, statically verified, installed, runtime-confirmed.
    Never infer runtime success from a successful build or a file copy.
 8. Request a user-led regression pass of main menu/leaderboard, mission HUD, reward
-   modal, upgrade **header**, components, loadouts and exit confirmation. For 0.5.0
+   modal, upgrade **header**, components, loadouts and exit confirmation. For 0.5.1
    include locked/max skills, map threat and warp, F9 and travel hints, escort hull,
    enhancement categories, drone bay rules and weapon counts.
 9. Before a requested commit, check ignored products, secrets, staged diff and tests.

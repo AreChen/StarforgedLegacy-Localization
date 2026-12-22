@@ -1,6 +1,6 @@
 ---
 name: starforged-localization
-description: Maintain Starforged Legacy community language packs for UE5.7 (through 0.5.0@3459). Use for translation, version migration, stale overlays, untranslated UI, enum fallbacks, fonts, leaderboards, cooked FString/FText/locres edits, packaging and authorized installation.
+description: Maintain Starforged Legacy community language packs for UE5.7 (through 0.5.1@3555). Use for translation, version migration, stale overlays, untranslated UI, enum fallbacks, fonts, leaderboards, cooked FString/FText/locres edits, packaging and authorized installation.
 ---
 
 # StarforgedLegacy-Localization

@@ -21,6 +21,33 @@ def test_only_translation_may_change(maintenance):
         assert digest != maintenance.identity_hash([{**row, field: 'changed'}])
 
 
+def test_upstream_skill_binding(maintenance):
+    call = bytes.fromhex('68d5ffffff42010000003c00000000000000acffffff000100000017000000000000000500000021')
+    data = call + struct.pack('<iiB', 0, 0, 0x16)
+    maintenance.verify_skill_call(data, [maintenance.TABLE])
+    with pytest.raises(ValueError):
+        maintenance.verify_skill_call(data, ['None'])
+    with pytest.raises(ValueError):
+        maintenance.verify_skill_call(data + data, [maintenance.TABLE])
+
+
+def test_current_ui_coverage(maintenance):
+    meta, catalog = maintenance.check()
+    assert meta['build'].split('@')[0] == maintenance.VERSION
+    loc = {(r['namespace'], r['key']): r for r in catalog['locres']}
+    assert len(loc) == len(catalog['locres'])
+    for key in [('ShipHangar', 'Ship'), ('HangarWeaponHoverCard', 'GamepadFullStatsCueFmt'),
+                ('SpaceHUD', 'DetailedThreat'), ('SpaceGeneralSettings', 'PointsOfInterestTip'),
+                ('InputSettings', 'CaptureFeedbackPSHeader'), ('SkillTrees', 'Category.PassiveBonus')]:
+        assert loc[key]['target'] != loc[key]['source']
+    assert loc['ShipHangar', 'Ship']['source'] == 'Ship overview'
+    values = {r['key']: r['target'] for r in catalog['stringtable'] if r['asset'].endswith('/ST_UI.uexp')}
+    assert values['MainMenu.Play.Label'] == values['MainMenu.Play.Accessible']
+    assert values['Shop.Title.MerchantBeacon'] == loc['ShopWidget', 'MerchantBeaconTitle']['target']
+    assert values['UPGRADE'] == '舰船升级'
+    assert not set(values).intersection(maintenance.COMPAT)
+
+
 def test_locale_is_independent_and_starts_in_english(maintenance, tmp_path, monkeypatch):
     monkeypatch.setattr(maintenance, 'LOCALES', tmp_path)
     maintenance.init_locale('fr')

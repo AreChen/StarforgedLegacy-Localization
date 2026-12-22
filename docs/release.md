@@ -16,8 +16,8 @@
 合并后切到对应的干净 main，等待 CI 通过。以下命令使用 [GitHub CLI](https://cli.github.com/)，先运行 `gh auth login`。设置新标签、游戏版本和本次构建目录。不要复用已公开的标签。
 
 ```powershell
-$tag = 'v27'  # 示例，须与本次构建和 README 一致
-$version = '0.5.0'
+$tag = 'v28'  # 示例，须与本次构建和 README 一致
+$version = '0.5.1'
 $dir = 'work\build-替换为本次时间戳'
 $report = Get-Content "$dir\work\$tag-final-verification.json" -Raw | ConvertFrom-Json
 $zip = Get-Item -LiteralPath $report.packageZip -ErrorAction Stop

@@ -12,13 +12,15 @@ import struct
 import release_v24 as pipeline
 from release_v24 import ROOT, load, save, sha
 from release_v25 import V25, UI_TABLE
-from skill_category_v26 import ARG, TABLE, WIDGET, check_call, patch_skill
+from skill_category_v26 import TABLE, WIDGET
 from sync_version_mappings import _validate_target
 from stringtable import inventory
 
 CATALOG = ROOT / 'translations/current'
 LOCALES = ROOT / 'translations/locales'
 DEFAULT = 'zh-CN'
+VERSION = '0.5.1'
+TAG = 'v27'
 KINDS = ('stringtable', 'raw', 'locres')
 COMPAT = {'DroneBay.Category': 'All Drone Bays', 'DroneBay.Fighter.Category': 'Fighter Bays'}
 
@@ -119,28 +121,36 @@ def extract(game, root, tools, expected=None):
     print('Extracted', build, root)
 
 
-def verify_widget(root, before):
+def verify_skill_call(data, names):
+    # In 0.5.1 the original blueprint already supplies ST_Skills as the first name.
+    call = bytes.fromhex('68d5ffffff42010000003c00000000000000acffffff000100000017000000000000000500000021')
+    if data.count(call) != 1:
+        raise ValueError('Unexpected skill category call')
+    index, number, end = struct.unpack_from('<iiB', data, data.index(call) + len(call))
+    if index != 0 or number or end != 0x16 or not names or names[0] != TABLE:
+        raise ValueError('Unexpected skill category table')
+
+
+def verify_widget(root):
     from audit_stringtable_refs import read_names
 
     data = (root / WIDGET).read_bytes()
     header = (root / WIDGET).with_suffix('.uasset')
     names = read_names(header, len(data))
-    check_call(data, names, TABLE)
-    if data[:ARG] != before[:ARG] or data[ARG + 4:] != before[ARG + 4:]:
-        raise ValueError('Unexpected tooltip changes')
+    verify_skill_call(data, names)
     h = header.read_bytes()
     count, offset = struct.unpack_from('<ii', h, 178)
     imports = [tuple(names[struct.unpack_from('<i', h, i + field)[0]] for field in (0, 8, 20))
                for i in range(offset, offset + count * 32, 32)]
-    # Reference digest of the packed names and imports before the table insertion.
-    normalized = [imports, names[:95] + names[96:]]
-    if (names[95] != TABLE or count != 102 or hashlib.sha256(json.dumps(normalized).encode()).hexdigest()
+    # Compare the normalized packed import list and remaining names with v26.
+    normalized = [imports, names[1:]]
+    if (count != 102 or hashlib.sha256(json.dumps(normalized).encode()).hexdigest()
             != 'e3c1098e02bd85308f9c3c5b3b58e1391578855397c1ebf88f669cc6dc0a1825'):
         raise ValueError('Unexpected packed skill widget names or imports')
 
 
 def build(game, root, tools, meta, catalog, locale=DEFAULT):
-    release = pipeline.Release('0.5.0', 'v26', root=root, paks=game / 'Untitled_Space_Game/Content/Paks')
+    release = pipeline.Release(VERSION, TAG, root=root, paks=game / 'Untitled_Space_Game/Content/Paks')
     release.additions = additions(locale)
     release.allow_fallback = locale != DEFAULT
     release.artifact = root / 'artifacts' / f'StarforgedLegacy-Localization-{release.version}-{locale}-{release.tag}'
@@ -151,9 +161,9 @@ def build(game, root, tools, meta, catalog, locale=DEFAULT):
         raise ValueError('StringTable inventory differs from the catalog')
     save(base / 'stringtable-needs-review.json', [])
     for kind, rows in catalog.items():
-        save(base / f'{kind}-mapping-v26.json', rows)
+        save(base / f'{kind}-mapping-{TAG}.json', rows)
         if kind != 'stringtable':
-            save(base / f'{kind}-mapping-v26-report.json', meta[kind + 'Review'])
+            save(base / f'{kind}-mapping-{TAG}-report.json', meta[kind + 'Review'])
     release.fonts = base / 'fonts'
     font = base / 'pak-original/Engine/Content/EngineFonts/Faces/DroidSansFallback.ufont'
     if sha(font) != meta['font']:
@@ -164,16 +174,9 @@ def build(game, root, tools, meta, catalog, locale=DEFAULT):
         source = font if locale == DEFAULT else base / 'pak-original' / face
         shutil.copy2(source, target)
 
-    def bind_widget(staged):
-        nonlocal before
-        before = (staged / WIDGET).read_bytes()
-        patch_skill(staged)
-
-    before = None
-    release.postprocess_raw = bind_widget
     pipeline.stage(release)
     pipeline.build(*tools, release)
-    verify_widget(release.roundtrip, before)
+    verify_widget(release.roundtrip)
     pipeline.verify_release(release)
     report = load(release.final)
     archive = Path(report['packageZip'])

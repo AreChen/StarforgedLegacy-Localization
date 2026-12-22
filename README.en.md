@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · **English**
 
-Community localization tools and unofficial language packs for *Starforged Legacy*. The only published pack is **Simplified Chinese for Steam on Windows, build 0.5.0@3459**.
+Community localization tools and unofficial language packs for *Starforged Legacy*. The only published pack is **Simplified Chinese for Steam on Windows, build 0.5.1@3555**.
 
 ## Start a translation
 
@@ -19,7 +19,7 @@ Edit the English starter text in `translations/locales/fr/`. You can translate a
 
 ## Install the Simplified Chinese pack
 
-**[Download v26](https://github.com/AreChen/StarforgedLegacy-Localization/releases/download/v26/StarBornZH-0.5.0-Translation-v26-Package.zip)** · [Release notes and checksums](https://github.com/AreChen/StarforgedLegacy-Localization/releases/tag/v26)
+**[Download v27](https://github.com/AreChen/StarforgedLegacy-Localization/releases/download/v27/StarforgedLegacy-Localization-0.5.1-zh-CN-v27-Package.zip)** · [Release notes and checksums](https://github.com/AreChen/StarforgedLegacy-Localization/releases/tag/v27)
 
 1. Close the game. In Steam, browse local files and open `Untitled_Space_Game\Content\Paks`.
 2. Back up any existing files with the same names outside the game directory.

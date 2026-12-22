@@ -2,11 +2,11 @@
 
 **简体中文** · [English](README.en.md)
 
-《Starforged Legacy》社区本地化工具与非官方语言补丁。当前发布的是 **Steam Windows 版 0.5.0@3459 的简体中文补丁**。
+《Starforged Legacy》社区本地化工具与非官方语言补丁。当前发布的是 **Steam Windows 版 0.5.1@3555 的简体中文补丁**。
 
 ## 安装简体中文补丁
 
-**[下载 v26 完整补丁](https://github.com/AreChen/StarforgedLegacy-Localization/releases/download/v26/StarBornZH-0.5.0-Translation-v26-Package.zip)** · [发布说明与校验值](https://github.com/AreChen/StarforgedLegacy-Localization/releases/tag/v26)
+**[下载 v27 完整补丁](https://github.com/AreChen/StarforgedLegacy-Localization/releases/download/v27/StarforgedLegacy-Localization-0.5.1-zh-CN-v27-Package.zip)** · [发布说明与校验值](https://github.com/AreChen/StarforgedLegacy-Localization/releases/tag/v27)
 
 1. 退出游戏，在 Steam 中浏览本地文件，打开 `Untitled_Space_Game\Content\Paks`。
 2. 如果已有同名补丁，先将它们一起备份到游戏目录外。

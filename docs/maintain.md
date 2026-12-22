@@ -56,7 +56,7 @@ $py = ".\.venv\Scripts\python.exe"
 
 ## 构建当前补丁
 
-准备匹配的 Steam 版 **0.5.0@3459**。将 RTK、retoc 和 repak 放入 PATH。也可以用 `--retoc` 和 `--repak` 指定两个工具的完整路径。若 retoc 提示缺少 Oodle，请按其上游说明配置本地依赖。建议使用短路径克隆项目，给每次全量提取预留足够空间。
+准备匹配的 Steam 版 **0.5.1@3555**。将 RTK、retoc 和 repak 放入 PATH。也可以用 `--retoc` 和 `--repak` 指定两个工具的完整路径。若 retoc 提示缺少 Oodle，请按其上游说明配置本地依赖。建议使用短路径克隆项目，给每次全量提取预留足够空间。
 
 ```powershell
 $game = 'D:\SteamLibrary\steamapps\common\Project Starborn'  # 改成自己的游戏根目录
@@ -66,7 +66,7 @@ $game = 'D:\SteamLibrary\steamapps\common\Project Starborn'  # 改成自己的�
 脚本只读游戏目录，从五个原版容器重建资源，核验 EXE、游戏版本和字体哈希。无需旧游戏、旧汉化或他人的工作目录。每次构建独立输出到 `work/build-时间戳/`：
 
 - `artifacts/` 下的 ZIP 和 `SHA256SUMS.txt` 用于测试和发布。
-- `work/v26-final-verification.json` 记录回读结果。只有命令成功并输出 `Verified local package` 才算完成。
+- `work/v27-final-verification.json` 记录回读结果。只有命令成功并输出 `Verified local package` 才算完成。
 - 脚本不会自动安装。退出游戏后按 [README](../README.md) 安装 ZIP 里的三件套。不要单独使用 retoc 生成的空壳 PAK。
 
 ## 适配新版游戏
@@ -82,6 +82,6 @@ $game = 'D:\SteamLibrary\steamapps\common\Project Starborn'  # 改成自己的�
 1. **文本表**。查看 `table-review.json` 的新增、改写、移除和未识别路径。遇到新的表目录，验证结构后更新 `stringtable.table_path` 并补测试。用 `stringtables.jsonl` 的真实资产、键和原文做新基线。
 2. **资产文本**。`raw-candidates.json` 按资产、原文和出现序号重定位。即使次数相同也要核对用途，尤其是排行榜。`raw-review.json` 记录次数变化或消失的文本。`extra-review.json` 检查空命名空间和无键属性。不要把所有 FString 当作显示文案。
 3. **动态文本**。`ftext-review.json` 含新增、变更和共享键候选。用 `ftext-identities.json` 核对调用资产，再单独核对当前 EXE 中的原生文本与其他分支。工具不会推断新版原生调用。参见[漏译排查](../.agents/skills/starforged-localization/references/troubleshooting.md)。
-4. **更新构建入口**。新版适配仍涉及代码审核。以 `scripts/maintain.py` 的 `build` 为入口，更新版本号、补丁标签和三个 JSONL。复核 `V25.additions` 的两个 DroneBay 键、`patch_skill` 的调用布局和 `verify_widget` 的名称与导入检查。上游已修复的特例应移除并补相应测试。
+4. **更新构建入口**。新版适配仍涉及代码审核。以 `scripts/maintain.py` 的 `build` 为入口，更新版本号、补丁标签和三个 JSONL。复核 `V25.additions` 的两个 DroneBay 键、`verify_skill_call` 的原版技能表参数和 `verify_widget` 的名称与导入检查。上游已修复的特例应移除并补相应测试。
 5. **冻结新基线**。从本次提取的 `baseline.json` 获取版本、五容器和 EXE 哈希，另核实字体路径及哈希。按实际排查结果更新 `rawReview`、`locresReview`。核准身份后，用 `maintain.identity_hash` 对各 JSONL 的记录列表重新计算 `identityHashes`。保留原文，遇到共享键冲突时审核全部调用点。不要通过清空报告或跳过断言强行构建。
 6. 重新运行检查、构建和[发版验证](release.md)。只提交审核后的文本、代码、文档和测试。原始提取物、工具二进制与安装包留在 Git 之外。

@@ -53,7 +53,7 @@ $game = 'D:\SteamLibrary\steamapps\common\Project Starborn'  # Change to your St
 & $py scripts/maintain.py build --locale fr --game $game
 ```
 
-This reads Steam build **0.5.0@3459** and writes to a unique `work/build-*/` directory. After `Verified local package`, find the ZIP and `SHA256SUMS.txt` under its `artifacts/` folder. Follow the [installation steps](../README.en.md#install-the-simplified-chinese-pack) with your own ZIP.
+This reads Steam build **0.5.1@3555** and writes to a unique `work/build-*/` directory. After `Verified local package`, find the ZIP and `SHA256SUMS.txt` under its `artifacts/` folder. Follow the [installation steps](../README.en.md#install-the-simplified-chinese-pack) with your own ZIP.
 
 Each pack replaces the game's English resources. Install one at a time. Changing the README language only switches documentation. The Chinese pack uses DroidSansFallback. Other languages use the game's nine original Western font faces. Builds stop if a face lacks a required glyph. Additional scripts may need separate font, shaping or right-to-left layout work. Do not disable glyph checks.
 

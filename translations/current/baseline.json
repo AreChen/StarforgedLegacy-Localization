@@ -1,13 +1,13 @@
 {
-  "build": "0.5.0@3459",
+  "build": "0.5.1@3555",
   "originals": {
-    "global.utoc": "9AE883288677280858622FEFBF7FCF0E8F91FA2458A0F2D4D529321C95747BF9",
-    "global.ucas": "87BA08567B19D06C8642CCF2289C1E9585A59667BD8F26507D01A9ED8CAC9789",
-    "Untitled_Space_Game-Windows.utoc": "3DB85981E29A4725A1046C4C3888771E8F129129299168D4610DD9427C75E244",
-    "Untitled_Space_Game-Windows.ucas": "58FA9DEE35F84F92F1FD76E9EEF683608091F578E6C9370B2C214EBDE042289C",
-    "Untitled_Space_Game-Windows.pak": "18AC174EAE9ED046B108582D94D3C002E3C1AD425814341CBC50C9BBC1C69B58"
+    "global.utoc": "649DB713296CA63294213FADFF0EF57CC0DF4369BCD65EF60D7767D0A6E6B05A",
+    "global.ucas": "D126F93B0A04EB99E4BF6E5F3D3682795B326B8EE66D0C7701E50EC8F4B1C61B",
+    "Untitled_Space_Game-Windows.utoc": "7C7FDA905D8422587FFA7D8BC8E724DC35D66CCF8B7139A93F55D985BCF09EA8",
+    "Untitled_Space_Game-Windows.ucas": "94C0BA57FFE938BF9F6C0CC868BF595D12059AD2D7A61C8ABA65162026091CBF",
+    "Untitled_Space_Game-Windows.pak": "AC19061D175F98DCF1B2C0FF228B9F492416E9F3AD66A2F9233E81279129A1F5"
   },
-  "exe": "FF7E552A23B45D1F778DAFA06CBF7049B9DAB54DDE78B8F90E3F1B8EE46727C2",
+  "exe": "CB56D15A36CE3A36BF3FFFE8805B96DCC96E8C5FB1792F0EEC12B19037A2F9C8",
   "font": "4272F53593FC9AD959A9B072EE993B063D72779DFA56CB320C5D649F27B2ABF0",
   "faces": [
     "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Fonts/Rajdhani/Rajdhani-Bold.ufont",
@@ -21,77 +21,129 @@
     "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Fonts/forgotten_futurist_rg_it.ufont"
   ],
   "identityHashes": {
-    "raw": "98fc3987041ed82d29c05b4cfb1caa36683b8a45d81ab8cb003a79cdd3b1d528",
-    "stringtable": "407b30dc0e1cc4113066dc64f0e85e4ff8e70586b8b725ada7b78a04b71bcf84",
-    "locres": "656aef02f66c9157120dc165cbbdda119c8f84db6094361f2ec73d2737ebc5eb"
+    "stringtable": "e306178b66225909a1d717ab1a3e5efa55aa78dc0d6c32e907842a826e74cf39",
+    "raw": "6232a2e74e80ccffaddbf77f77e685331925ac1cbd2a49226852a8f86d867b07",
+    "locres": "187b24a2c93ee78a96f871b173bcfab52d9e8c946daad84d0eeb52be3cbbc903"
   },
   "rawReview": {
     "missingAssets": [],
     "missingSources": [
       {
-        "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/GameplayTags/DT_GameplayTags_Progression_Unlocks.uexp",
-        "source": "EA final unlock: Pulsar / Battering Ram - Kill 500 enemies by ramming enemies."
+        "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+        "source": "Codex"
       },
       {
-        "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Progression/DT_Master_Progression_Data.uexp",
-        "source": "Kill 150 Slowed enemies."
+        "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+        "source": "Help"
       },
       {
-        "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Progression/DT_Master_Progression_Data.uexp",
-        "source": "Kill 600 Slowed enemies."
+        "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+        "source": "Missions"
       },
       {
-        "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Progression/DT_Master_Progression_Data.uexp",
-        "source": "Apply Armor Breach to 1,500 enemies."
+        "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+        "source": "Play"
       },
       {
-        "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Progression/DT_Master_Progression_Data.uexp",
-        "source": "Kill 500 Armor Breached enemies."
+        "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+        "source": "Playtest Survey"
       },
       {
-        "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Progression/DT_Master_Progression_Data.uexp",
-        "source": "Complete 3 runs."
+        "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+        "source": "Quit"
       },
       {
-        "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Progression/DT_Unlock_Progression_Data.uexp",
-        "source": "Kill 150 Slowed enemies."
+        "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+        "source": "Roadmap"
       },
       {
-        "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Progression/DT_Unlock_Progression_Data.uexp",
-        "source": "Kill 600 Slowed enemies."
+        "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+        "source": "Settings"
       },
       {
-        "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Progression/DT_Unlock_Progression_Data.uexp",
-        "source": "Apply Armor Breach to 1,500 enemies."
+        "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+        "source": "Skill Tree"
       },
       {
-        "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Progression/DT_Unlock_Progression_Data.uexp",
-        "source": "Kill 500 Armor Breached enemies."
+        "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+        "source": "Dismiss Help"
       },
       {
-        "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/Progression/DT_Unlock_Progression_Data.uexp",
-        "source": "Complete 3 runs."
+        "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+        "source": "Company Website"
+      },
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+        "source": "CODEX"
+      },
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+        "source": "MISSIONS"
+      },
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+        "source": "MULTIPLAYER"
+      },
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+        "source": "PLAY"
+      },
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+        "source": "SURVEY"
+      },
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+        "source": "QUIT"
+      },
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+        "source": "ROADMAP"
+      },
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+        "source": "SETTINGS"
+      },
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+        "source": "SKILL TREE"
+      },
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
+        "source": "Second Shift Games website"
+      },
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Shop/WBP_UI_Shop.uexp",
+        "source": "Trading Station"
+      },
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Skill_Tree/Skill_Tree_UI/WBP_UI_Skill_Tree.uexp",
+        "source": "Back"
+      },
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Augmentations/Armor/LastStand/DA_Augment_Armor_LastStand.uexp",
+        "source": "your Hull and all weapons"
+      },
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_ShipAINotifications.uexp",
+        "source": "Elite Reinforcement"
+      },
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_ShipAINotifications.uexp",
+        "source": "Elite Reinforcement"
+      },
+      {
+        "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_ShipAINotifications.uexp",
+        "source": "Elite Reinforcement"
       }
     ],
     "ambiguousOccurrences": [],
-    "mappedAssets": 748
+    "mappedAssets": 750
   },
   "locresReview": {
     "nativeMissing": [],
     "droppedIdentityCollisions": [],
     "unknown": [
-      {
-        "namespace": "",
-        "key": "03B9FF90476C8F073C1EB3B3E35BA162",
-        "source": "v{Version}",
-        "occurrences": [
-          {
-            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
-            "offset": 9642,
-            "kind": "textconst"
-          }
-        ]
-      },
       {
         "namespace": "",
         "key": "066F35C5473ADD5FA12356B689C95F9C",
@@ -111,24 +163,12 @@
         "occurrences": [
           {
             "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Settings/WBP_General_Settings_Panel.uexp",
-            "offset": 1405,
+            "offset": 2103,
             "kind": "property"
           },
           {
             "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Settings/WBP_General_Settings_Panel.uexp",
-            "offset": 1664,
-            "kind": "property"
-          }
-        ]
-      },
-      {
-        "namespace": "",
-        "key": "073A238F41F63D09886B998E8CDD2D6F",
-        "source": "TikTok",
-        "occurrences": [
-          {
-            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
-            "offset": 20867,
+            "offset": 2362,
             "kind": "property"
           }
         ]
@@ -140,7 +180,7 @@
         "occurrences": [
           {
             "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Characters/Base/BP_Space_PlayerCharacter_Base.uexp",
-            "offset": 110703,
+            "offset": 111722,
             "kind": "textconst"
           }
         ]
@@ -282,7 +322,7 @@
         "occurrences": [
           {
             "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Difficulty_Select/WBP_UI_DifficultySelect.uexp",
-            "offset": 54687,
+            "offset": 54789,
             "kind": "property"
           }
         ]
@@ -325,18 +365,6 @@
       },
       {
         "namespace": "",
-        "key": "2C027F274E8EA49D14CB358AC08B5C74",
-        "source": "TikTok",
-        "occurrences": [
-          {
-            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
-            "offset": 18450,
-            "kind": "property"
-          }
-        ]
-      },
-      {
-        "namespace": "",
         "key": "2E88BB894C4E1727227E2EB8D72A7717",
         "source": "Nvidia Reflex",
         "occurrences": [
@@ -367,18 +395,6 @@
           {
             "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/NarrativeEvents/WBP_NarrativeEvent.uexp",
             "offset": 9016,
-            "kind": "property"
-          }
-        ]
-      },
-      {
-        "namespace": "",
-        "key": "30E9DDF44DCC9484BE377CAF5F2B3F8B",
-        "source": "Instagram",
-        "occurrences": [
-          {
-            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
-            "offset": 18313,
             "kind": "property"
           }
         ]
@@ -438,12 +454,12 @@
         "occurrences": [
           {
             "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Settings/WBP_General_Settings_Panel.uexp",
-            "offset": 1461,
+            "offset": 2159,
             "kind": "property"
           },
           {
             "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Settings/WBP_General_Settings_Panel.uexp",
-            "offset": 1720,
+            "offset": 2418,
             "kind": "property"
           }
         ]
@@ -568,18 +584,6 @@
       },
       {
         "namespace": "",
-        "key": "4F8373B447D5C818F33B73871C77289B",
-        "source": "Instagram",
-        "occurrences": [
-          {
-            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
-            "offset": 20596,
-            "kind": "property"
-          }
-        ]
-      },
-      {
-        "namespace": "",
         "key": "5002CB7D42302BB0BC8969B23326391E",
         "source": "Radial Mag:",
         "occurrences": [
@@ -669,12 +673,12 @@
         "occurrences": [
           {
             "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Enhancements/WBP_Enhancement_Tooltip_Choice.uexp",
-            "offset": 8539,
+            "offset": 8530,
             "kind": "property"
           },
           {
             "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Shop/WBP_Enhancement_Tooltip_Shop.uexp",
-            "offset": 7388,
+            "offset": 7849,
             "kind": "property"
           }
         ]
@@ -818,7 +822,7 @@
         "occurrences": [
           {
             "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Difficulty_Select/WBP_UI_DifficultySelect.uexp",
-            "offset": 13072,
+            "offset": 13129,
             "kind": "textconst"
           }
         ]
@@ -986,7 +990,7 @@
         "occurrences": [
           {
             "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Difficulty_Select/WBP_UI_DifficultySelect.uexp",
-            "offset": 15148,
+            "offset": 15205,
             "kind": "textconst"
           }
         ]
@@ -1015,7 +1019,7 @@
           },
           {
             "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
-            "offset": 66464,
+            "offset": 66577,
             "kind": "property"
           }
         ]
@@ -1028,18 +1032,6 @@
           {
             "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/NarrativeEvents/WBP_NarrativeOutcome.uexp",
             "offset": 5422,
-            "kind": "property"
-          }
-        ]
-      },
-      {
-        "namespace": "",
-        "key": "9D3C1F0940676D76DBB94E8318318CFB",
-        "source": "X (Twitter)",
-        "occurrences": [
-          {
-            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
-            "offset": 18593,
             "kind": "property"
           }
         ]
@@ -1094,18 +1086,6 @@
       },
       {
         "namespace": "",
-        "key": "AAF4BCE04E170E6068BAD8A04F896CBE",
-        "source": "Discord",
-        "occurrences": [
-          {
-            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
-            "offset": 20508,
-            "kind": "property"
-          }
-        ]
-      },
-      {
-        "namespace": "",
         "key": "AD1D950A499318FAEBBB5FA3ADC887A5",
         "source": "PlayerPredictedLocation",
         "occurrences": [
@@ -1124,18 +1104,6 @@
           {
             "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Core/BP_Global_Data.uexp",
             "offset": 1275,
-            "kind": "property"
-          }
-        ]
-      },
-      {
-        "namespace": "",
-        "key": "B1BAA6EB43B727A5A81DCB9D8D1085CD",
-        "source": "Reddit",
-        "occurrences": [
-          {
-            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
-            "offset": 20734,
             "kind": "property"
           }
         ]
@@ -1178,18 +1146,6 @@
       },
       {
         "namespace": "",
-        "key": "BD237159454CB26EFB455FBECDD433F5",
-        "source": "YouTube",
-        "occurrences": [
-          {
-            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
-            "offset": 21253,
-            "kind": "property"
-          }
-        ]
-      },
-      {
-        "namespace": "",
         "key": "BE77A4174C317CBEC7E59090C7BAA452",
         "source": "{Tier} {Minimum}-{Maximum}",
         "occurrences": [
@@ -1226,24 +1182,12 @@
       },
       {
         "namespace": "",
-        "key": "C83464314D006847609B8C9EFF0A4BCE",
-        "source": "Reddit",
-        "occurrences": [
-          {
-            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
-            "offset": 18383,
-            "kind": "property"
-          }
-        ]
-      },
-      {
-        "namespace": "",
         "key": "CABA3EDD43FA3A34F09606920F5C3713",
         "source": "Mission Description - This is a long description. How long can it be and still.",
         "occurrences": [
           {
             "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Notification/WBP_Notification_PowerUpEntry.uexp",
-            "offset": 360,
+            "offset": 379,
             "kind": "property"
           }
         ]
@@ -1256,18 +1200,6 @@
           {
             "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/Misc/ChaosDestruction/FS_MasterField_Starforged.uexp",
             "offset": 86739,
-            "kind": "property"
-          }
-        ]
-      },
-      {
-        "namespace": "",
-        "key": "CB458495466E28DDF8C244927B6A9562",
-        "source": "YouTube",
-        "occurrences": [
-          {
-            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
-            "offset": 18665,
             "kind": "property"
           }
         ]
@@ -1305,18 +1237,6 @@
             "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Generic_Widgets/WBP_ProgressBar.uexp",
             "offset": 2499,
             "kind": "textconst"
-          }
-        ]
-      },
-      {
-        "namespace": "",
-        "key": "D8EAF57D4A671B0903561480C0643C55",
-        "source": "v0.1.0 (Build #XXXX)",
-        "occurrences": [
-          {
-            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
-            "offset": 18742,
-            "kind": "property"
           }
         ]
       },
@@ -1387,7 +1307,7 @@
         "occurrences": [
           {
             "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Difficulty_Select/WBP_UI_DifficultySelect.uexp",
-            "offset": 54616,
+            "offset": 54718,
             "kind": "property"
           }
         ]
@@ -1514,18 +1434,6 @@
       },
       {
         "namespace": "",
-        "key": "F45CEB2647241B0B33288BA8632CD8B1",
-        "source": "Bluesky",
-        "occurrences": [
-          {
-            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
-            "offset": 17427,
-            "kind": "property"
-          }
-        ]
-      },
-      {
-        "namespace": "",
         "key": "F4BD23BF453C287956C37E9E651C8568",
         "source": "Boss support Impossible. Converted old point budget 0.75 + 0.25/map using Pirate Impossible regular-pool average cost.",
         "occurrences": [
@@ -1573,30 +1481,6 @@
         ]
       },
       {
-        "namespace": "",
-        "key": "FB840427491CFBB1C3C478B6705B7786",
-        "source": "Bluesky",
-        "occurrences": [
-          {
-            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
-            "offset": 20389,
-            "kind": "property"
-          }
-        ]
-      },
-      {
-        "namespace": "",
-        "key": "FEBE48AC42B5E20CAD1D03A03E460B14",
-        "source": "Discord",
-        "occurrences": [
-          {
-            "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI/Main_Menu/WBP_UI_MainMenu.uexp",
-            "offset": 18245,
-            "kind": "property"
-          }
-        ]
-      },
-      {
         "namespace": "UMG",
         "key": "TextBlockDefaultValue",
         "source": "Text Block",
@@ -1613,7 +1497,7 @@
           },
           {
             "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Enhancements/WBP_Enhancement_Tooltip_Choice.uexp",
-            "offset": 8000,
+            "offset": 8013,
             "kind": "property"
           },
           {
@@ -1633,7 +1517,7 @@
           },
           {
             "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Shop/WBP_Enhancement_Tooltip_Shop.uexp",
-            "offset": 6834,
+            "offset": 7301,
             "kind": "property"
           }
         ]
@@ -1658,6 +1542,30 @@
           {
             "asset": "Untitled_Space_Game/Content/SpaceGame/DataTables/UI/DT_AttributeDisplayRules.uexp",
             "offset": 17853,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "74145A804EEE1C03F62E37ACF1A7E604",
+        "source": "+60%",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Augmentations/Weapons/Projectile/Reclaimer/Overdrive/DA_Augment_Weapon_Projectile_Reclaimer_Overdrive.uexp",
+            "offset": 302,
+            "kind": "property"
+          }
+        ]
+      },
+      {
+        "namespace": "",
+        "key": "C4ACA4C048317BEED2FDE590928D8C7C",
+        "source": "+60%",
+        "occurrences": [
+          {
+            "asset": "Untitled_Space_Game/Content/SpaceGame/DataAssets/Augmentations/Weapons/Projectile/Reclaimer/Overdrive/DA_Augment_Weapon_Projectile_Reclaimer_Overdrive.uexp",
+            "offset": 173,
             "kind": "property"
           }
         ]
@@ -1946,7 +1854,7 @@
             "occurrences": [
               {
                 "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Roadmap/WBP_RoadmapCard.uexp",
-                "offset": 5151,
+                "offset": 6327,
                 "kind": "property"
               }
             ]
@@ -1977,7 +1885,7 @@
             "occurrences": [
               {
                 "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Roadmap/WBP_RoadmapCard.uexp",
-                "offset": 4503,
+                "offset": 5679,
                 "kind": "property"
               }
             ]
@@ -2068,7 +1976,7 @@
             "occurrences": [
               {
                 "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Shop/WBP_UI_Shop.uexp",
-                "offset": 7738,
+                "offset": 8156,
                 "kind": "property"
               }
             ]
@@ -2087,7 +1995,7 @@
             "occurrences": [
               {
                 "asset": "Untitled_Space_Game/Content/SpaceGame/Blueprints/UI_V2/Shop/WBP_UI_Shop.uexp",
-                "offset": 7796,
+                "offset": 8214,
                 "kind": "property"
               }
             ]
